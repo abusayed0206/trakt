@@ -42,9 +42,11 @@ function setCache(key: string, data: TMDBMovie | TMDBShow): void {
  * Fetch data from TMDB API
  */
 async function fetchTMDB<T>(endpoint: string): Promise<T> {
+  if (!TMDB_API_KEY) throw new Error('TMDB_API_KEY is missing');
   const url = `${TMDB_BASE_URL}${endpoint}${endpoint.includes('?') ? '&' : '?'}api_key=${TMDB_API_KEY}`;
   
   const response = await fetch(url, {
+    signal: AbortSignal.timeout(5000),
     next: { revalidate: CACHE_TTL / 1000 }, // Next.js cache for 3 weeks
   });
 

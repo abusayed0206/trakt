@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import SecondaryPage from '@/components/SecondaryPage';
 
 export const metadata: Metadata = {
   title: 'API docs · Sayed\'s Trakt Tracker',
@@ -23,29 +24,27 @@ const ENDPOINTS: { path: string; params?: string; description: string }[] = [
 
 export default function DocsPage() {
   return (
-    <div className="min-h-screen bg-zinc-950 text-zinc-100">
-      <div className="mx-auto max-w-4xl px-4 py-16">
-        <Link href="/" className="text-sm text-zinc-400 transition hover:text-white">
-          ← Back to the dashboard
-        </Link>
-        <h1 className="mt-6 text-3xl font-bold tracking-tight text-white">API</h1>
+    <SecondaryPage>
+      <div className="max-w-4xl">
+        <h1 className="text-4xl font-bold tracking-tight text-white sm:text-5xl">API reference</h1>
         <p className="mt-3 max-w-2xl text-zinc-400">
           Read-only JSON over a snapshot of my Trakt.tv data. A GitHub Action refreshes it daily and the site redeploys
           only when something changed. All endpoints are <code className="text-zinc-200">GET</code>, return{' '}
           <code className="text-zinc-200">{'{ metadata, data }'}</code> unless noted, and allow cross-origin requests.
         </p>
 
-        <div className="mt-10 overflow-hidden rounded-xl ring-1 ring-white/10">
+        <h2 className="mb-4 mt-10 text-xl font-semibold">Endpoints</h2>
+        <ul className="overflow-hidden rounded-xl border border-white/10">
           {ENDPOINTS.map((e) => (
-            <div key={e.path} className="border-t border-white/5 bg-white/[0.02] px-5 py-4 first:border-t-0">
-              <code className="break-all font-mono text-sm text-red-400">
+            <li key={e.path} className="grid gap-1 border-t border-white/10 bg-white/[0.02] px-4 py-4 first:border-t-0 sm:grid-cols-2 sm:gap-6 sm:px-5">
+              <code className="min-w-0 break-all font-mono text-sm text-red-300">
                 {e.path}
                 {e.params && <span className="text-zinc-500">?{e.params}</span>}
               </code>
-              <p className="mt-1 text-sm text-zinc-400">{e.description}</p>
-            </div>
+              <p className="text-sm text-zinc-400">{e.description}</p>
+            </li>
           ))}
-        </div>
+        </ul>
 
         <div className="mt-8 flex flex-wrap gap-3">
           <Link
@@ -64,6 +63,6 @@ export default function DocsPage() {
           </a>
         </div>
       </div>
-    </div>
+    </SecondaryPage>
   );
 }

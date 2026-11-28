@@ -11,6 +11,19 @@ export type ImageSize = 'w92' | 'w154' | 'w185' | 'w342' | 'w500' | 'w780' | 'or
 export type BackdropSize = 'w300' | 'w780' | 'w1280' | 'original';
 export type ProfileSize = 'w45' | 'w185' | 'h632' | 'original';
 
+/** Prefer the dashboard's optimized CDN art, then try the original hosts. */
+export function detailImageSources(
+  indexed: string | null,
+  path?: string | null,
+  size: ImageSize | BackdropSize | ProfileSize = 'w500',
+): (string | null)[] {
+  return [
+    indexed,
+    path ? `${TMDB_IMAGE_BASE}/${size}${path}` : null,
+    indexed ? new URL(indexed).searchParams.get('url') : null,
+  ];
+}
+
 /**
  * Generate a proxied image URL through wsrv.nl with caching
  * @param path - TMDB image path (e.g., "/abc123.jpg")

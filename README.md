@@ -35,7 +35,7 @@ npm install
 npm run dev
 ```
 
-The repo already contains the latest data snapshot, so the dashboard works without any keys. The movie and TV detail pages need a TMDB key in `.env.local`:
+The bundled Trakt snapshot powers the dashboard and basic detail pages without credentials. To load full TMDB details, including cast and trailers, add a TMDB key to `.env.local`:
 
 ```bash
 TMDB_API_KEY=your_tmdb_v3_key
