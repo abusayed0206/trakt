@@ -1,6 +1,12 @@
 {
   "movies": [
     {
+      "tmdb_id": 1635,
+      "title": "The Island",
+      "poster_url": "https://cfcdn.sayed.app/watch/movies/posters/1635_poster.jpg",
+      "last_watched_at": "2026-11-29T22:48:00.000Z"
+    },
+    {
       "tmdb_id": 8810,
       "title": "Mad Max 2",
       "poster_url": "https://cfcdn.sayed.app/watch/movies/posters/8810_poster.jpg",
@@ -53,24 +59,29 @@
       "title": "I Am Legend",
       "poster_url": "https://cfcdn.sayed.app/watch/movies/posters/6479_poster.jpg",
       "last_watched_at": "2026-11-18T23:39:00.000Z"
-    },
-    {
-      "tmdb_id": 1423191,
-      "title": "Resident Evil",
-      "poster_url": "https://cfcdn.sayed.app/watch/movies/posters/1423191_poster.jpg",
-      "last_watched_at": "2026-11-16T22:14:00.000Z"
     }
   ],
   "shows": [
     {
-      "tmdb_id": 259909,
-      "title": "Dexter: Resurrection",
+      "tmdb_id": 94605,
+      "title": "Arcane",
       "season": 2,
       "available_seasons": [
         1,
         2
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/259909/2/season_2_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/94605/2/season_2_poster.jpg",
+      "last_watched_at": "2026-11-29T21:03:00.000Z"
+    },
+    {
+      "tmdb_id": 259909,
+      "title": "Dexter: Resurrection",
+      "season": 1,
+      "available_seasons": [
+        1,
+        2
+      ],
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/259909/1/season_1_poster.jpg",
       "last_watched_at": "2026-11-27T19:04:00.000Z"
     },
     {
@@ -86,20 +97,20 @@
     {
       "tmdb_id": 1412,
       "title": "Arrow",
-      "season": 3,
+      "season": 2,
       "available_seasons": [
         1,
         2,
         3,
         4
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/1412/3/season_3_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/1412/2/season_2_poster.jpg",
       "last_watched_at": "2026-11-11T00:09:00.000Z"
     },
     {
       "tmdb_id": 4057,
       "title": "Criminal Minds",
-      "season": 5,
+      "season": 2,
       "available_seasons": [
         1,
         2,
@@ -108,18 +119,18 @@
         5,
         6
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/4057/5/season_5_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/4057/2/season_2_poster.jpg",
       "last_watched_at": "2026-11-06T11:00:00.000Z"
     },
     {
       "tmdb_id": 120911,
       "title": "The Terminal List",
-      "season": 1,
+      "season": 2,
       "available_seasons": [
         1,
         2
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/120911/1/season_1_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/120911/2/season_2_poster.jpg",
       "last_watched_at": "2026-11-05T01:05:00.000Z"
     },
     {
@@ -145,41 +156,27 @@
     {
       "tmdb_id": 108978,
       "title": "Reacher",
-      "season": 1,
+      "season": 4,
       "available_seasons": [
         1,
         2,
         3,
         4
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/108978/1/season_1_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/108978/4/season_4_poster.jpg",
       "last_watched_at": "2026-09-16T07:56:00.000Z"
     },
     {
       "tmdb_id": 94997,
       "title": "House of the Dragon",
-      "season": 1,
+      "season": 3,
       "available_seasons": [
         1,
         2,
         3
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/94997/1/season_1_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/94997/3/season_3_poster.jpg",
       "last_watched_at": "2026-08-25T10:21:00.000Z"
-    },
-    {
-      "tmdb_id": 1426,
-      "title": "Luther",
-      "season": 5,
-      "available_seasons": [
-        1,
-        2,
-        3,
-        4,
-        5
-      ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/1426/5/season_5_poster.jpg",
-      "last_watched_at": "2026-08-11T19:22:00.000Z"
     }
   ]
 }
