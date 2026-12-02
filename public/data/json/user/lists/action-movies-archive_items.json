@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-11-21T13:41:47.188925+00:00",
+    "fetched_at": "2026-12-02T00:16:18.166881+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/lists/action-movies-archive_items.json",
@@ -37543,6 +37543,28 @@
       "type": "movie",
       "movie": {
         "ids": {
+          "imdb": "tt12446086",
+          "plex": {
+            "guid": "5f409ee15a76a80042e71d79",
+            "slug": "legend-of-the-white-dragon"
+          },
+          "slug": "legend-of-the-white-dragon-2026",
+          "tmdb": 843352,
+          "trakt": 673734
+        },
+        "year": 2026,
+        "title": "Legend of the White Dragon"
+      },
+      "rank": 935,
+      "id": 1286141606,
+      "listed_at": "2025-07-23T20:44:43.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "movie",
+      "movie": {
+        "ids": {
           "imdb": "tt4210986",
           "plex": {
             "guid": "5f40bd4303883a0040cd263d",
@@ -37646,28 +37668,6 @@
       "rank": 488,
       "id": 1286141095,
       "listed_at": "2025-07-23T20:44:32.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "movie",
-      "movie": {
-        "ids": {
-          "imdb": "tt12446086",
-          "plex": {
-            "guid": "5f409ee15a76a80042e71d79",
-            "slug": "legend-of-the-white-dragon"
-          },
-          "slug": "legend-of-the-white-dragon-2026",
-          "tmdb": 843352,
-          "trakt": 673734
-        },
-        "year": 2026,
-        "title": "Legend of the White Dragon"
-      },
-      "rank": 935,
-      "id": 1286141606,
-      "listed_at": "2025-07-23T20:44:43.000Z",
       "notes": null,
       "my_rating": null
     },

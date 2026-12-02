@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-11-30T17:23:22.234465+00:00",
+    "fetched_at": "2026-12-02T00:16:18.888593+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/stats/overview.json",
@@ -8,9 +8,9 @@
   },
   "data": {
     "movies": {
-      "plays": 892,
-      "watched": 871,
-      "minutes": 110131,
+      "plays": 891,
+      "watched": 870,
+      "minutes": 110032,
       "collected": 0,
       "ratings": 16,
       "comments": 7
@@ -35,7 +35,7 @@
     },
     "network": {
       "friends": 1,
-      "followers": 8,
+      "followers": 9,
       "following": 12
     },
     "ratings": {
@@ -55,7 +55,7 @@
     },
     "lists": 4,
     "list_comments": 0,
-    "total_minutes": 351831,
-    "total_plays": 5930
+    "total_minutes": 351732,
+    "total_plays": 5929
   }
 }
