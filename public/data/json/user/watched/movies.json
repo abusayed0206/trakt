@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-02T00:16:12.672115+00:00",
+    "fetched_at": "2026-12-05T14:41:11.297477+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/watched/movies.json",
@@ -233,7 +233,7 @@
           "tmdb": 1423191,
           "trakt": 1164118
         },
-        "runtime": 95
+        "runtime": 94
       },
       "plays": 1,
       "total_count": 870
