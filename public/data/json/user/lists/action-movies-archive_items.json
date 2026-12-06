@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-02T00:16:18.166881+00:00",
+    "fetched_at": "2026-12-06T14:40:06.333567+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/lists/action-movies-archive_items.json",
@@ -1287,28 +1287,6 @@
       "type": "movie",
       "movie": {
         "ids": {
-          "imdb": "tt10935956",
-          "plex": {
-            "guid": "5e163360ef1040003f248ea7",
-            "slug": "kira-and-el-gin"
-          },
-          "slug": "kira-el-gen-2022",
-          "tmdb": 632702,
-          "trakt": 472457
-        },
-        "year": 2022,
-        "title": "Kira & El Gen"
-      },
-      "rank": 885,
-      "id": 1286141556,
-      "listed_at": "2025-07-23T20:44:41.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "movie",
-      "movie": {
-        "ids": {
           "imdb": "tt0454876",
           "plex": {
             "guid": "5d7768e3594b2b001e6976b2",
@@ -1785,6 +1763,28 @@
       },
       "rank": 807,
       "id": 1286141478,
+      "listed_at": "2025-07-23T20:44:41.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt10935956",
+          "plex": {
+            "guid": "5e163360ef1040003f248ea7",
+            "slug": "kira-and-el-gin"
+          },
+          "slug": "kira-el-gen-2022",
+          "tmdb": 632702,
+          "trakt": 472457
+        },
+        "year": 2022,
+        "title": "Kira & El Gen"
+      },
+      "rank": 885,
+      "id": 1286141556,
       "listed_at": "2025-07-23T20:44:41.000Z",
       "notes": null,
       "my_rating": null

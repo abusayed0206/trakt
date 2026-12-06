@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-05T14:41:09.706469+00:00",
+    "fetched_at": "2026-12-06T14:39:58.478204+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/history/shows.json",
@@ -8,39 +8,111 @@
   },
   "data": [
     {
-      "id": 14673683089,
-      "watched_at": "2026-11-29T21:03:00.000Z",
+      "id": 14688992051,
+      "watched_at": "2026-12-06T02:26:00.000Z",
       "action": "watch",
       "type": "episode",
       "episode": {
         "ids": {
-          "imdb": "tt16173690",
+          "imdb": "tt0170817",
           "plex": {
-            "guid": "66edacc9e40136c0809c2373"
+            "guid": "5d9c0d38ffd9ef001e9bfc51"
           },
-          "tmdb": 5608924,
-          "tvdb": 9802482,
-          "trakt": 12178826
+          "tmdb": 283988,
+          "tvdb": 240471,
+          "trakt": 292829
         },
-        "title": "Heavy Is the Crown",
+        "title": "Pilot",
         "number": 1,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt0106179",
+          "plex": {
+            "guid": "5d9c0806e264b7001fc3a3a8",
+            "slug": "the-x-files"
+          },
+          "slug": "the-x-files",
+          "tmdb": 4087,
+          "tvdb": 77398,
+          "trakt": 4063
+        },
+        "year": 1993,
+        "title": "The X-Files",
+        "aired_episodes": 218
+      }
+    },
+    {
+      "id": 14687756768,
+      "watched_at": "2026-12-05T15:12:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt40729212",
+          "plex": {
+            "guid": "6aa2ad2cbef2d87c6692df4d"
+          },
+          "tmdb": 7784666,
+          "tvdb": 11894495,
+          "trakt": 13610802
+        },
+        "title": "Panic Attack",
+        "number": 6,
         "season": 2
       },
       "show": {
         "ids": {
-          "imdb": "tt11126994",
+          "imdb": "tt33043892",
           "plex": {
-            "guid": "5e1612eae68804001e87c4a3",
-            "slug": "arcane"
+            "guid": "66aaeee739a7f8cce575083a",
+            "slug": "dexter-resurrection-1"
           },
-          "slug": "arcane",
-          "tmdb": 94605,
-          "tvdb": 371028,
-          "trakt": 154164
+          "slug": "dexter-resurrection",
+          "tmdb": 259909,
+          "tvdb": 452595,
+          "trakt": 249647
         },
-        "year": 2021,
-        "title": "Arcane",
-        "aired_episodes": 18
+        "year": 2025,
+        "title": "Dexter: Resurrection",
+        "aired_episodes": 16
+      }
+    },
+    {
+      "id": 14687756337,
+      "watched_at": "2026-12-05T15:12:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt40729211",
+          "plex": {
+            "guid": "6aa2ad2cbef2d87c6692df5a"
+          },
+          "tmdb": 7784664,
+          "tvdb": 11893684,
+          "trakt": 13610801
+        },
+        "title": "Out of the Past",
+        "number": 5,
+        "season": 2
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt33043892",
+          "plex": {
+            "guid": "66aaeee739a7f8cce575083a",
+            "slug": "dexter-resurrection-1"
+          },
+          "slug": "dexter-resurrection",
+          "tmdb": 259909,
+          "tvdb": 452595,
+          "trakt": 249647
+        },
+        "year": 2025,
+        "title": "Dexter: Resurrection",
+        "aired_episodes": 16
       }
     },
     {
@@ -3533,78 +3605,6 @@
         "year": 2022,
         "title": "The Terminal List",
         "aired_episodes": 16
-      }
-    },
-    {
-      "id": 14081679485,
-      "watched_at": "2026-07-27T16:25:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt14153670",
-          "plex": {
-            "guid": "6265502a231f9b61bdd34390"
-          },
-          "tmdb": 2798118,
-          "tvdb": 9010222,
-          "trakt": 4615977
-        },
-        "title": "The Engram",
-        "number": 1,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt11743610",
-          "plex": {
-            "guid": "6050e8434e71c2002c6d9ab6",
-            "slug": "the-terminal-list"
-          },
-          "slug": "the-terminal-list",
-          "tmdb": 120911,
-          "tvdb": 399917,
-          "trakt": 170081
-        },
-        "year": 2022,
-        "title": "The Terminal List",
-        "aired_episodes": 16
-      }
-    },
-    {
-      "id": 14041518299,
-      "watched_at": "2026-07-24T17:25:00.000Z",
-      "action": "scrobble",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt4214936",
-          "plex": {
-            "guid": "5d9c12782df347001e41c490"
-          },
-          "tmdb": 1033274,
-          "tvdb": 5078768,
-          "trakt": 1411118
-        },
-        "title": "The One That Got Away (2)",
-        "number": 12,
-        "season": 3
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt2191671",
-          "plex": {
-            "guid": "5d9c086c02391c001f5891bf",
-            "slug": "elementary"
-          },
-          "slug": "elementary",
-          "tmdb": 1415,
-          "tvdb": 255316,
-          "trakt": 1406
-        },
-        "year": 2012,
-        "title": "Elementary",
-        "aired_episodes": 154
       }
     }
   ]

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-04T06:20:15.905319+00:00",
+    "fetched_at": "2026-12-06T14:40:00.876573+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/lists/series-watchlist-for-2026_items.json",
@@ -1283,30 +1283,6 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt11311302",
-          "plex": {
-            "guid": "5e26ebca8596ec003d4aac42",
-            "slug": "vikings-valhalla"
-          },
-          "slug": "vikings-valhalla",
-          "tmdb": 116135,
-          "tvdb": 372700,
-          "trakt": 155511
-        },
-        "year": 2022,
-        "title": "Vikings: Valhalla",
-        "aired_episodes": 24
-      },
-      "rank": 11,
-      "id": 1127241239,
-      "listed_at": "2024-11-25T08:46:20.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
           "imdb": "tt0203259",
           "plex": {
             "guid": "5d9c0875e98e47001eb10c6a",
@@ -1324,6 +1300,30 @@
       "rank": 18,
       "id": 1133528027,
       "listed_at": "2024-12-04T17:14:17.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt11311302",
+          "plex": {
+            "guid": "5e26ebca8596ec003d4aac42",
+            "slug": "vikings-valhalla"
+          },
+          "slug": "vikings-valhalla",
+          "tmdb": 116135,
+          "tvdb": 372700,
+          "trakt": 155511
+        },
+        "year": 2022,
+        "title": "Vikings: Valhalla",
+        "aired_episodes": 24
+      },
+      "rank": 11,
+      "id": 1127241239,
+      "listed_at": "2024-11-25T08:46:20.000Z",
       "notes": null,
       "my_rating": null
     },

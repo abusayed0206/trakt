@@ -1,33 +1,33 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-05T14:41:12.128614+00:00",
+    "fetched_at": "2026-12-06T14:40:00.110187+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/watched/shows.json",
-    "count": 148
+    "count": 149
   },
   "data": [
     {
-      "plays": 10,
-      "last_watched_at": "2026-11-29T21:03:00.000Z",
-      "last_updated_at": "2026-11-29T21:03:00.000Z",
+      "plays": 1,
+      "last_watched_at": "2026-12-06T02:26:00.000Z",
+      "last_updated_at": "2026-12-06T02:26:00.000Z",
       "reset_at": null,
       "show": {
-        "title": "Arcane",
-        "year": 2021,
+        "title": "The X-Files",
+        "year": 1993,
         "ids": {
-          "imdb": "tt11126994",
+          "imdb": "tt0106179",
           "plex": {
-            "guid": "5e1612eae68804001e87c4a3",
-            "slug": "arcane"
+            "guid": "5d9c0806e264b7001fc3a3a8",
+            "slug": "the-x-files"
           },
-          "slug": "arcane",
-          "tmdb": 94605,
-          "tvdb": 371028,
-          "trakt": 154164
+          "slug": "the-x-files",
+          "tmdb": 4087,
+          "tvdb": 77398,
+          "trakt": 4063
         },
-        "aired_episodes": 18,
-        "runtime": 40
+        "aired_episodes": 218,
+        "runtime": 45
       },
       "seasons": [
         {
@@ -36,66 +36,16 @@
             {
               "number": 1,
               "plays": 1,
-              "last_watched_at": "2023-10-14T10:11:00.000Z"
-            },
-            {
-              "number": 2,
-              "plays": 1,
-              "last_watched_at": "2023-10-14T10:11:00.000Z"
-            },
-            {
-              "number": 3,
-              "plays": 1,
-              "last_watched_at": "2023-10-14T10:11:00.000Z"
-            },
-            {
-              "number": 4,
-              "plays": 1,
-              "last_watched_at": "2023-10-14T10:11:00.000Z"
-            },
-            {
-              "number": 5,
-              "plays": 1,
-              "last_watched_at": "2023-10-14T10:11:00.000Z"
-            },
-            {
-              "number": 6,
-              "plays": 1,
-              "last_watched_at": "2023-10-14T10:11:00.000Z"
-            },
-            {
-              "number": 7,
-              "plays": 1,
-              "last_watched_at": "2023-10-14T10:11:00.000Z"
-            },
-            {
-              "number": 8,
-              "plays": 1,
-              "last_watched_at": "2023-10-14T10:11:00.000Z"
-            },
-            {
-              "number": 9,
-              "plays": 1,
-              "last_watched_at": "2023-10-14T10:11:00.000Z"
-            }
-          ]
-        },
-        {
-          "number": 2,
-          "episodes": [
-            {
-              "number": 1,
-              "plays": 1,
-              "last_watched_at": "2026-11-29T21:03:00.000Z"
+              "last_watched_at": "2026-12-06T02:26:00.000Z"
             }
           ]
         }
       ]
     },
     {
-      "plays": 15,
-      "last_watched_at": "2026-11-27T19:04:00.000Z",
-      "last_updated_at": "2026-11-27T19:04:00.000Z",
+      "plays": 17,
+      "last_watched_at": "2026-12-05T15:12:00.000Z",
+      "last_updated_at": "2026-12-05T15:12:00.000Z",
       "reset_at": null,
       "show": {
         "title": "Dexter: Resurrection",
@@ -195,8 +145,13 @@
             },
             {
               "number": 5,
+              "plays": 2,
+              "last_watched_at": "2026-12-05T15:12:00.000Z"
+            },
+            {
+              "number": 6,
               "plays": 1,
-              "last_watched_at": "2026-11-27T19:04:00.000Z"
+              "last_watched_at": "2026-12-05T15:12:00.000Z"
             }
           ]
         }
@@ -22562,6 +22517,81 @@
               "number": 6,
               "plays": 1,
               "last_watched_at": "2023-10-14T10:12:00.000Z"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "plays": 9,
+      "last_watched_at": "2023-10-14T10:11:00.000Z",
+      "last_updated_at": "2023-10-14T10:11:00.000Z",
+      "reset_at": null,
+      "show": {
+        "title": "Arcane",
+        "year": 2021,
+        "ids": {
+          "imdb": "tt11126994",
+          "plex": {
+            "guid": "5e1612eae68804001e87c4a3",
+            "slug": "arcane"
+          },
+          "slug": "arcane",
+          "tmdb": 94605,
+          "tvdb": 371028,
+          "trakt": 154164
+        },
+        "aired_episodes": 18,
+        "runtime": 40
+      },
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "number": 1,
+              "plays": 1,
+              "last_watched_at": "2023-10-14T10:11:00.000Z"
+            },
+            {
+              "number": 2,
+              "plays": 1,
+              "last_watched_at": "2023-10-14T10:11:00.000Z"
+            },
+            {
+              "number": 3,
+              "plays": 1,
+              "last_watched_at": "2023-10-14T10:11:00.000Z"
+            },
+            {
+              "number": 4,
+              "plays": 1,
+              "last_watched_at": "2023-10-14T10:11:00.000Z"
+            },
+            {
+              "number": 5,
+              "plays": 1,
+              "last_watched_at": "2023-10-14T10:11:00.000Z"
+            },
+            {
+              "number": 6,
+              "plays": 1,
+              "last_watched_at": "2023-10-14T10:11:00.000Z"
+            },
+            {
+              "number": 7,
+              "plays": 1,
+              "last_watched_at": "2023-10-14T10:11:00.000Z"
+            },
+            {
+              "number": 8,
+              "plays": 1,
+              "last_watched_at": "2023-10-14T10:11:00.000Z"
+            },
+            {
+              "number": 9,
+              "plays": 1,
+              "last_watched_at": "2023-10-14T10:11:00.000Z"
             }
           ]
         }
