@@ -63,15 +63,14 @@
   ],
   "shows": [
     {
-      "tmdb_id": 94605,
-      "title": "Arcane",
-      "season": 2,
+      "tmdb_id": 4087,
+      "title": "The X-Files",
+      "season": 1,
       "available_seasons": [
-        1,
-        2
+        1
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/94605/2/season_2_poster.jpg",
-      "last_watched_at": "2026-11-29T21:03:00.000Z"
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/4087/1/season_1_poster.jpg",
+      "last_watched_at": "2026-12-06T02:26:00.000Z"
     },
     {
       "tmdb_id": 259909,
@@ -82,7 +81,7 @@
         2
       ],
       "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/259909/2/season_2_poster.jpg",
-      "last_watched_at": "2026-11-27T19:04:00.000Z"
+      "last_watched_at": "2026-12-05T15:12:00.000Z"
     },
     {
       "tmdb_id": 273207,
@@ -97,14 +96,14 @@
     {
       "tmdb_id": 1412,
       "title": "Arrow",
-      "season": 4,
+      "season": 1,
       "available_seasons": [
         1,
         2,
         3,
         4
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/1412/4/season_4_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/1412/1/season_1_poster.jpg",
       "last_watched_at": "2026-11-11T00:09:00.000Z"
     },
     {
@@ -125,12 +124,12 @@
     {
       "tmdb_id": 120911,
       "title": "The Terminal List",
-      "season": 1,
+      "season": 2,
       "available_seasons": [
         1,
         2
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/120911/1/season_1_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/120911/2/season_2_poster.jpg",
       "last_watched_at": "2026-11-05T01:05:00.000Z"
     },
     {
@@ -156,26 +155,26 @@
     {
       "tmdb_id": 108978,
       "title": "Reacher",
-      "season": 2,
+      "season": 4,
       "available_seasons": [
         1,
         2,
         3,
         4
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/108978/2/season_2_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/108978/4/season_4_poster.jpg",
       "last_watched_at": "2026-09-16T07:56:00.000Z"
     },
     {
       "tmdb_id": 94997,
       "title": "House of the Dragon",
-      "season": 3,
+      "season": 2,
       "available_seasons": [
         1,
         2,
         3
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/94997/3/season_3_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/94997/2/season_2_poster.jpg",
       "last_watched_at": "2026-08-25T10:21:00.000Z"
     }
   ]
