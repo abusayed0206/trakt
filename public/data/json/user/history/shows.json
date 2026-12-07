@@ -1,12 +1,48 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-06T14:39:58.478204+00:00",
+    "fetched_at": "2026-12-07T17:29:39.461602+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/history/shows.json",
     "count": 100
   },
   "data": [
+    {
+      "id": 14690791037,
+      "watched_at": "2026-12-06T20:14:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt0751099",
+          "plex": {
+            "guid": "5d9c0d38ffd9ef001e9bfc42"
+          },
+          "tmdb": 283766,
+          "tvdb": 240472,
+          "trakt": 292830
+        },
+        "title": "Deep Throat",
+        "number": 2,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt0106179",
+          "plex": {
+            "guid": "5d9c0806e264b7001fc3a3a8",
+            "slug": "the-x-files"
+          },
+          "slug": "the-x-files",
+          "tmdb": 4087,
+          "tvdb": 77398,
+          "trakt": 4063
+        },
+        "year": 1993,
+        "title": "The X-Files",
+        "aired_episodes": 218
+      }
+    },
     {
       "id": 14688992051,
       "watched_at": "2026-12-06T02:26:00.000Z",
@@ -3552,42 +3588,6 @@
         },
         "title": "Consolidation",
         "number": 3,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt11743610",
-          "plex": {
-            "guid": "6050e8434e71c2002c6d9ab6",
-            "slug": "the-terminal-list"
-          },
-          "slug": "the-terminal-list",
-          "tmdb": 120911,
-          "tvdb": 399917,
-          "trakt": 170081
-        },
-        "year": 2022,
-        "title": "The Terminal List",
-        "aired_episodes": 16
-      }
-    },
-    {
-      "id": 14081679486,
-      "watched_at": "2026-07-27T16:25:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt14584082",
-          "plex": {
-            "guid": "62655029231f9b61bdd3438e"
-          },
-          "tmdb": 3510214,
-          "tvdb": 9010223,
-          "trakt": 5914933
-        },
-        "title": "Encoding",
-        "number": 2,
         "season": 1
       },
       "show": {

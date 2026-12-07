@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-06T14:40:00.110187+00:00",
+    "fetched_at": "2026-12-07T17:29:40.817146+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/watched/shows.json",
@@ -8,9 +8,9 @@
   },
   "data": [
     {
-      "plays": 1,
-      "last_watched_at": "2026-12-06T02:26:00.000Z",
-      "last_updated_at": "2026-12-06T02:26:00.000Z",
+      "plays": 2,
+      "last_watched_at": "2026-12-06T20:14:00.000Z",
+      "last_updated_at": "2026-12-06T20:14:00.000Z",
       "reset_at": null,
       "show": {
         "title": "The X-Files",
@@ -37,6 +37,11 @@
               "number": 1,
               "plays": 1,
               "last_watched_at": "2026-12-06T02:26:00.000Z"
+            },
+            {
+              "number": 2,
+              "plays": 1,
+              "last_watched_at": "2026-12-06T20:14:00.000Z"
             }
           ]
         }
@@ -2696,7 +2701,7 @@
           "tvdb": 305167,
           "trakt": 104413
         },
-        "aired_episodes": 16,
+        "aired_episodes": 18,
         "runtime": 70
       },
       "seasons": [
@@ -7291,7 +7296,7 @@
           "tvdb": 428433,
           "trakt": 198575
         },
-        "aired_episodes": 63,
+        "aired_episodes": 64,
         "runtime": 40
       },
       "seasons": [

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-06T14:40:00.876573+00:00",
+    "fetched_at": "2026-12-07T17:29:41.557390+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/lists/series-watchlist-for-2026_items.json",
@@ -923,30 +923,6 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt2375692",
-          "plex": {
-            "guid": "5d9c08562df347001e3affeb",
-            "slug": "black-sails"
-          },
-          "slug": "black-sails",
-          "tmdb": 47665,
-          "tvdb": 262407,
-          "trakt": 47374
-        },
-        "year": 2014,
-        "title": "Black Sails",
-        "aired_episodes": 38
-      },
-      "rank": 53,
-      "id": 1283744103,
-      "listed_at": "2025-07-21T12:16:06.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
           "imdb": "tt15571732",
           "plex": {
             "guid": "618fc471f4da835fbeee158d",
@@ -964,6 +940,30 @@
       "rank": 34,
       "id": 1153031275,
       "listed_at": "2025-01-08T18:20:08.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt2375692",
+          "plex": {
+            "guid": "5d9c08562df347001e3affeb",
+            "slug": "black-sails"
+          },
+          "slug": "black-sails",
+          "tmdb": 47665,
+          "tvdb": 262407,
+          "trakt": 47374
+        },
+        "year": 2014,
+        "title": "Black Sails",
+        "aired_episodes": 38
+      },
+      "rank": 53,
+      "id": 1283744103,
+      "listed_at": "2025-07-21T12:16:06.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -1439,7 +1439,7 @@
         },
         "year": 2024,
         "title": "Tracker",
-        "aired_episodes": 63
+        "aired_episodes": 64
       },
       "rank": 13,
       "id": 1129591871,
