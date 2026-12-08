@@ -1,12 +1,48 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-07T17:29:39.461602+00:00",
+    "fetched_at": "2026-12-08T17:07:19.194817+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/history/shows.json",
     "count": 100
   },
   "data": [
+    {
+      "id": 14693713163,
+      "watched_at": "2026-12-07T23:18:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt0751208",
+          "plex": {
+            "guid": "5d9c0d38ffd9ef001e9bfc4a"
+          },
+          "tmdb": 283868,
+          "tvdb": 240473,
+          "trakt": 292831
+        },
+        "title": "Squeeze",
+        "number": 3,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt0106179",
+          "plex": {
+            "guid": "5d9c0806e264b7001fc3a3a8",
+            "slug": "the-x-files"
+          },
+          "slug": "the-x-files",
+          "tmdb": 4087,
+          "tvdb": 77398,
+          "trakt": 4063
+        },
+        "year": 1993,
+        "title": "The X-Files",
+        "aired_episodes": 218
+      }
+    },
     {
       "id": 14690791037,
       "watched_at": "2026-12-06T20:14:00.000Z",
@@ -3552,42 +3588,6 @@
         },
         "title": "Detachment",
         "number": 4,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt11743610",
-          "plex": {
-            "guid": "6050e8434e71c2002c6d9ab6",
-            "slug": "the-terminal-list"
-          },
-          "slug": "the-terminal-list",
-          "tmdb": 120911,
-          "tvdb": 399917,
-          "trakt": 170081
-        },
-        "year": 2022,
-        "title": "The Terminal List",
-        "aired_episodes": 16
-      }
-    },
-    {
-      "id": 14081679487,
-      "watched_at": "2026-07-27T16:25:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt14654240",
-          "plex": {
-            "guid": "62655028231f9b61bdd3438c"
-          },
-          "tmdb": 3510215,
-          "tvdb": 9010224,
-          "trakt": 5914955
-        },
-        "title": "Consolidation",
-        "number": 3,
         "season": 1
       },
       "show": {

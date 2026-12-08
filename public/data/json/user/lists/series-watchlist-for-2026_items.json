@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-07T17:29:41.557390+00:00",
+    "fetched_at": "2026-12-08T17:07:21.562586+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/lists/series-watchlist-for-2026_items.json",
@@ -1835,30 +1835,6 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt2172103",
-          "plex": {
-            "guid": "5d9c081e3c3f87001f347e0d",
-            "slug": "last-resort-1"
-          },
-          "slug": "last-resort",
-          "tmdb": 44652,
-          "tvdb": 255413,
-          "trakt": 44404
-        },
-        "year": 2012,
-        "title": "Last Resort",
-        "aired_episodes": 13
-      },
-      "rank": 69,
-      "id": 1286151465,
-      "listed_at": "2025-07-23T21:00:26.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
           "imdb": "tt21088136",
           "plex": {
             "guid": "62b1b378e2ad35049f91ee10",
@@ -1876,6 +1852,30 @@
       "rank": 46,
       "id": 1153031519,
       "listed_at": "2025-01-08T18:23:06.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt2172103",
+          "plex": {
+            "guid": "5d9c081e3c3f87001f347e0d",
+            "slug": "last-resort-1"
+          },
+          "slug": "last-resort",
+          "tmdb": 44652,
+          "tvdb": 255413,
+          "trakt": 44404
+        },
+        "year": 2012,
+        "title": "Last Resort",
+        "aired_episodes": 13
+      },
+      "rank": 69,
+      "id": 1286151465,
+      "listed_at": "2025-07-23T21:00:26.000Z",
       "notes": null,
       "my_rating": null
     },
