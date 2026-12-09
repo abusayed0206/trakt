@@ -63,6 +63,16 @@
   ],
   "shows": [
     {
+      "tmdb_id": 82856,
+      "title": "The Mandalorian",
+      "season": 1,
+      "available_seasons": [
+        1
+      ],
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/82856/1/season_1_poster.jpg",
+      "last_watched_at": "2026-12-09T18:16:00.000Z"
+    },
+    {
       "tmdb_id": 4087,
       "title": "The X-Files",
       "season": 1,
@@ -75,12 +85,12 @@
     {
       "tmdb_id": 259909,
       "title": "Dexter: Resurrection",
-      "season": 1,
+      "season": 2,
       "available_seasons": [
         1,
         2
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/259909/1/season_1_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/259909/2/season_2_poster.jpg",
       "last_watched_at": "2026-12-05T15:12:00.000Z"
     },
     {
@@ -96,20 +106,20 @@
     {
       "tmdb_id": 1412,
       "title": "Arrow",
-      "season": 2,
+      "season": 4,
       "available_seasons": [
         1,
         2,
         3,
         4
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/1412/2/season_2_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/1412/4/season_4_poster.jpg",
       "last_watched_at": "2026-11-11T00:09:00.000Z"
     },
     {
       "tmdb_id": 4057,
       "title": "Criminal Minds",
-      "season": 5,
+      "season": 3,
       "available_seasons": [
         1,
         2,
@@ -118,7 +128,7 @@
         5,
         6
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/4057/5/season_5_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/4057/3/season_3_poster.jpg",
       "last_watched_at": "2026-11-06T11:00:00.000Z"
     },
     {
@@ -164,18 +174,6 @@
       ],
       "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/108978/3/season_3_poster.jpg",
       "last_watched_at": "2026-09-16T07:56:00.000Z"
-    },
-    {
-      "tmdb_id": 94997,
-      "title": "House of the Dragon",
-      "season": 2,
-      "available_seasons": [
-        1,
-        2,
-        3
-      ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/94997/2/season_2_poster.jpg",
-      "last_watched_at": "2026-08-25T10:21:00.000Z"
     }
   ]
 }
