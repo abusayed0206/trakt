@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-11-05T13:28:55.655061+00:00",
+    "fetched_at": "2026-12-09T19:22:18.450880+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/profile/basic.json",
@@ -15,7 +15,8 @@
     "vip_ep": false,
     "director": false,
     "ids": {
-      "slug": "lrs"
+      "slug": "lrs",
+      "trakt": 13040967
     },
     "joined_at": "2023-09-17T16:45:25.000Z",
     "location": "Bangladesh । বাংলাদেশ",

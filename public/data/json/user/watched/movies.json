@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-05T14:41:11.297477+00:00",
+    "fetched_at": "2026-12-09T19:22:20.408015+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/watched/movies.json",
@@ -9416,8 +9416,8 @@
       "total_count": 870
     },
     {
-      "last_updated_at": "2024-07-01T14:21:13.000Z",
-      "last_watched_at": "2024-07-01T14:21:00.000Z",
+      "last_updated_at": "2024-07-01T14:19:59.000Z",
+      "last_watched_at": "2024-07-01T14:19:00.000Z",
       "movie": {
         "title": "Furious 7",
         "year": 2015,
@@ -9433,7 +9433,7 @@
         },
         "runtime": 138
       },
-      "plays": 2,
+      "plays": 1,
       "total_count": 870
     },
     {

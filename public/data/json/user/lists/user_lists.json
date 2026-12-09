@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-07T17:29:41.324107+00:00",
+    "fetched_at": "2026-12-09T19:22:21.814475+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/lists/user_lists.json",
@@ -20,7 +20,7 @@
       "created_at": "2024-01-18T16:02:04.000Z",
       "updated_at": "2026-11-03T11:30:54.000Z",
       "item_count": 87,
-      "total_runtime": 385408,
+      "total_runtime": 385417,
       "comment_count": 0,
       "likes": 0,
       "ids": {

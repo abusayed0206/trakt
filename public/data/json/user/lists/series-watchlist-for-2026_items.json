@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-08T17:07:21.562586+00:00",
+    "fetched_at": "2026-12-09T19:22:22.067634+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/lists/series-watchlist-for-2026_items.json",
@@ -443,30 +443,6 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt5875444",
-          "plex": {
-            "guid": "5e1622a54f2292003e912fcf",
-            "slug": "slow-horses"
-          },
-          "slug": "slow-horses",
-          "tmdb": 95480,
-          "tvdb": 372264,
-          "trakt": 155534
-        },
-        "year": 2022,
-        "title": "Slow Horses",
-        "aired_episodes": 36
-      },
-      "rank": 85,
-      "id": 1479836841,
-      "listed_at": "2026-06-14T18:26:36.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
           "imdb": "tt31510819",
           "plex": {
             "guid": "65e04d051f43644ac5a79a99",
@@ -484,6 +460,30 @@
       "rank": 55,
       "id": 1285066962,
       "listed_at": "2025-07-22T20:09:52.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt5875444",
+          "plex": {
+            "guid": "5e1622a54f2292003e912fcf",
+            "slug": "slow-horses"
+          },
+          "slug": "slow-horses",
+          "tmdb": 95480,
+          "tvdb": 372264,
+          "trakt": 155534
+        },
+        "year": 2022,
+        "title": "Slow Horses",
+        "aired_episodes": 36
+      },
+      "rank": 85,
+      "id": 1479836841,
+      "listed_at": "2026-06-14T18:26:36.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -1103,7 +1103,7 @@
         },
         "year": 2003,
         "title": "NCIS",
-        "aired_episodes": 514
+        "aired_episodes": 515
       },
       "rank": 30,
       "id": 1153031256,

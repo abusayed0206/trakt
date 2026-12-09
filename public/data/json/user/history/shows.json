@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-08T17:07:19.194817+00:00",
+    "fetched_at": "2026-12-09T19:22:19.168526+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/history/shows.json",
@@ -8,7 +8,151 @@
   },
   "data": [
     {
-      "id": 14693713163,
+      "id": 508309590982344,
+      "watched_at": "2026-12-09T18:16:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt9121536",
+          "plex": {
+            "guid": "5e1621e8b0b6c1003fd4b47c"
+          },
+          "tmdb": 1980404,
+          "tvdb": 7410439,
+          "trakt": 3770817
+        },
+        "title": "Chapter 4: Sanctuary",
+        "number": 4,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
+    {
+      "id": 508309456763482,
+      "watched_at": "2026-12-08T23:22:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt9121534",
+          "plex": {
+            "guid": "5e1621e8b0b6c1003fd4b484"
+          },
+          "tmdb": 1980403,
+          "tvdb": 7410438,
+          "trakt": 3770816
+        },
+        "title": "Chapter 3: The Sin",
+        "number": 3,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
+    {
+      "id": 508309322545742,
+      "watched_at": "2026-12-08T23:10:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt9121530",
+          "plex": {
+            "guid": "5e1621e8b0b6c1003fd4b48c"
+          },
+          "tmdb": 1857024,
+          "tvdb": 7410437,
+          "trakt": 3770815
+        },
+        "title": "Chapter 2: The Child",
+        "number": 2,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
+    {
+      "id": 430277148752454,
+      "watched_at": "2026-12-08T23:02:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt9095424",
+          "plex": {
+            "guid": "5e1621e8b0b6c1003fd4b488"
+          },
+          "tmdb": 1586260,
+          "tvdb": 7133857,
+          "trakt": 3189430
+        },
+        "title": "Chapter 1: The Mandalorian",
+        "number": 1,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
+    {
+      "id": 41502212043958,
       "watched_at": "2026-12-07T23:18:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -44,7 +188,7 @@
       }
     },
     {
-      "id": 14690791037,
+      "id": 41502077824606,
       "watched_at": "2026-12-06T20:14:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -80,7 +224,7 @@
       }
     },
     {
-      "id": 14688992051,
+      "id": 41501943605810,
       "watched_at": "2026-12-06T02:26:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -116,7 +260,7 @@
       }
     },
     {
-      "id": 14687756768,
+      "id": 1829010021230480,
       "watched_at": "2026-12-05T15:12:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -152,7 +296,7 @@
       }
     },
     {
-      "id": 14687756337,
+      "id": 1829009887012752,
       "watched_at": "2026-12-05T15:12:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -188,7 +332,7 @@
       }
     },
     {
-      "id": 14668109687,
+      "id": 1829009887001464,
       "watched_at": "2026-11-27T19:04:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -224,7 +368,7 @@
       }
     },
     {
-      "id": 14653790144,
+      "id": 1829009752775290,
       "watched_at": "2026-11-21T22:18:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -260,7 +404,7 @@
       }
     },
     {
-      "id": 14644803324,
+      "id": 1829009618552502,
       "watched_at": "2026-11-18T09:58:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -296,7 +440,7 @@
       }
     },
     {
-      "id": 14635006882,
+      "id": 1899114624889799,
       "watched_at": "2026-11-15T01:11:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -332,7 +476,7 @@
       }
     },
     {
-      "id": 14635006486,
+      "id": 1899114490672071,
       "watched_at": "2026-11-15T01:11:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -368,7 +512,7 @@
       }
     },
     {
-      "id": 14635006048,
+      "id": 1899114356454343,
       "watched_at": "2026-11-15T01:11:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -404,7 +548,7 @@
       }
     },
     {
-      "id": 14635005317,
+      "id": 1899114759107526,
       "watched_at": "2026-11-15T01:10:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -440,7 +584,7 @@
       }
     },
     {
-      "id": 14634757446,
+      "id": 1899114222236536,
       "watched_at": "2026-11-14T23:52:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -476,7 +620,7 @@
       }
     },
     {
-      "id": 14634750359,
+      "id": 1899114088018804,
       "watched_at": "2026-11-14T23:48:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -512,7 +656,7 @@
       }
     },
     {
-      "id": 14634750259,
+      "id": 1899113953801076,
       "watched_at": "2026-11-14T23:48:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -548,7 +692,7 @@
       }
     },
     {
-      "id": 14634750148,
+      "id": 1899113819583348,
       "watched_at": "2026-11-14T23:48:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -584,7 +728,7 @@
       }
     },
     {
-      "id": 14622956594,
+      "id": 270711597473033,
       "watched_at": "2026-11-11T00:09:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -620,7 +764,7 @@
       }
     },
     {
-      "id": 14622557579,
+      "id": 1829009350106225,
       "watched_at": "2026-11-10T21:37:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -656,7 +800,7 @@
       }
     },
     {
-      "id": 14622556078,
+      "id": 268833757240432,
       "watched_at": "2026-11-10T21:36:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -692,7 +836,7 @@
       }
     },
     {
-      "id": 14619620783,
+      "id": 265033248052993,
       "watched_at": "2026-11-09T22:25:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -728,7 +872,7 @@
       }
     },
     {
-      "id": 14616586615,
+      "id": 264642942898506,
       "watched_at": "2026-11-08T22:02:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -764,7 +908,7 @@
       }
     },
     {
-      "id": 14616457290,
+      "id": 263990376304940,
       "watched_at": "2026-11-08T21:32:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -800,7 +944,7 @@
       }
     },
     {
-      "id": 14616190528,
+      "id": 262716650066182,
       "watched_at": "2026-11-08T20:54:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -836,7 +980,7 @@
       }
     },
     {
-      "id": 14612716173,
+      "id": 252662400060272,
       "watched_at": "2026-11-07T21:04:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -872,7 +1016,7 @@
       }
     },
     {
-      "id": 14609928872,
+      "id": 1829009484318271,
       "watched_at": "2026-11-06T22:55:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -908,7 +1052,7 @@
       }
     },
     {
-      "id": 14608321792,
+      "id": 41325984121716,
       "watched_at": "2026-11-06T11:00:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -944,7 +1088,7 @@
       }
     },
     {
-      "id": 14604710490,
+      "id": 1887583845645185,
       "watched_at": "2026-11-05T01:05:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -980,7 +1124,7 @@
       }
     },
     {
-      "id": 14604571400,
+      "id": 1887583711427400,
       "watched_at": "2026-11-05T00:08:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1016,7 +1160,7 @@
       }
     },
     {
-      "id": 14604520250,
+      "id": 1887583577209647,
       "watched_at": "2026-11-04T23:43:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1052,7 +1196,7 @@
       }
     },
     {
-      "id": 14603816812,
+      "id": 1887583442991677,
       "watched_at": "2026-11-04T19:41:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1088,7 +1232,7 @@
       }
     },
     {
-      "id": 14603749317,
+      "id": 1887583308773925,
       "watched_at": "2026-11-04T19:17:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1124,7 +1268,7 @@
       }
     },
     {
-      "id": 14600087142,
+      "id": 1887583174554289,
       "watched_at": "2026-11-03T11:29:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1160,7 +1304,7 @@
       }
     },
     {
-      "id": 14600086108,
+      "id": 1887583040336561,
       "watched_at": "2026-11-03T11:29:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1196,7 +1340,7 @@
       }
     },
     {
-      "id": 14596933915,
+      "id": 1887582906117526,
       "watched_at": "2026-11-02T13:42:00.000Z",
       "action": "checkin",
       "type": "episode",
@@ -1232,7 +1376,7 @@
       }
     },
     {
-      "id": 14584697656,
+      "id": 880254698281074,
       "watched_at": "2026-10-29T19:30:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1268,7 +1412,7 @@
       }
     },
     {
-      "id": 14584697655,
+      "id": 880254564063346,
       "watched_at": "2026-10-29T19:30:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1304,7 +1448,7 @@
       }
     },
     {
-      "id": 14584697654,
+      "id": 880254429845618,
       "watched_at": "2026-10-29T19:30:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1340,7 +1484,7 @@
       }
     },
     {
-      "id": 14584697653,
+      "id": 880254295627890,
       "watched_at": "2026-10-29T19:30:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1376,7 +1520,7 @@
       }
     },
     {
-      "id": 14584697652,
+      "id": 880254161410162,
       "watched_at": "2026-10-29T19:30:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1412,7 +1556,7 @@
       }
     },
     {
-      "id": 14584697651,
+      "id": 880254027192434,
       "watched_at": "2026-10-29T19:30:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1448,7 +1592,7 @@
       }
     },
     {
-      "id": 14584697650,
+      "id": 880253892974706,
       "watched_at": "2026-10-29T19:30:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1484,7 +1628,7 @@
       }
     },
     {
-      "id": 14584697649,
+      "id": 880253758756978,
       "watched_at": "2026-10-29T19:30:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1520,7 +1664,7 @@
       }
     },
     {
-      "id": 14541382301,
+      "id": 1899051945168717,
       "watched_at": "2026-10-16T19:25:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1556,7 +1700,7 @@
       }
     },
     {
-      "id": 14541382300,
+      "id": 1899051810950989,
       "watched_at": "2026-10-16T19:25:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1592,7 +1736,7 @@
       }
     },
     {
-      "id": 14541382299,
+      "id": 1899051676733261,
       "watched_at": "2026-10-16T19:25:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1628,7 +1772,7 @@
       }
     },
     {
-      "id": 14541382298,
+      "id": 1899051542515533,
       "watched_at": "2026-10-16T19:25:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1664,7 +1808,7 @@
       }
     },
     {
-      "id": 14541382297,
+      "id": 1899051408297805,
       "watched_at": "2026-10-16T19:25:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1700,7 +1844,7 @@
       }
     },
     {
-      "id": 14541382296,
+      "id": 1899051274080077,
       "watched_at": "2026-10-16T19:25:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1736,7 +1880,7 @@
       }
     },
     {
-      "id": 14541382295,
+      "id": 1886503527124813,
       "watched_at": "2026-10-16T19:25:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1772,7 +1916,7 @@
       }
     },
     {
-      "id": 14541382294,
+      "id": 1567769038032717,
       "watched_at": "2026-10-16T19:25:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1808,7 +1952,7 @@
       }
     },
     {
-      "id": 14454888037,
+      "id": 1899051676700107,
       "watched_at": "2026-09-23T18:51:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1844,7 +1988,7 @@
       }
     },
     {
-      "id": 14449774417,
+      "id": 1899051542480391,
       "watched_at": "2026-09-22T09:43:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1880,7 +2024,7 @@
       }
     },
     {
-      "id": 14442793008,
+      "id": 1899051408260264,
       "watched_at": "2026-09-20T17:44:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1916,7 +2060,7 @@
       }
     },
     {
-      "id": 14600083511,
+      "id": 1917778136753116,
       "watched_at": "2026-09-16T07:56:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1952,7 +2096,7 @@
       }
     },
     {
-      "id": 14414066527,
+      "id": 1567769037984550,
       "watched_at": "2026-09-13T08:38:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -1988,7 +2132,7 @@
       }
     },
     {
-      "id": 14600081320,
+      "id": 1917778002525293,
       "watched_at": "2026-09-09T07:41:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -2024,7 +2168,7 @@
       }
     },
     {
-      "id": 14375244641,
+      "id": 1917777868299631,
       "watched_at": "2026-09-03T19:27:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -2060,7 +2204,7 @@
       }
     },
     {
-      "id": 14442646944,
+      "id": 1899051274012786,
       "watched_at": "2026-08-31T01:54:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -2096,7 +2240,7 @@
       }
     },
     {
-      "id": 14343368446,
+      "id": 1917777734071883,
       "watched_at": "2026-08-27T20:27:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -2132,7 +2276,7 @@
       }
     },
     {
-      "id": 14343368027,
+      "id": 1917777599854155,
       "watched_at": "2026-08-27T20:27:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -2168,7 +2312,7 @@
       }
     },
     {
-      "id": 14331376095,
+      "id": 1868472449034413,
       "watched_at": "2026-08-25T10:21:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -2204,7 +2348,7 @@
       }
     },
     {
-      "id": 14331376094,
+      "id": 1868472314816685,
       "watched_at": "2026-08-25T10:21:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -2240,7 +2384,7 @@
       }
     },
     {
-      "id": 14331376093,
+      "id": 1868472180598957,
       "watched_at": "2026-08-25T10:21:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -2276,7 +2420,7 @@
       }
     },
     {
-      "id": 14331376092,
+      "id": 1868472046381229,
       "watched_at": "2026-08-25T10:21:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -2312,7 +2456,7 @@
       }
     },
     {
-      "id": 14331376091,
+      "id": 1868471912163501,
       "watched_at": "2026-08-25T10:21:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -2348,7 +2492,7 @@
       }
     },
     {
-      "id": 14331376090,
+      "id": 1868471777945773,
       "watched_at": "2026-08-25T10:21:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -2384,7 +2528,7 @@
       }
     },
     {
-      "id": 14331376089,
+      "id": 1868471643728045,
       "watched_at": "2026-08-25T10:21:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -2420,7 +2564,7 @@
       }
     },
     {
-      "id": 14331376088,
+      "id": 1741218205198509,
       "watched_at": "2026-08-25T10:21:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -2456,7 +2600,7 @@
       }
     },
     {
-      "id": 14442646372,
+      "id": 1886503527047440,
       "watched_at": "2026-08-24T01:52:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -2492,7 +2636,7 @@
       }
     },
     {
-      "id": 14291490448,
+      "id": 1917777465622044,
       "watched_at": "2026-08-17T20:44:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -2528,7 +2672,7 @@
       }
     },
     {
-      "id": 14291490080,
+      "id": 1917777331404316,
       "watched_at": "2026-08-17T20:44:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -2564,7 +2708,7 @@
       }
     },
     {
-      "id": 14291490007,
+      "id": 1917777197186588,
       "watched_at": "2026-08-17T20:44:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -2600,511 +2744,7 @@
       }
     },
     {
-      "id": 14243574152,
-      "watched_at": "2026-08-11T19:22:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt2922128",
-          "plex": {
-            "guid": "5d9c0b944eefaa001f5fad71"
-          },
-          "tmdb": 65211,
-          "tvdb": 4430315,
-          "trakt": 76074
-        },
-        "title": "Episode 4",
-        "number": 4,
-        "season": 3
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt1474684",
-          "plex": {
-            "guid": "5d9c07f846115600200a611b",
-            "slug": "luther"
-          },
-          "slug": "luther",
-          "tmdb": 1426,
-          "tvdb": 159591,
-          "trakt": 1417
-        },
-        "year": 2010,
-        "title": "Luther",
-        "aired_episodes": 20
-      }
-    },
-    {
-      "id": 14243574151,
-      "watched_at": "2026-08-11T19:22:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt2740968",
-          "plex": {
-            "guid": "5d9c0b944eefaa001f5fad56"
-          },
-          "tmdb": 65210,
-          "tvdb": 4430314,
-          "trakt": 76073
-        },
-        "title": "Episode 3",
-        "number": 3,
-        "season": 3
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt1474684",
-          "plex": {
-            "guid": "5d9c07f846115600200a611b",
-            "slug": "luther"
-          },
-          "slug": "luther",
-          "tmdb": 1426,
-          "tvdb": 159591,
-          "trakt": 1417
-        },
-        "year": 2010,
-        "title": "Luther",
-        "aired_episodes": 20
-      }
-    },
-    {
-      "id": 14243574150,
-      "watched_at": "2026-08-11T19:22:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt2808666",
-          "plex": {
-            "guid": "5d9c0b944eefaa001f5fad61"
-          },
-          "tmdb": 65209,
-          "tvdb": 4430313,
-          "trakt": 76072
-        },
-        "title": "Episode 2",
-        "number": 2,
-        "season": 3
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt1474684",
-          "plex": {
-            "guid": "5d9c07f846115600200a611b",
-            "slug": "luther"
-          },
-          "slug": "luther",
-          "tmdb": 1426,
-          "tvdb": 159591,
-          "trakt": 1417
-        },
-        "year": 2010,
-        "title": "Luther",
-        "aired_episodes": 20
-      }
-    },
-    {
-      "id": 14243574149,
-      "watched_at": "2026-08-11T19:22:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt2546388",
-          "plex": {
-            "guid": "5d9c0b944eefaa001f5fad65"
-          },
-          "tmdb": 65208,
-          "tvdb": 4427694,
-          "trakt": 76071
-        },
-        "title": "Episode 1",
-        "number": 1,
-        "season": 3
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt1474684",
-          "plex": {
-            "guid": "5d9c07f846115600200a611b",
-            "slug": "luther"
-          },
-          "slug": "luther",
-          "tmdb": 1426,
-          "tvdb": 159591,
-          "trakt": 1417
-        },
-        "year": 2010,
-        "title": "Luther",
-        "aired_episodes": 20
-      }
-    },
-    {
-      "id": 14243574148,
-      "watched_at": "2026-08-11T19:22:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt1837286",
-          "plex": {
-            "guid": "5d9c0b944eefaa001f5fad75"
-          },
-          "tmdb": 65207,
-          "tvdb": 4116125,
-          "trakt": 76070
-        },
-        "title": "Episode 4",
-        "number": 4,
-        "season": 2
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt1474684",
-          "plex": {
-            "guid": "5d9c07f846115600200a611b",
-            "slug": "luther"
-          },
-          "slug": "luther",
-          "tmdb": 1426,
-          "tvdb": 159591,
-          "trakt": 1417
-        },
-        "year": 2010,
-        "title": "Luther",
-        "aired_episodes": 20
-      }
-    },
-    {
-      "id": 14243574147,
-      "watched_at": "2026-08-11T19:22:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt1837285",
-          "plex": {
-            "guid": "5d9c0b94ba2e21001f19bfef"
-          },
-          "tmdb": 65206,
-          "tvdb": 4116124,
-          "trakt": 76069
-        },
-        "title": "Episode 3",
-        "number": 3,
-        "season": 2
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt1474684",
-          "plex": {
-            "guid": "5d9c07f846115600200a611b",
-            "slug": "luther"
-          },
-          "slug": "luther",
-          "tmdb": 1426,
-          "tvdb": 159591,
-          "trakt": 1417
-        },
-        "year": 2010,
-        "title": "Luther",
-        "aired_episodes": 20
-      }
-    },
-    {
-      "id": 14243574146,
-      "watched_at": "2026-08-11T19:22:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt1837284",
-          "plex": {
-            "guid": "5d9c0b94ba2e21001f19bfe7"
-          },
-          "tmdb": 65205,
-          "tvdb": 4116123,
-          "trakt": 76068
-        },
-        "title": "Episode 2",
-        "number": 2,
-        "season": 2
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt1474684",
-          "plex": {
-            "guid": "5d9c07f846115600200a611b",
-            "slug": "luther"
-          },
-          "slug": "luther",
-          "tmdb": 1426,
-          "tvdb": 159591,
-          "trakt": 1417
-        },
-        "year": 2010,
-        "title": "Luther",
-        "aired_episodes": 20
-      }
-    },
-    {
-      "id": 14243574145,
-      "watched_at": "2026-08-11T19:22:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt1837283",
-          "plex": {
-            "guid": "5d9c0b94ba2e21001f19bfeb"
-          },
-          "tmdb": 65204,
-          "tvdb": 4111398,
-          "trakt": 76067
-        },
-        "title": "Episode 1",
-        "number": 1,
-        "season": 2
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt1474684",
-          "plex": {
-            "guid": "5d9c07f846115600200a611b",
-            "slug": "luther"
-          },
-          "slug": "luther",
-          "tmdb": 1426,
-          "tvdb": 159591,
-          "trakt": 1417
-        },
-        "year": 2010,
-        "title": "Luther",
-        "aired_episodes": 20
-      }
-    },
-    {
-      "id": 14243574144,
-      "watched_at": "2026-08-11T19:22:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt1623896",
-          "plex": {
-            "guid": "5d9c0b942192ba001f32fecb"
-          },
-          "tmdb": 65203,
-          "tvdb": 2236881,
-          "trakt": 76066
-        },
-        "title": "Episode 6",
-        "number": 6,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt1474684",
-          "plex": {
-            "guid": "5d9c07f846115600200a611b",
-            "slug": "luther"
-          },
-          "slug": "luther",
-          "tmdb": 1426,
-          "tvdb": 159591,
-          "trakt": 1417
-        },
-        "year": 2010,
-        "title": "Luther",
-        "aired_episodes": 20
-      }
-    },
-    {
-      "id": 14243574143,
-      "watched_at": "2026-08-11T19:22:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt1623895",
-          "plex": {
-            "guid": "5d9c0b942192ba001f32fec0"
-          },
-          "tmdb": 65198,
-          "tvdb": 2236871,
-          "trakt": 76065
-        },
-        "title": "Episode 5",
-        "number": 5,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt1474684",
-          "plex": {
-            "guid": "5d9c07f846115600200a611b",
-            "slug": "luther"
-          },
-          "slug": "luther",
-          "tmdb": 1426,
-          "tvdb": 159591,
-          "trakt": 1417
-        },
-        "year": 2010,
-        "title": "Luther",
-        "aired_episodes": 20
-      }
-    },
-    {
-      "id": 14243574142,
-      "watched_at": "2026-08-11T19:22:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt1607149",
-          "plex": {
-            "guid": "5d9c0b944eefaa001f5fad69"
-          },
-          "tmdb": 65199,
-          "tvdb": 2236861,
-          "trakt": 76064
-        },
-        "title": "Episode 4",
-        "number": 4,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt1474684",
-          "plex": {
-            "guid": "5d9c07f846115600200a611b",
-            "slug": "luther"
-          },
-          "slug": "luther",
-          "tmdb": 1426,
-          "tvdb": 159591,
-          "trakt": 1417
-        },
-        "year": 2010,
-        "title": "Luther",
-        "aired_episodes": 20
-      }
-    },
-    {
-      "id": 14243574141,
-      "watched_at": "2026-08-11T19:22:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt1607148",
-          "plex": {
-            "guid": "5d9c0b944eefaa001f5fad6d"
-          },
-          "tmdb": 65202,
-          "tvdb": 2229571,
-          "trakt": 76063
-        },
-        "title": "Episode 3",
-        "number": 3,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt1474684",
-          "plex": {
-            "guid": "5d9c07f846115600200a611b",
-            "slug": "luther"
-          },
-          "slug": "luther",
-          "tmdb": 1426,
-          "tvdb": 159591,
-          "trakt": 1417
-        },
-        "year": 2010,
-        "title": "Luther",
-        "aired_episodes": 20
-      }
-    },
-    {
-      "id": 14243574140,
-      "watched_at": "2026-08-11T19:22:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt1622886",
-          "plex": {
-            "guid": "5d9c0b942192ba001f32fed5"
-          },
-          "tmdb": 65201,
-          "tvdb": 2177951,
-          "trakt": 76062
-        },
-        "title": "Episode 2",
-        "number": 2,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt1474684",
-          "plex": {
-            "guid": "5d9c07f846115600200a611b",
-            "slug": "luther"
-          },
-          "slug": "luther",
-          "tmdb": 1426,
-          "tvdb": 159591,
-          "trakt": 1417
-        },
-        "year": 2010,
-        "title": "Luther",
-        "aired_episodes": 20
-      }
-    },
-    {
-      "id": 14243574139,
-      "watched_at": "2026-08-11T19:22:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt1622278",
-          "plex": {
-            "guid": "5d9c0b942192ba001f32fec4"
-          },
-          "tmdb": 65200,
-          "tvdb": 2140041,
-          "trakt": 76061
-        },
-        "title": "Episode 1",
-        "number": 1,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt1474684",
-          "plex": {
-            "guid": "5d9c07f846115600200a611b",
-            "slug": "luther"
-          },
-          "slug": "luther",
-          "tmdb": 1426,
-          "tvdb": 159591,
-          "trakt": 1417
-        },
-        "year": 2010,
-        "title": "Luther",
-        "aired_episodes": 20
-      }
-    },
-    {
-      "id": 14243574138,
+      "id": 440285898775562,
       "watched_at": "2026-08-11T19:22:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -3140,7 +2780,7 @@
       }
     },
     {
-      "id": 14243574137,
+      "id": 440285496122378,
       "watched_at": "2026-08-11T19:22:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -3176,7 +2816,7 @@
       }
     },
     {
-      "id": 14243574136,
+      "id": 440284959251466,
       "watched_at": "2026-08-11T19:22:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -3212,7 +2852,7 @@
       }
     },
     {
-      "id": 14243574135,
+      "id": 440284556598282,
       "watched_at": "2026-08-11T19:22:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -3248,7 +2888,7 @@
       }
     },
     {
-      "id": 14243574134,
+      "id": 233354911325194,
       "watched_at": "2026-08-11T19:22:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -3284,7 +2924,7 @@
       }
     },
     {
-      "id": 14243574133,
+      "id": 233354777107466,
       "watched_at": "2026-08-11T19:22:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -3320,7 +2960,511 @@
       }
     },
     {
-      "id": 14233622631,
+      "id": 12409579805706,
+      "watched_at": "2026-08-11T19:22:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt2922128",
+          "plex": {
+            "guid": "5d9c0b944eefaa001f5fad71"
+          },
+          "tmdb": 65211,
+          "tvdb": 4430315,
+          "trakt": 76074
+        },
+        "title": "Episode 4",
+        "number": 4,
+        "season": 3
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt1474684",
+          "plex": {
+            "guid": "5d9c07f846115600200a611b",
+            "slug": "luther"
+          },
+          "slug": "luther",
+          "tmdb": 1426,
+          "tvdb": 159591,
+          "trakt": 1417
+        },
+        "year": 2010,
+        "title": "Luther",
+        "aired_episodes": 20
+      }
+    },
+    {
+      "id": 12409445587978,
+      "watched_at": "2026-08-11T19:22:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt2740968",
+          "plex": {
+            "guid": "5d9c0b944eefaa001f5fad56"
+          },
+          "tmdb": 65210,
+          "tvdb": 4430314,
+          "trakt": 76073
+        },
+        "title": "Episode 3",
+        "number": 3,
+        "season": 3
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt1474684",
+          "plex": {
+            "guid": "5d9c07f846115600200a611b",
+            "slug": "luther"
+          },
+          "slug": "luther",
+          "tmdb": 1426,
+          "tvdb": 159591,
+          "trakt": 1417
+        },
+        "year": 2010,
+        "title": "Luther",
+        "aired_episodes": 20
+      }
+    },
+    {
+      "id": 12409311370250,
+      "watched_at": "2026-08-11T19:22:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt2808666",
+          "plex": {
+            "guid": "5d9c0b944eefaa001f5fad61"
+          },
+          "tmdb": 65209,
+          "tvdb": 4430313,
+          "trakt": 76072
+        },
+        "title": "Episode 2",
+        "number": 2,
+        "season": 3
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt1474684",
+          "plex": {
+            "guid": "5d9c07f846115600200a611b",
+            "slug": "luther"
+          },
+          "slug": "luther",
+          "tmdb": 1426,
+          "tvdb": 159591,
+          "trakt": 1417
+        },
+        "year": 2010,
+        "title": "Luther",
+        "aired_episodes": 20
+      }
+    },
+    {
+      "id": 12409177152522,
+      "watched_at": "2026-08-11T19:22:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt2546388",
+          "plex": {
+            "guid": "5d9c0b944eefaa001f5fad65"
+          },
+          "tmdb": 65208,
+          "tvdb": 4427694,
+          "trakt": 76071
+        },
+        "title": "Episode 1",
+        "number": 1,
+        "season": 3
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt1474684",
+          "plex": {
+            "guid": "5d9c07f846115600200a611b",
+            "slug": "luther"
+          },
+          "slug": "luther",
+          "tmdb": 1426,
+          "tvdb": 159591,
+          "trakt": 1417
+        },
+        "year": 2010,
+        "title": "Luther",
+        "aired_episodes": 20
+      }
+    },
+    {
+      "id": 12409042934794,
+      "watched_at": "2026-08-11T19:22:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt1837286",
+          "plex": {
+            "guid": "5d9c0b944eefaa001f5fad75"
+          },
+          "tmdb": 65207,
+          "tvdb": 4116125,
+          "trakt": 76070
+        },
+        "title": "Episode 4",
+        "number": 4,
+        "season": 2
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt1474684",
+          "plex": {
+            "guid": "5d9c07f846115600200a611b",
+            "slug": "luther"
+          },
+          "slug": "luther",
+          "tmdb": 1426,
+          "tvdb": 159591,
+          "trakt": 1417
+        },
+        "year": 2010,
+        "title": "Luther",
+        "aired_episodes": 20
+      }
+    },
+    {
+      "id": 12408908717066,
+      "watched_at": "2026-08-11T19:22:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt1837285",
+          "plex": {
+            "guid": "5d9c0b94ba2e21001f19bfef"
+          },
+          "tmdb": 65206,
+          "tvdb": 4116124,
+          "trakt": 76069
+        },
+        "title": "Episode 3",
+        "number": 3,
+        "season": 2
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt1474684",
+          "plex": {
+            "guid": "5d9c07f846115600200a611b",
+            "slug": "luther"
+          },
+          "slug": "luther",
+          "tmdb": 1426,
+          "tvdb": 159591,
+          "trakt": 1417
+        },
+        "year": 2010,
+        "title": "Luther",
+        "aired_episodes": 20
+      }
+    },
+    {
+      "id": 12408774499338,
+      "watched_at": "2026-08-11T19:22:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt1837284",
+          "plex": {
+            "guid": "5d9c0b94ba2e21001f19bfe7"
+          },
+          "tmdb": 65205,
+          "tvdb": 4116123,
+          "trakt": 76068
+        },
+        "title": "Episode 2",
+        "number": 2,
+        "season": 2
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt1474684",
+          "plex": {
+            "guid": "5d9c07f846115600200a611b",
+            "slug": "luther"
+          },
+          "slug": "luther",
+          "tmdb": 1426,
+          "tvdb": 159591,
+          "trakt": 1417
+        },
+        "year": 2010,
+        "title": "Luther",
+        "aired_episodes": 20
+      }
+    },
+    {
+      "id": 12408640281610,
+      "watched_at": "2026-08-11T19:22:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt1837283",
+          "plex": {
+            "guid": "5d9c0b94ba2e21001f19bfeb"
+          },
+          "tmdb": 65204,
+          "tvdb": 4111398,
+          "trakt": 76067
+        },
+        "title": "Episode 1",
+        "number": 1,
+        "season": 2
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt1474684",
+          "plex": {
+            "guid": "5d9c07f846115600200a611b",
+            "slug": "luther"
+          },
+          "slug": "luther",
+          "tmdb": 1426,
+          "tvdb": 159591,
+          "trakt": 1417
+        },
+        "year": 2010,
+        "title": "Luther",
+        "aired_episodes": 20
+      }
+    },
+    {
+      "id": 12408506063882,
+      "watched_at": "2026-08-11T19:22:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt1623896",
+          "plex": {
+            "guid": "5d9c0b942192ba001f32fecb"
+          },
+          "tmdb": 65203,
+          "tvdb": 2236881,
+          "trakt": 76066
+        },
+        "title": "Episode 6",
+        "number": 6,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt1474684",
+          "plex": {
+            "guid": "5d9c07f846115600200a611b",
+            "slug": "luther"
+          },
+          "slug": "luther",
+          "tmdb": 1426,
+          "tvdb": 159591,
+          "trakt": 1417
+        },
+        "year": 2010,
+        "title": "Luther",
+        "aired_episodes": 20
+      }
+    },
+    {
+      "id": 12408371846154,
+      "watched_at": "2026-08-11T19:22:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt1623895",
+          "plex": {
+            "guid": "5d9c0b942192ba001f32fec0"
+          },
+          "tmdb": 65198,
+          "tvdb": 2236871,
+          "trakt": 76065
+        },
+        "title": "Episode 5",
+        "number": 5,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt1474684",
+          "plex": {
+            "guid": "5d9c07f846115600200a611b",
+            "slug": "luther"
+          },
+          "slug": "luther",
+          "tmdb": 1426,
+          "tvdb": 159591,
+          "trakt": 1417
+        },
+        "year": 2010,
+        "title": "Luther",
+        "aired_episodes": 20
+      }
+    },
+    {
+      "id": 12408237628426,
+      "watched_at": "2026-08-11T19:22:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt1607149",
+          "plex": {
+            "guid": "5d9c0b944eefaa001f5fad69"
+          },
+          "tmdb": 65199,
+          "tvdb": 2236861,
+          "trakt": 76064
+        },
+        "title": "Episode 4",
+        "number": 4,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt1474684",
+          "plex": {
+            "guid": "5d9c07f846115600200a611b",
+            "slug": "luther"
+          },
+          "slug": "luther",
+          "tmdb": 1426,
+          "tvdb": 159591,
+          "trakt": 1417
+        },
+        "year": 2010,
+        "title": "Luther",
+        "aired_episodes": 20
+      }
+    },
+    {
+      "id": 12408103410698,
+      "watched_at": "2026-08-11T19:22:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt1607148",
+          "plex": {
+            "guid": "5d9c0b944eefaa001f5fad6d"
+          },
+          "tmdb": 65202,
+          "tvdb": 2229571,
+          "trakt": 76063
+        },
+        "title": "Episode 3",
+        "number": 3,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt1474684",
+          "plex": {
+            "guid": "5d9c07f846115600200a611b",
+            "slug": "luther"
+          },
+          "slug": "luther",
+          "tmdb": 1426,
+          "tvdb": 159591,
+          "trakt": 1417
+        },
+        "year": 2010,
+        "title": "Luther",
+        "aired_episodes": 20
+      }
+    },
+    {
+      "id": 12407969192970,
+      "watched_at": "2026-08-11T19:22:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt1622886",
+          "plex": {
+            "guid": "5d9c0b942192ba001f32fed5"
+          },
+          "tmdb": 65201,
+          "tvdb": 2177951,
+          "trakt": 76062
+        },
+        "title": "Episode 2",
+        "number": 2,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt1474684",
+          "plex": {
+            "guid": "5d9c07f846115600200a611b",
+            "slug": "luther"
+          },
+          "slug": "luther",
+          "tmdb": 1426,
+          "tvdb": 159591,
+          "trakt": 1417
+        },
+        "year": 2010,
+        "title": "Luther",
+        "aired_episodes": 20
+      }
+    },
+    {
+      "id": 12407834975242,
+      "watched_at": "2026-08-11T19:22:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt1622278",
+          "plex": {
+            "guid": "5d9c0b942192ba001f32fec4"
+          },
+          "tmdb": 65200,
+          "tvdb": 2140041,
+          "trakt": 76061
+        },
+        "title": "Episode 1",
+        "number": 1,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt1474684",
+          "plex": {
+            "guid": "5d9c07f846115600200a611b",
+            "slug": "luther"
+          },
+          "slug": "luther",
+          "tmdb": 1426,
+          "tvdb": 159591,
+          "trakt": 1417
+        },
+        "year": 2010,
+        "title": "Luther",
+        "aired_episodes": 20
+      }
+    },
+    {
+      "id": 12408103408834,
       "watched_at": "2026-08-10T12:18:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -3356,7 +3500,7 @@
       }
     },
     {
-      "id": 14233609013,
+      "id": 12407969191106,
       "watched_at": "2026-08-10T12:18:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -3392,7 +3536,7 @@
       }
     },
     {
-      "id": 14233584373,
+      "id": 12407834973378,
       "watched_at": "2026-08-10T12:18:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -3428,7 +3572,7 @@
       }
     },
     {
-      "id": 14081679492,
+      "id": 796102330173177,
       "watched_at": "2026-07-27T16:25:00.000Z",
       "action": "watch",
       "type": "episode",
@@ -3444,150 +3588,6 @@
         },
         "title": "Reclamation",
         "number": 8,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt11743610",
-          "plex": {
-            "guid": "6050e8434e71c2002c6d9ab6",
-            "slug": "the-terminal-list"
-          },
-          "slug": "the-terminal-list",
-          "tmdb": 120911,
-          "tvdb": 399917,
-          "trakt": 170081
-        },
-        "year": 2022,
-        "title": "The Terminal List",
-        "aired_episodes": 16
-      }
-    },
-    {
-      "id": 14081679491,
-      "watched_at": "2026-07-27T16:25:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt15073172",
-          "plex": {
-            "guid": "62655026231f9b61bdd34386"
-          },
-          "tmdb": 3510220,
-          "tvdb": 9010228,
-          "trakt": 5915034
-        },
-        "title": "Extinction",
-        "number": 7,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt11743610",
-          "plex": {
-            "guid": "6050e8434e71c2002c6d9ab6",
-            "slug": "the-terminal-list"
-          },
-          "slug": "the-terminal-list",
-          "tmdb": 120911,
-          "tvdb": 399917,
-          "trakt": 170081
-        },
-        "year": 2022,
-        "title": "The Terminal List",
-        "aired_episodes": 16
-      }
-    },
-    {
-      "id": 14081679490,
-      "watched_at": "2026-07-27T16:25:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt14940362",
-          "plex": {
-            "guid": "62655027231f9b61bdd34388"
-          },
-          "tmdb": 3510219,
-          "tvdb": 9010227,
-          "trakt": 5915028
-        },
-        "title": "Transience",
-        "number": 6,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt11743610",
-          "plex": {
-            "guid": "6050e8434e71c2002c6d9ab6",
-            "slug": "the-terminal-list"
-          },
-          "slug": "the-terminal-list",
-          "tmdb": 120911,
-          "tvdb": 399917,
-          "trakt": 170081
-        },
-        "year": 2022,
-        "title": "The Terminal List",
-        "aired_episodes": 16
-      }
-    },
-    {
-      "id": 14081679489,
-      "watched_at": "2026-07-27T16:25:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt14940354",
-          "plex": {
-            "guid": "62655027231f9b61bdd34389"
-          },
-          "tmdb": 3510217,
-          "tvdb": 9010226,
-          "trakt": 5915019
-        },
-        "title": "Disruption",
-        "number": 5,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt11743610",
-          "plex": {
-            "guid": "6050e8434e71c2002c6d9ab6",
-            "slug": "the-terminal-list"
-          },
-          "slug": "the-terminal-list",
-          "tmdb": 120911,
-          "tvdb": 399917,
-          "trakt": 170081
-        },
-        "year": 2022,
-        "title": "The Terminal List",
-        "aired_episodes": 16
-      }
-    },
-    {
-      "id": 14081679488,
-      "watched_at": "2026-07-27T16:25:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt14735290",
-          "plex": {
-            "guid": "62655028231f9b61bdd3438a"
-          },
-          "tmdb": 3510216,
-          "tvdb": 9010225,
-          "trakt": 5914994
-        },
-        "title": "Detachment",
-        "number": 4,
         "season": 1
       },
       "show": {
