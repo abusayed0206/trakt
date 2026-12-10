@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-11-20T14:20:20.110054+00:00",
+    "fetched_at": "2026-12-10T21:17:57.871614+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/watchlist/all.json",
@@ -11,263 +11,21 @@
       "type": "movie",
       "movie": {
         "ids": {
-          "imdb": "tt1562872",
+          "imdb": "tt38686316",
           "plex": {
-            "guid": "5d7768a10ea56a001e2a811c",
-            "slug": "zindagi-na-milegi-dobara"
+            "guid": "68f9e41c287b1bab5515ad48",
+            "slug": "archangel-2026-1"
           },
-          "slug": "zindagi-na-milegi-dobara-2011",
-          "tmdb": 61202,
-          "trakt": 43899
-        },
-        "year": 2011,
-        "title": "Zindagi Na Milegi Dobara"
-      },
-      "rank": 9,
-      "id": 1202044564,
-      "listed_at": "2025-03-25T18:35:34.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "movie",
-      "movie": {
-        "ids": {
-          "imdb": "tt0368909",
-          "plex": {
-            "guid": "5d7768334de0ee001fccaf84",
-            "slug": "ong-bak-the-thai-warrior"
-          },
-          "slug": "ong-bak-2003",
-          "tmdb": 9316,
-          "trakt": 4614
-        },
-        "year": 2003,
-        "title": "Ong-Bak"
-      },
-      "rank": 9,
-      "id": 1278771354,
-      "listed_at": "2025-07-15T15:09:18.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "movie",
-      "movie": {
-        "ids": {
-          "imdb": "tt0785035",
-          "plex": {
-            "guid": "5d9f3524dfd12800208a03a3",
-            "slug": "ong-bak-2"
-          },
-          "slug": "ong-bak-2-2008",
-          "tmdb": 16353,
-          "trakt": 10067
-        },
-        "year": 2008,
-        "title": "Ong Bak 2"
-      },
-      "rank": 10,
-      "id": 1278771456,
-      "listed_at": "2025-07-15T15:09:21.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "movie",
-      "movie": {
-        "ids": {
-          "imdb": "tt0338013",
-          "plex": {
-            "guid": "5d776824880197001ec901aa",
-            "slug": "eternal-sunshine-of-the-spotless-mind"
-          },
-          "slug": "eternal-sunshine-of-the-spotless-mind-2004",
-          "tmdb": 38,
-          "trakt": 29
-        },
-        "year": 2004,
-        "title": "Eternal Sunshine of the Spotless Mind"
-      },
-      "rank": 11,
-      "id": 1217854846,
-      "listed_at": "2025-05-01T18:10:36.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "movie",
-      "movie": {
-        "ids": {
-          "imdb": "tt0327785",
-          "plex": {
-            "guid": "5d77706931d95e001f1a0ce3",
-            "slug": "the-killers-game"
-          },
-          "slug": "the-killer-s-game-2024",
-          "tmdb": 507241,
-          "trakt": 354420
-        },
-        "year": 2024,
-        "title": "The Killer's Game"
-      },
-      "rank": 11,
-      "id": 1262325571,
-      "listed_at": "2025-06-26T08:19:18.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "movie",
-      "movie": {
-        "ids": {
-          "imdb": "tt1653690",
-          "plex": {
-            "guid": "5e397c06f2b1d9003feca857",
-            "slug": "ong-bak-3"
-          },
-          "slug": "ong-bak-3-2010",
-          "tmdb": 43209,
-          "trakt": 29007
-        },
-        "year": 2010,
-        "title": "Ong Bak 3"
-      },
-      "rank": 11,
-      "id": 1278771459,
-      "listed_at": "2025-07-15T15:09:27.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "movie",
-      "movie": {
-        "ids": {
-          "imdb": "tt9619824",
-          "plex": {
-            "guid": "5d7770b26afb3d002061fe13",
-            "slug": "final-destination-bloodlines"
-          },
-          "slug": "final-destination-bloodlines-2025",
-          "tmdb": 574475,
-          "trakt": 425097
-        },
-        "year": 2025,
-        "title": "Final Destination Bloodlines"
-      },
-      "rank": 13,
-      "id": 1281569913,
-      "listed_at": "2025-07-19T07:18:25.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "movie",
-      "movie": {
-        "ids": {
-          "imdb": "tt0414982",
-          "plex": {
-            "guid": "5d77683285719b001f3a31e0",
-            "slug": "final-destination-3"
-          },
-          "slug": "final-destination-3-2006",
-          "tmdb": 9286,
-          "trakt": 4586
-        },
-        "year": 2006,
-        "title": "Final Destination 3"
-      },
-      "rank": 18,
-      "id": 1283823239,
-      "listed_at": "2025-07-21T13:46:22.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "movie",
-      "movie": {
-        "ids": {
-          "imdb": "tt1144884",
-          "plex": {
-            "guid": "5d7768446f4521001ea9f178",
-            "slug": "the-final-destination"
-          },
-          "slug": "the-final-destination-2009",
-          "tmdb": 19912,
-          "trakt": 12223
-        },
-        "year": 2009,
-        "title": "The Final Destination"
-      },
-      "rank": 19,
-      "id": 1283823242,
-      "listed_at": "2025-07-21T13:46:24.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "movie",
-      "movie": {
-        "ids": {
-          "imdb": "tt1622979",
-          "plex": {
-            "guid": "5d776898d11dd300202284a5",
-            "slug": "final-destination-5"
-          },
-          "slug": "final-destination-5-2011",
-          "tmdb": 55779,
-          "trakt": 39712
-        },
-        "year": 2011,
-        "title": "Final Destination 5"
-      },
-      "rank": 20,
-      "id": 1283823253,
-      "listed_at": "2025-07-21T13:46:26.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "movie",
-      "movie": {
-        "ids": {
-          "imdb": "tt26342662",
-          "plex": {
-            "guid": "63bc25bf8bef97055b4015d9",
-            "slug": "m3gan-2-0"
-          },
-          "slug": "m3gan-2-0-2025",
-          "tmdb": 1071585,
-          "trakt": 861568
-        },
-        "year": 2025,
-        "title": "M3GAN 2.0"
-      },
-      "rank": 20,
-      "id": 1285064024,
-      "listed_at": "2025-07-22T20:03:39.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "movie",
-      "movie": {
-        "ids": {
-          "imdb": "tt31378509",
-          "plex": {
-            "guid": "65d514b7e0e20b8c84ece2f6",
-            "slug": "dune-messiah-2026"
-          },
-          "slug": "dune-part-three-2026",
-          "tmdb": 1170608,
-          "trakt": 943606
+          "slug": "ghost-soldier-2026",
+          "tmdb": 1562642,
+          "trakt": 1289024
         },
         "year": 2026,
-        "title": "Dune: Part Three"
+        "title": "Ghost Soldier"
       },
-      "rank": 22,
-      "id": 1470921723,
-      "listed_at": "2026-05-27T18:07:20.000Z",
+      "rank": 32,
+      "id": 1562347902,
+      "listed_at": "2026-11-20T12:12:22.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -275,21 +33,21 @@
       "type": "movie",
       "movie": {
         "ids": {
-          "imdb": "tt8760708",
+          "imdb": "tt33764258",
           "plex": {
-            "guid": "5d77706981ba41001faefb19",
-            "slug": "m3gan"
+            "guid": "670cb74204e43056959bd4b3",
+            "slug": "the-odyssey-2026"
           },
-          "slug": "m3gan-2022",
-          "tmdb": 536554,
-          "trakt": 388074
+          "slug": "the-odyssey-2026",
+          "tmdb": 1368337,
+          "trakt": 1117351
         },
-        "year": 2022,
-        "title": "M3GAN"
+        "year": 2026,
+        "title": "The Odyssey"
       },
-      "rank": 23,
-      "id": 1285064215,
-      "listed_at": "2025-07-22T20:04:33.000Z",
+      "rank": 31,
+      "id": 1562347831,
+      "listed_at": "2026-11-20T12:10:37.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -297,115 +55,47 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt0286486",
+          "imdb": "tt2805096",
           "plex": {
-            "guid": "5d9c086c02391c001f5891c3",
-            "slug": "the-shield"
+            "guid": "5d9c08482df347001e3aed3c",
+            "slug": "chicago-p-d"
           },
-          "slug": "the-shield",
-          "tmdb": 1414,
-          "tvdb": 78261,
-          "trakt": 1405
-        },
-        "year": 2002,
-        "title": "The Shield",
-        "aired_episodes": 88
-      },
-      "rank": 24,
-      "id": 1484764166,
-      "listed_at": "2026-06-24T09:27:44.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
-          "imdb": "tt0407362",
-          "plex": {
-            "guid": "5d9c08cdba6eb9001fbaa78e",
-            "slug": "battlestar-galactica-1"
-          },
-          "slug": "battlestar-galactica-2004",
-          "tmdb": 1972,
-          "tvdb": 73545,
-          "trakt": 1959
-        },
-        "year": 2004,
-        "title": "Battlestar Galactica",
-        "aired_episodes": 73
-      },
-      "rank": 25,
-      "id": 1484764178,
-      "listed_at": "2026-06-24T09:27:45.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "movie",
-      "movie": {
-        "ids": {
-          "imdb": "tt8579674",
-          "plex": {
-            "guid": "5d77705edd931c001e38bde2",
-            "slug": "1917"
-          },
-          "slug": "1917-2019",
-          "tmdb": 530915,
-          "trakt": 382862
-        },
-        "year": 2019,
-        "title": "1917"
-      },
-      "rank": 26,
-      "id": 1285065122,
-      "listed_at": "2025-07-22T20:06:09.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
-          "imdb": "tt0185906",
-          "plex": {
-            "guid": "5d9c086fffd9ef001e994da4",
-            "slug": "band-of-brothers"
-          },
-          "slug": "band-of-brothers",
-          "tmdb": 4613,
-          "tvdb": 74205,
-          "trakt": 4589
-        },
-        "year": 2001,
-        "title": "Band of Brothers",
-        "aired_episodes": 10
-      },
-      "rank": 26,
-      "id": 1484764180,
-      "listed_at": "2026-06-24T09:27:46.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "movie",
-      "movie": {
-        "ids": {
-          "imdb": "tt2310332",
-          "plex": {
-            "guid": "5d77697d47dd6e001f6c6178",
-            "slug": "the-hobbit-the-battle-of-the-five-armies"
-          },
-          "slug": "the-hobbit-the-battle-of-the-five-armies-2014",
-          "tmdb": 122917,
-          "trakt": 84900
+          "slug": "chicago-p-d",
+          "tmdb": 58841,
+          "tvdb": 269641,
+          "trakt": 58454
         },
         "year": 2014,
-        "title": "The Hobbit: The Battle of the Five Armies"
+        "title": "Chicago P.D.",
+        "aired_episodes": 272
       },
-      "rank": 27,
-      "id": 1285065712,
-      "listed_at": "2025-07-22T20:07:01.000Z",
+      "rank": 30,
+      "id": 1484764186,
+      "listed_at": "2026-06-24T09:27:49.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt7235466",
+          "plex": {
+            "guid": "5d9c08e9705e7a001e6e645b",
+            "slug": "9-1-1"
+          },
+          "slug": "9-1-1",
+          "tmdb": 75219,
+          "tvdb": 337907,
+          "trakt": 125308
+        },
+        "year": 2018,
+        "title": "9-1-1",
+        "aired_episodes": 148
+      },
+      "rank": 29,
+      "id": 1484764184,
+      "listed_at": "2026-06-24T09:27:48.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -461,23 +151,23 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt7235466",
+          "imdb": "tt0185906",
           "plex": {
-            "guid": "5d9c08e9705e7a001e6e645b",
-            "slug": "9-1-1"
+            "guid": "5d9c086fffd9ef001e994da4",
+            "slug": "band-of-brothers"
           },
-          "slug": "9-1-1",
-          "tmdb": 75219,
-          "tvdb": 337907,
-          "trakt": 125308
+          "slug": "band-of-brothers",
+          "tmdb": 4613,
+          "tvdb": 74205,
+          "trakt": 4589
         },
-        "year": 2018,
-        "title": "9-1-1",
-        "aired_episodes": 148
+        "year": 2001,
+        "title": "Band of Brothers",
+        "aired_episodes": 10
       },
-      "rank": 29,
-      "id": 1484764184,
-      "listed_at": "2026-06-24T09:27:48.000Z",
+      "rank": 26,
+      "id": 1484764180,
+      "listed_at": "2026-06-24T09:27:46.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -485,23 +175,91 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt2805096",
+          "imdb": "tt0407362",
           "plex": {
-            "guid": "5d9c08482df347001e3aed3c",
-            "slug": "chicago-p-d"
+            "guid": "5d9c08cdba6eb9001fbaa78e",
+            "slug": "battlestar-galactica-1"
           },
-          "slug": "chicago-p-d",
-          "tmdb": 58841,
-          "tvdb": 269641,
-          "trakt": 58454
+          "slug": "battlestar-galactica-2004",
+          "tmdb": 1972,
+          "tvdb": 73545,
+          "trakt": 1959
+        },
+        "year": 2004,
+        "title": "Battlestar Galactica",
+        "aired_episodes": 73
+      },
+      "rank": 25,
+      "id": 1484764178,
+      "listed_at": "2026-06-24T09:27:45.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt0286486",
+          "plex": {
+            "guid": "5d9c086c02391c001f5891c3",
+            "slug": "the-shield"
+          },
+          "slug": "the-shield",
+          "tmdb": 1414,
+          "tvdb": 78261,
+          "trakt": 1405
+        },
+        "year": 2002,
+        "title": "The Shield",
+        "aired_episodes": 88
+      },
+      "rank": 24,
+      "id": 1484764166,
+      "listed_at": "2026-06-24T09:27:44.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt31378509",
+          "plex": {
+            "guid": "65d514b7e0e20b8c84ece2f6",
+            "slug": "dune-messiah-2026"
+          },
+          "slug": "dune-part-three-2026",
+          "tmdb": 1170608,
+          "trakt": 943606
+        },
+        "year": 2026,
+        "title": "Dune: Part Three"
+      },
+      "rank": 22,
+      "id": 1470921723,
+      "listed_at": "2026-05-27T18:07:20.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt2310332",
+          "plex": {
+            "guid": "5d77697d47dd6e001f6c6178",
+            "slug": "the-hobbit-the-battle-of-the-five-armies"
+          },
+          "slug": "the-hobbit-the-battle-of-the-five-armies-2014",
+          "tmdb": 122917,
+          "trakt": 84900
         },
         "year": 2014,
-        "title": "Chicago P.D.",
-        "aired_episodes": 271
+        "title": "The Hobbit: The Battle of the Five Armies"
       },
-      "rank": 30,
-      "id": 1484764186,
-      "listed_at": "2026-06-24T09:27:49.000Z",
+      "rank": 27,
+      "id": 1285065712,
+      "listed_at": "2025-07-22T20:07:01.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -509,21 +267,21 @@
       "type": "movie",
       "movie": {
         "ids": {
-          "imdb": "tt33764258",
+          "imdb": "tt8579674",
           "plex": {
-            "guid": "670cb74204e43056959bd4b3",
-            "slug": "the-odyssey-2026"
+            "guid": "5d77705edd931c001e38bde2",
+            "slug": "1917"
           },
-          "slug": "the-odyssey-2026",
-          "tmdb": 1368337,
-          "trakt": 1117351
+          "slug": "1917-2019",
+          "tmdb": 530915,
+          "trakt": 382862
         },
-        "year": 2026,
-        "title": "The Odyssey"
+        "year": 2019,
+        "title": "1917"
       },
-      "rank": 31,
-      "id": 1562347831,
-      "listed_at": "2026-11-20T12:10:37.000Z",
+      "rank": 26,
+      "id": 1285065122,
+      "listed_at": "2025-07-22T20:06:09.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -531,21 +289,263 @@
       "type": "movie",
       "movie": {
         "ids": {
-          "imdb": "tt38686316",
+          "imdb": "tt8760708",
           "plex": {
-            "guid": "68f9e41c287b1bab5515ad48",
-            "slug": "archangel-2026-1"
+            "guid": "5d77706981ba41001faefb19",
+            "slug": "m3gan"
           },
-          "slug": "ghost-soldier-2026",
-          "tmdb": 1562642,
-          "trakt": 1289024
+          "slug": "m3gan-2022",
+          "tmdb": 536554,
+          "trakt": 388074
         },
-        "year": 2026,
-        "title": "Ghost Soldier"
+        "year": 2022,
+        "title": "M3GAN"
       },
-      "rank": 32,
-      "id": 1562347902,
-      "listed_at": "2026-11-20T12:12:22.000Z",
+      "rank": 23,
+      "id": 1285064215,
+      "listed_at": "2025-07-22T20:04:33.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt26342662",
+          "plex": {
+            "guid": "63bc25bf8bef97055b4015d9",
+            "slug": "m3gan-2-0"
+          },
+          "slug": "m3gan-2-0-2025",
+          "tmdb": 1071585,
+          "trakt": 861568
+        },
+        "year": 2025,
+        "title": "M3GAN 2.0"
+      },
+      "rank": 20,
+      "id": 1285064024,
+      "listed_at": "2025-07-22T20:03:39.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt1622979",
+          "plex": {
+            "guid": "5d776898d11dd300202284a5",
+            "slug": "final-destination-5"
+          },
+          "slug": "final-destination-5-2011",
+          "tmdb": 55779,
+          "trakt": 39712
+        },
+        "year": 2011,
+        "title": "Final Destination 5"
+      },
+      "rank": 20,
+      "id": 1283823253,
+      "listed_at": "2025-07-21T13:46:26.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt1144884",
+          "plex": {
+            "guid": "5d7768446f4521001ea9f178",
+            "slug": "the-final-destination"
+          },
+          "slug": "the-final-destination-2009",
+          "tmdb": 19912,
+          "trakt": 12223
+        },
+        "year": 2009,
+        "title": "The Final Destination"
+      },
+      "rank": 19,
+      "id": 1283823242,
+      "listed_at": "2025-07-21T13:46:24.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt0414982",
+          "plex": {
+            "guid": "5d77683285719b001f3a31e0",
+            "slug": "final-destination-3"
+          },
+          "slug": "final-destination-3-2006",
+          "tmdb": 9286,
+          "trakt": 4586
+        },
+        "year": 2006,
+        "title": "Final Destination 3"
+      },
+      "rank": 18,
+      "id": 1283823239,
+      "listed_at": "2025-07-21T13:46:22.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt9619824",
+          "plex": {
+            "guid": "5d7770b26afb3d002061fe13",
+            "slug": "final-destination-bloodlines"
+          },
+          "slug": "final-destination-bloodlines-2025",
+          "tmdb": 574475,
+          "trakt": 425097
+        },
+        "year": 2025,
+        "title": "Final Destination Bloodlines"
+      },
+      "rank": 13,
+      "id": 1281569913,
+      "listed_at": "2025-07-19T07:18:25.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt1653690",
+          "plex": {
+            "guid": "5e397c06f2b1d9003feca857",
+            "slug": "ong-bak-3"
+          },
+          "slug": "ong-bak-3-2010",
+          "tmdb": 43209,
+          "trakt": 29007
+        },
+        "year": 2010,
+        "title": "Ong Bak 3"
+      },
+      "rank": 11,
+      "id": 1278771459,
+      "listed_at": "2025-07-15T15:09:27.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt0785035",
+          "plex": {
+            "guid": "5d9f3524dfd12800208a03a3",
+            "slug": "ong-bak-2"
+          },
+          "slug": "ong-bak-2-2008",
+          "tmdb": 16353,
+          "trakt": 10067
+        },
+        "year": 2008,
+        "title": "Ong Bak 2"
+      },
+      "rank": 10,
+      "id": 1278771456,
+      "listed_at": "2025-07-15T15:09:21.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt0368909",
+          "plex": {
+            "guid": "5d7768334de0ee001fccaf84",
+            "slug": "ong-bak-the-thai-warrior"
+          },
+          "slug": "ong-bak-2003",
+          "tmdb": 9316,
+          "trakt": 4614
+        },
+        "year": 2003,
+        "title": "Ong-Bak"
+      },
+      "rank": 9,
+      "id": 1278771354,
+      "listed_at": "2025-07-15T15:09:18.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt0327785",
+          "plex": {
+            "guid": "5d77706931d95e001f1a0ce3",
+            "slug": "the-killers-game"
+          },
+          "slug": "the-killer-s-game-2024",
+          "tmdb": 507241,
+          "trakt": 354420
+        },
+        "year": 2024,
+        "title": "The Killer's Game"
+      },
+      "rank": 11,
+      "id": 1262325571,
+      "listed_at": "2025-06-26T08:19:18.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt0338013",
+          "plex": {
+            "guid": "5d776824880197001ec901aa",
+            "slug": "eternal-sunshine-of-the-spotless-mind"
+          },
+          "slug": "eternal-sunshine-of-the-spotless-mind-2004",
+          "tmdb": 38,
+          "trakt": 29
+        },
+        "year": 2004,
+        "title": "Eternal Sunshine of the Spotless Mind"
+      },
+      "rank": 11,
+      "id": 1217854846,
+      "listed_at": "2025-05-01T18:10:36.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt1562872",
+          "plex": {
+            "guid": "5d7768a10ea56a001e2a811c",
+            "slug": "zindagi-na-milegi-dobara"
+          },
+          "slug": "zindagi-na-milegi-dobara-2011",
+          "tmdb": 61202,
+          "trakt": 43899
+        },
+        "year": 2011,
+        "title": "Zindagi Na Milegi Dobara"
+      },
+      "rank": 9,
+      "id": 1202044564,
+      "listed_at": "2025-03-25T18:35:34.000Z",
       "notes": null,
       "my_rating": null
     }

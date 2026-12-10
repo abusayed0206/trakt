@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-06T14:40:06.333567+00:00",
+    "fetched_at": "2026-12-10T21:18:06.915260+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/lists/action-movies-archive_items.json",
@@ -2849,28 +2849,6 @@
       "type": "movie",
       "movie": {
         "ids": {
-          "imdb": "tt25434834",
-          "plex": {
-            "guid": "63b5a3457f145589bbcaee8b",
-            "slug": "viduthalai-part-2"
-          },
-          "slug": "viduthalai-part-ii-2024",
-          "tmdb": 1020354,
-          "trakt": 820139
-        },
-        "year": 2024,
-        "title": "Viduthalai: Part II"
-      },
-      "rank": 1714,
-      "id": 1286142458,
-      "listed_at": "2025-07-23T20:45:01.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "movie",
-      "movie": {
-        "ids": {
           "imdb": "tt31789049",
           "plex": {
             "guid": "65f76989cfa6d7eea9c6b55b",
@@ -5064,6 +5042,28 @@
       "rank": 1630,
       "id": 1286142372,
       "listed_at": "2025-07-23T20:44:59.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt25434834",
+          "plex": {
+            "guid": "63b5a3457f145589bbcaee8b",
+            "slug": "viduthalai-part-2"
+          },
+          "slug": "viduthalai-part-ii-2024",
+          "tmdb": 1020354,
+          "trakt": 820139
+        },
+        "year": 2024,
+        "title": "Viduthalai: Part II"
+      },
+      "rank": 1714,
+      "id": 1286142458,
+      "listed_at": "2025-07-23T20:45:01.000Z",
       "notes": null,
       "my_rating": null
     },

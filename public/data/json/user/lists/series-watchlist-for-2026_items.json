@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-09T19:22:22.067634+00:00",
+    "fetched_at": "2026-12-10T21:17:58.682598+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/lists/series-watchlist-for-2026_items.json",
@@ -299,30 +299,6 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt0185906",
-          "plex": {
-            "guid": "5d9c086fffd9ef001e994da4",
-            "slug": "band-of-brothers"
-          },
-          "slug": "band-of-brothers",
-          "tmdb": 4613,
-          "tvdb": 74205,
-          "trakt": 4589
-        },
-        "year": 2001,
-        "title": "Band of Brothers",
-        "aired_episodes": 10
-      },
-      "rank": 43,
-      "id": 1153031436,
-      "listed_at": "2025-01-08T18:22:54.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
           "imdb": "tt9253284",
           "plex": {
             "guid": "5d9c09123c3f87001f35b9ca",
@@ -340,6 +316,30 @@
       "rank": 92,
       "id": 1484757256,
       "listed_at": "2026-06-24T09:13:29.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt0185906",
+          "plex": {
+            "guid": "5d9c086fffd9ef001e994da4",
+            "slug": "band-of-brothers"
+          },
+          "slug": "band-of-brothers",
+          "tmdb": 4613,
+          "tvdb": 74205,
+          "trakt": 4589
+        },
+        "year": 2001,
+        "title": "Band of Brothers",
+        "aired_episodes": 10
+      },
+      "rank": 43,
+      "id": 1153031436,
+      "listed_at": "2025-01-08T18:22:54.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -1415,7 +1415,7 @@
         },
         "year": 2014,
         "title": "Chicago P.D.",
-        "aired_episodes": 271
+        "aired_episodes": 272
       },
       "rank": 41,
       "id": 1153031321,
@@ -1679,7 +1679,7 @@
         },
         "year": 2015,
         "title": "Chicago Med",
-        "aired_episodes": 226
+        "aired_episodes": 227
       },
       "rank": 54,
       "id": 1283748591,
