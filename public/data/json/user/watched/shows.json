@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-10T21:17:57.600890+00:00",
+    "fetched_at": "2026-12-11T22:20:47.555045+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/watched/shows.json",
@@ -8,9 +8,9 @@
   },
   "data": [
     {
-      "plays": 5,
-      "last_watched_at": "2026-12-09T22:40:00.000Z",
-      "last_updated_at": "2026-12-09T22:40:00.000Z",
+      "plays": 8,
+      "last_watched_at": "2026-12-10T23:54:00.000Z",
+      "last_updated_at": "2026-12-10T23:54:00.000Z",
       "reset_at": null,
       "show": {
         "title": "The Mandalorian",
@@ -57,6 +57,21 @@
               "number": 5,
               "plays": 1,
               "last_watched_at": "2026-12-09T22:40:00.000Z"
+            },
+            {
+              "number": 6,
+              "plays": 1,
+              "last_watched_at": "2026-12-10T22:57:00.000Z"
+            },
+            {
+              "number": 7,
+              "plays": 1,
+              "last_watched_at": "2026-12-10T23:20:00.000Z"
+            },
+            {
+              "number": 8,
+              "plays": 1,
+              "last_watched_at": "2026-12-10T23:54:00.000Z"
             }
           ]
         }
@@ -126,7 +141,7 @@
           "tvdb": 452595,
           "trakt": 249647
         },
-        "aired_episodes": 16,
+        "aired_episodes": 17,
         "runtime": 50
       },
       "seasons": [

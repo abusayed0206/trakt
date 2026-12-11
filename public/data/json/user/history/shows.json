@@ -1,12 +1,120 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-10T21:17:56.797124+00:00",
+    "fetched_at": "2026-12-11T22:20:46.982618+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/history/shows.json",
     "count": 25
   },
   "data": [
+    {
+      "id": 508310127855034,
+      "watched_at": "2026-12-10T23:54:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt9121546",
+          "plex": {
+            "guid": "5e1621e8b0b6c1003fd4b494"
+          },
+          "tmdb": 2023593,
+          "tvdb": 7410449,
+          "trakt": 3770821
+        },
+        "title": "Chapter 8: Redemption",
+        "number": 8,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
+    {
+      "id": 508309993637272,
+      "watched_at": "2026-12-10T23:20:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt9121544",
+          "plex": {
+            "guid": "5e1621e8b0b6c1003fd4b498"
+          },
+          "tmdb": 1987337,
+          "tvdb": 7410445,
+          "trakt": 3770820
+        },
+        "title": "Chapter 7: The Reckoning",
+        "number": 7,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
+    {
+      "id": 508309859419521,
+      "watched_at": "2026-12-10T22:57:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt9121542",
+          "plex": {
+            "guid": "5e1621e8b0b6c1003fd4b490"
+          },
+          "tmdb": 1987336,
+          "tvdb": 7410442,
+          "trakt": 3770819
+        },
+        "title": "Chapter 6: The Prisoner",
+        "number": 6,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
     {
       "id": 508309725200336,
       "watched_at": "2026-12-09T22:40:00.000Z",
@@ -328,7 +436,7 @@
         },
         "year": 2025,
         "title": "Dexter: Resurrection",
-        "aired_episodes": 16
+        "aired_episodes": 17
       }
     },
     {
@@ -364,7 +472,7 @@
         },
         "year": 2025,
         "title": "Dexter: Resurrection",
-        "aired_episodes": 16
+        "aired_episodes": 17
       }
     },
     {
@@ -400,7 +508,7 @@
         },
         "year": 2025,
         "title": "Dexter: Resurrection",
-        "aired_episodes": 16
+        "aired_episodes": 17
       }
     },
     {
@@ -436,7 +544,7 @@
         },
         "year": 2025,
         "title": "Dexter: Resurrection",
-        "aired_episodes": 16
+        "aired_episodes": 17
       }
     },
     {
@@ -472,7 +580,7 @@
         },
         "year": 2025,
         "title": "Dexter: Resurrection",
-        "aired_episodes": 16
+        "aired_episodes": 17
       }
     },
     {
@@ -780,114 +888,6 @@
         },
         "title": "Brotherhood",
         "number": 7,
-        "season": 4
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt2193021",
-          "plex": {
-            "guid": "5d9c086c02391c001f5891cf",
-            "slug": "arrow"
-          },
-          "slug": "arrow",
-          "tmdb": 1412,
-          "tvdb": 257655,
-          "trakt": 1403
-        },
-        "year": 2012,
-        "title": "Arrow",
-        "aired_episodes": 170
-      }
-    },
-    {
-      "id": 1829009350106225,
-      "watched_at": "2026-11-10T21:37:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt38162679",
-          "plex": {
-            "guid": "68bcaddec308cbbf0af59ee5"
-          },
-          "tmdb": 7781685,
-          "tvdb": 11872315,
-          "trakt": 13610797
-        },
-        "title": "Risky Business",
-        "number": 1,
-        "season": 2
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt33043892",
-          "plex": {
-            "guid": "66aaeee739a7f8cce575083a",
-            "slug": "dexter-resurrection-1"
-          },
-          "slug": "dexter-resurrection",
-          "tmdb": 259909,
-          "tvdb": 452595,
-          "trakt": 249647
-        },
-        "year": 2025,
-        "title": "Dexter: Resurrection",
-        "aired_episodes": 16
-      }
-    },
-    {
-      "id": 268833757240432,
-      "watched_at": "2026-11-10T21:36:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt4859298",
-          "plex": {
-            "guid": "5d9c1278d4f2a9001f825faa"
-          },
-          "tmdb": 1105608,
-          "tvdb": 5330511,
-          "trakt": 1986583
-        },
-        "title": "Lost Souls",
-        "number": 6,
-        "season": 4
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt2193021",
-          "plex": {
-            "guid": "5d9c086c02391c001f5891cf",
-            "slug": "arrow"
-          },
-          "slug": "arrow",
-          "tmdb": 1412,
-          "tvdb": 257655,
-          "trakt": 1403
-        },
-        "year": 2012,
-        "title": "Arrow",
-        "aired_episodes": 170
-      }
-    },
-    {
-      "id": 265033248052993,
-      "watched_at": "2026-11-09T22:25:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt4859064",
-          "plex": {
-            "guid": "5d9c1278d4f2a9001f825fa2"
-          },
-          "tmdb": 1096645,
-          "tvdb": 5304698,
-          "trakt": 1958267
-        },
-        "title": "Haunted",
-        "number": 5,
         "season": 4
       },
       "show": {
