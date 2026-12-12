@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-10T21:17:58.682598+00:00",
+    "fetched_at": "2026-12-12T21:00:53.366283+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/lists/series-watchlist-for-2026_items.json",
@@ -1259,30 +1259,6 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt2402207",
-          "plex": {
-            "guid": "5d9c083c7b5c2e001e657660",
-            "slug": "the-last-ship"
-          },
-          "slug": "the-last-ship",
-          "tmdb": 60802,
-          "tvdb": 269533,
-          "trakt": 60360
-        },
-        "year": 2014,
-        "title": "The Last Ship",
-        "aired_episodes": 56
-      },
-      "rank": 71,
-      "id": 1286151520,
-      "listed_at": "2025-07-23T21:00:34.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
           "imdb": "tt0203259",
           "plex": {
             "guid": "5d9c0875e98e47001eb10c6a",
@@ -1300,6 +1276,30 @@
       "rank": 18,
       "id": 1133528027,
       "listed_at": "2024-12-04T17:14:17.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt2402207",
+          "plex": {
+            "guid": "5d9c083c7b5c2e001e657660",
+            "slug": "the-last-ship"
+          },
+          "slug": "the-last-ship",
+          "tmdb": 60802,
+          "tvdb": 269533,
+          "trakt": 60360
+        },
+        "year": 2014,
+        "title": "The Last Ship",
+        "aired_episodes": 56
+      },
+      "rank": 71,
+      "id": 1286151520,
+      "listed_at": "2025-07-23T21:00:34.000Z",
       "notes": null,
       "my_rating": null
     },

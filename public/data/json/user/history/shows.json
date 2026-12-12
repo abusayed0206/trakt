@@ -1,12 +1,48 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-11T22:20:46.982618+00:00",
+    "fetched_at": "2026-12-12T21:00:51.558497+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/history/shows.json",
     "count": 25
   },
   "data": [
+    {
+      "id": 1829010155458599,
+      "watched_at": "2026-12-12T20:23:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt41616869",
+          "plex": {
+            "guid": "6aa2ad2bbef2d87c6692df40"
+          },
+          "tmdb": 7784667,
+          "tvdb": 11894496,
+          "trakt": 13610803
+        },
+        "title": "Game On",
+        "number": 7,
+        "season": 2
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt33043892",
+          "plex": {
+            "guid": "66aaeee739a7f8cce575083a",
+            "slug": "dexter-resurrection-1"
+          },
+          "slug": "dexter-resurrection",
+          "tmdb": 259909,
+          "tvdb": 452595,
+          "trakt": 249647
+        },
+        "year": 2025,
+        "title": "Dexter: Resurrection",
+        "aired_episodes": 17
+      }
+    },
     {
       "id": 508310127855034,
       "watched_at": "2026-12-10T23:54:00.000Z",
@@ -869,42 +905,6 @@
         "year": 2026,
         "title": "Neagley",
         "aired_episodes": 8
-      }
-    },
-    {
-      "id": 270711597473033,
-      "watched_at": "2026-11-11T00:09:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt4859296",
-          "plex": {
-            "guid": "5d9c1278d4f2a9001f825f9a"
-          },
-          "tmdb": 1109035,
-          "tvdb": 5343120,
-          "trakt": 2000574
-        },
-        "title": "Brotherhood",
-        "number": 7,
-        "season": 4
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt2193021",
-          "plex": {
-            "guid": "5d9c086c02391c001f5891cf",
-            "slug": "arrow"
-          },
-          "slug": "arrow",
-          "tmdb": 1412,
-          "tvdb": 257655,
-          "trakt": 1403
-        },
-        "year": 2012,
-        "title": "Arrow",
-        "aired_episodes": 170
       }
     }
   ]
