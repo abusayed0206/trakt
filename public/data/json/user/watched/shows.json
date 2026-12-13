@@ -1,12 +1,127 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-12T21:00:52.304106+00:00",
+    "fetched_at": "2026-12-13T20:17:28.573682+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/watched/shows.json",
     "count": 25
   },
   "data": [
+    {
+      "plays": 16,
+      "last_watched_at": "2026-12-13T04:26:00.000Z",
+      "last_updated_at": "2026-12-13T04:26:00.000Z",
+      "reset_at": null,
+      "show": {
+        "title": "The Mandalorian",
+        "year": 2019,
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "aired_episodes": 24,
+        "runtime": 45
+      },
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "number": 1,
+              "plays": 1,
+              "last_watched_at": "2026-12-08T23:02:00.000Z"
+            },
+            {
+              "number": 2,
+              "plays": 1,
+              "last_watched_at": "2026-12-08T23:10:00.000Z"
+            },
+            {
+              "number": 3,
+              "plays": 1,
+              "last_watched_at": "2026-12-08T23:22:00.000Z"
+            },
+            {
+              "number": 4,
+              "plays": 1,
+              "last_watched_at": "2026-12-09T18:16:00.000Z"
+            },
+            {
+              "number": 5,
+              "plays": 1,
+              "last_watched_at": "2026-12-09T22:40:00.000Z"
+            },
+            {
+              "number": 6,
+              "plays": 1,
+              "last_watched_at": "2026-12-10T22:57:00.000Z"
+            },
+            {
+              "number": 7,
+              "plays": 1,
+              "last_watched_at": "2026-12-10T23:20:00.000Z"
+            },
+            {
+              "number": 8,
+              "plays": 1,
+              "last_watched_at": "2026-12-10T23:54:00.000Z"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "episodes": [
+            {
+              "number": 1,
+              "plays": 1,
+              "last_watched_at": "2026-12-12T23:05:00.000Z"
+            },
+            {
+              "number": 2,
+              "plays": 1,
+              "last_watched_at": "2026-12-12T23:16:00.000Z"
+            },
+            {
+              "number": 3,
+              "plays": 1,
+              "last_watched_at": "2026-12-12T23:51:00.000Z"
+            },
+            {
+              "number": 4,
+              "plays": 1,
+              "last_watched_at": "2026-12-13T00:46:00.000Z"
+            },
+            {
+              "number": 5,
+              "plays": 1,
+              "last_watched_at": "2026-12-13T02:38:00.000Z"
+            },
+            {
+              "number": 6,
+              "plays": 1,
+              "last_watched_at": "2026-12-13T03:54:00.000Z"
+            },
+            {
+              "number": 7,
+              "plays": 1,
+              "last_watched_at": "2026-12-13T04:06:00.000Z"
+            },
+            {
+              "number": 8,
+              "plays": 1,
+              "last_watched_at": "2026-12-13T04:26:00.000Z"
+            }
+          ]
+        }
+      ]
+    },
     {
       "plays": 18,
       "last_watched_at": "2026-12-12T20:23:00.000Z",
@@ -122,76 +237,6 @@
               "number": 7,
               "plays": 1,
               "last_watched_at": "2026-12-12T20:23:00.000Z"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "plays": 8,
-      "last_watched_at": "2026-12-10T23:54:00.000Z",
-      "last_updated_at": "2026-12-10T23:54:00.000Z",
-      "reset_at": null,
-      "show": {
-        "title": "The Mandalorian",
-        "year": 2019,
-        "ids": {
-          "imdb": "tt8111088",
-          "plex": {
-            "guid": "5e1621e7b0b6c1003fd4b475",
-            "slug": "the-mandalorian"
-          },
-          "slug": "the-mandalorian",
-          "tmdb": 82856,
-          "tvdb": 361753,
-          "trakt": 137178
-        },
-        "aired_episodes": 24,
-        "runtime": 45
-      },
-      "seasons": [
-        {
-          "number": 1,
-          "episodes": [
-            {
-              "number": 1,
-              "plays": 1,
-              "last_watched_at": "2026-12-08T23:02:00.000Z"
-            },
-            {
-              "number": 2,
-              "plays": 1,
-              "last_watched_at": "2026-12-08T23:10:00.000Z"
-            },
-            {
-              "number": 3,
-              "plays": 1,
-              "last_watched_at": "2026-12-08T23:22:00.000Z"
-            },
-            {
-              "number": 4,
-              "plays": 1,
-              "last_watched_at": "2026-12-09T18:16:00.000Z"
-            },
-            {
-              "number": 5,
-              "plays": 1,
-              "last_watched_at": "2026-12-09T22:40:00.000Z"
-            },
-            {
-              "number": 6,
-              "plays": 1,
-              "last_watched_at": "2026-12-10T22:57:00.000Z"
-            },
-            {
-              "number": 7,
-              "plays": 1,
-              "last_watched_at": "2026-12-10T23:20:00.000Z"
-            },
-            {
-              "number": 8,
-              "plays": 1,
-              "last_watched_at": "2026-12-10T23:54:00.000Z"
             }
           ]
         }
@@ -2153,7 +2198,7 @@
       ]
     },
     {
-      "plays": 62,
+      "plays": 61,
       "last_watched_at": "2026-07-24T17:25:00.000Z",
       "last_updated_at": "2026-07-24T17:25:00.000Z",
       "reset_at": null,
@@ -2220,8 +2265,8 @@
             },
             {
               "number": 9,
-              "plays": 2,
-              "last_watched_at": "2025-07-25T18:14:00.000Z"
+              "plays": 1,
+              "last_watched_at": "2025-07-25T18:12:00.000Z"
             },
             {
               "number": 10,

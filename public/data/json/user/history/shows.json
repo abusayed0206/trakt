@@ -1,12 +1,300 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-12T21:00:51.558497+00:00",
+    "fetched_at": "2026-12-13T20:17:28.054149+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/history/shows.json",
     "count": 25
   },
   "data": [
+    {
+      "id": 609922208977418,
+      "watched_at": "2026-12-13T04:26:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt13052880",
+          "plex": {
+            "guid": "5fbdd95aee4162002de17361"
+          },
+          "tmdb": 2464381,
+          "tvdb": 7993548,
+          "trakt": 4527890
+        },
+        "title": "Chapter 16: The Rescue",
+        "number": 8,
+        "season": 2
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
+    {
+      "id": 609922074759670,
+      "watched_at": "2026-12-13T04:06:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt13052876",
+          "plex": {
+            "guid": "5fbdd95aee4162002de1735c"
+          },
+          "tmdb": 2464380,
+          "tvdb": 7993546,
+          "trakt": 4527889
+        },
+        "title": "Chapter 15: The Believer",
+        "number": 7,
+        "season": 2
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
+    {
+      "id": 609921806324202,
+      "watched_at": "2026-12-13T03:54:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt13052868",
+          "plex": {
+            "guid": "5fbdd95aee4162002de17358"
+          },
+          "tmdb": 2464379,
+          "tvdb": 7993545,
+          "trakt": 4527887
+        },
+        "title": "Chapter 14: The Tragedy",
+        "number": 6,
+        "season": 2
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
+    {
+      "id": 609921672106398,
+      "watched_at": "2026-12-13T02:38:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt13052856",
+          "plex": {
+            "guid": "5fbdd959ee4162002de17353"
+          },
+          "tmdb": 2464378,
+          "tvdb": 7993544,
+          "trakt": 4527886
+        },
+        "title": "Chapter 13: The Jedi",
+        "number": 5,
+        "season": 2
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
+    {
+      "id": 609921537888558,
+      "watched_at": "2026-12-13T00:46:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt12981674",
+          "plex": {
+            "guid": "5fbdd958ee4162002de17331"
+          },
+          "tmdb": 2464377,
+          "tvdb": 7993542,
+          "trakt": 4527885
+        },
+        "title": "Chapter 12: The Siege",
+        "number": 4,
+        "season": 2
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
+    {
+      "id": 609921403670775,
+      "watched_at": "2026-12-12T23:51:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt12981672",
+          "plex": {
+            "guid": "5fbdd958ee4162002de1730b"
+          },
+          "tmdb": 2464375,
+          "tvdb": 7993541,
+          "trakt": 4527884
+        },
+        "title": "Chapter 11: The Heiress",
+        "number": 3,
+        "season": 2
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
+    {
+      "id": 609921269453012,
+      "watched_at": "2026-12-12T23:16:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt12981670",
+          "plex": {
+            "guid": "5fbdd957ee4162002de172ee"
+          },
+          "tmdb": 2464374,
+          "tvdb": 7993539,
+          "trakt": 4527883
+        },
+        "title": "Chapter 10: The Passenger",
+        "number": 2,
+        "season": 2
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
+    {
+      "id": 526489113809097,
+      "watched_at": "2026-12-12T23:05:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt11150494",
+          "plex": {
+            "guid": "5f51e9a507392f0043584337"
+          },
+          "tmdb": 2403865,
+          "tvdb": 7913989,
+          "trakt": 3906265
+        },
+        "title": "Chapter 9: The Marshal",
+        "number": 1,
+        "season": 2
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
     {
       "id": 1829010155458599,
       "watched_at": "2026-12-12T20:23:00.000Z",
@@ -617,294 +905,6 @@
         "year": 2025,
         "title": "Dexter: Resurrection",
         "aired_episodes": 17
-      }
-    },
-    {
-      "id": 1899114624889799,
-      "watched_at": "2026-11-15T01:11:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt38126985",
-          "plex": {
-            "guid": "6a450230d2a6e9ffe46a3544"
-          },
-          "tmdb": 7182638,
-          "tvdb": 11866692,
-          "trakt": 14133122
-        },
-        "title": "Lebron's No Jordan",
-        "number": 7,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt33539520",
-          "plex": {
-            "guid": "6995dd6b96c7221de9313980",
-            "slug": "neagley"
-          },
-          "slug": "neagley",
-          "tmdb": 273207,
-          "tvdb": 455064,
-          "trakt": 258222
-        },
-        "year": 2026,
-        "title": "Neagley",
-        "aired_episodes": 8
-      }
-    },
-    {
-      "id": 1899114490672071,
-      "watched_at": "2026-11-15T01:11:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt38126984",
-          "plex": {
-            "guid": "69eb7d433a0e4ddc20229cbf"
-          },
-          "tmdb": 7182637,
-          "tvdb": 11866691,
-          "trakt": 14133121
-        },
-        "title": "Rocked",
-        "number": 6,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt33539520",
-          "plex": {
-            "guid": "6995dd6b96c7221de9313980",
-            "slug": "neagley"
-          },
-          "slug": "neagley",
-          "tmdb": 273207,
-          "tvdb": 455064,
-          "trakt": 258222
-        },
-        "year": 2026,
-        "title": "Neagley",
-        "aired_episodes": 8
-      }
-    },
-    {
-      "id": 1899114356454343,
-      "watched_at": "2026-11-15T01:11:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt38126981",
-          "plex": {
-            "guid": "6a450230d2a6e9ffe46a3542"
-          },
-          "tmdb": 7182635,
-          "tvdb": 11866690,
-          "trakt": 14133120
-        },
-        "title": "Trip",
-        "number": 5,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt33539520",
-          "plex": {
-            "guid": "6995dd6b96c7221de9313980",
-            "slug": "neagley"
-          },
-          "slug": "neagley",
-          "tmdb": 273207,
-          "tvdb": 455064,
-          "trakt": 258222
-        },
-        "year": 2026,
-        "title": "Neagley",
-        "aired_episodes": 8
-      }
-    },
-    {
-      "id": 1899114759107526,
-      "watched_at": "2026-11-15T01:10:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt38127017",
-          "plex": {
-            "guid": "6a450230d2a6e9ffe46a3545"
-          },
-          "tmdb": 7182639,
-          "tvdb": 11866693,
-          "trakt": 14133123
-        },
-        "title": "Touched",
-        "number": 8,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt33539520",
-          "plex": {
-            "guid": "6995dd6b96c7221de9313980",
-            "slug": "neagley"
-          },
-          "slug": "neagley",
-          "tmdb": 273207,
-          "tvdb": 455064,
-          "trakt": 258222
-        },
-        "year": 2026,
-        "title": "Neagley",
-        "aired_episodes": 8
-      }
-    },
-    {
-      "id": 1899114222236536,
-      "watched_at": "2026-11-14T23:52:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt37022280",
-          "plex": {
-            "guid": "6a450230d2a6e9ffe46a3541"
-          },
-          "tmdb": 7182634,
-          "tvdb": 11866689,
-          "trakt": 14133119
-        },
-        "title": "Breaking & Entering",
-        "number": 4,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt33539520",
-          "plex": {
-            "guid": "6995dd6b96c7221de9313980",
-            "slug": "neagley"
-          },
-          "slug": "neagley",
-          "tmdb": 273207,
-          "tvdb": 455064,
-          "trakt": 258222
-        },
-        "year": 2026,
-        "title": "Neagley",
-        "aired_episodes": 8
-      }
-    },
-    {
-      "id": 1899114088018804,
-      "watched_at": "2026-11-14T23:48:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt37022271",
-          "plex": {
-            "guid": "6a450230d2a6e9ffe46a3540"
-          },
-          "tmdb": 7182633,
-          "tvdb": 11866688,
-          "trakt": 14133118
-        },
-        "title": "Hammer Time",
-        "number": 3,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt33539520",
-          "plex": {
-            "guid": "6995dd6b96c7221de9313980",
-            "slug": "neagley"
-          },
-          "slug": "neagley",
-          "tmdb": 273207,
-          "tvdb": 455064,
-          "trakt": 258222
-        },
-        "year": 2026,
-        "title": "Neagley",
-        "aired_episodes": 8
-      }
-    },
-    {
-      "id": 1899113953801076,
-      "watched_at": "2026-11-14T23:48:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt37577603",
-          "plex": {
-            "guid": "6a450230d2a6e9ffe46a353f"
-          },
-          "tmdb": 7182632,
-          "tvdb": 11866687,
-          "trakt": 14133117
-        },
-        "title": "Team Building Exercises",
-        "number": 2,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt33539520",
-          "plex": {
-            "guid": "6995dd6b96c7221de9313980",
-            "slug": "neagley"
-          },
-          "slug": "neagley",
-          "tmdb": 273207,
-          "tvdb": 455064,
-          "trakt": 258222
-        },
-        "year": 2026,
-        "title": "Neagley",
-        "aired_episodes": 8
-      }
-    },
-    {
-      "id": 1899113819583348,
-      "watched_at": "2026-11-14T23:48:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt33544618",
-          "plex": {
-            "guid": "6995dd6d96c7221de93139c5"
-          },
-          "tmdb": 7182631,
-          "tvdb": 11619755,
-          "trakt": 14133116
-        },
-        "title": "L Train",
-        "number": 1,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt33539520",
-          "plex": {
-            "guid": "6995dd6b96c7221de9313980",
-            "slug": "neagley"
-          },
-          "slug": "neagley",
-          "tmdb": 273207,
-          "tvdb": 455064,
-          "trakt": 258222
-        },
-        "year": 2026,
-        "title": "Neagley",
-        "aired_episodes": 8
       }
     }
   ]
