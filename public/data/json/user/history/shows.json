@@ -1,12 +1,300 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-13T20:17:28.054149+00:00",
+    "fetched_at": "2026-12-14T23:17:25.026118+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/history/shows.json",
     "count": 25
   },
   "data": [
+    {
+      "id": 982785365595823,
+      "watched_at": "2026-12-14T00:15:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt13820582",
+          "plex": {
+            "guid": "63ee7a3ea821b4f6faea296d"
+          },
+          "tmdb": 4237598,
+          "tvdb": 9636219,
+          "trakt": 7305937
+        },
+        "title": "Chapter 24: The Return",
+        "number": 8,
+        "season": 3
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
+    {
+      "id": 982784694507175,
+      "watched_at": "2026-12-14T00:07:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt13820580",
+          "plex": {
+            "guid": "63ee7a3ea821b4f6faea296e"
+          },
+          "tmdb": 4237597,
+          "tvdb": 9636218,
+          "trakt": 7305932
+        },
+        "title": "Chapter 23: The Spies",
+        "number": 7,
+        "season": 3
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
+    {
+      "id": 982783083894414,
+      "watched_at": "2026-12-13T23:42:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt13801578",
+          "plex": {
+            "guid": "63ee7a3ea821b4f6faea296f"
+          },
+          "tmdb": 4237596,
+          "tvdb": 9636217,
+          "trakt": 7305920
+        },
+        "title": "Chapter 22: Guns for Hire",
+        "number": 6,
+        "season": 3
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
+    {
+      "id": 982781607499353,
+      "watched_at": "2026-12-13T22:49:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt13801574",
+          "plex": {
+            "guid": "63ee7a3ea821b4f6faea2970"
+          },
+          "tmdb": 4237594,
+          "tvdb": 9636216,
+          "trakt": 7305909
+        },
+        "title": "Chapter 21: The Pirate",
+        "number": 5,
+        "season": 3
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
+    {
+      "id": 982780265322063,
+      "watched_at": "2026-12-13T22:39:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt13669018",
+          "plex": {
+            "guid": "63ee7a3ea821b4f6faea2971"
+          },
+          "tmdb": 4237593,
+          "tvdb": 9636215,
+          "trakt": 7305899
+        },
+        "title": "Chapter 20: The Foundling",
+        "number": 4,
+        "season": 3
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
+    {
+      "id": 982779325797956,
+      "watched_at": "2026-12-13T22:28:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt13665846",
+          "plex": {
+            "guid": "63ee7a3fa821b4f6faea2972"
+          },
+          "tmdb": 4237591,
+          "tvdb": 9636214,
+          "trakt": 7305892
+        },
+        "title": "Chapter 19: The Convert",
+        "number": 3,
+        "season": 3
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
+    {
+      "id": 982777983620663,
+      "watched_at": "2026-12-13T22:15:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt13439668",
+          "plex": {
+            "guid": "63ee7a3fa821b4f6faea2973"
+          },
+          "tmdb": 4237589,
+          "tvdb": 9636213,
+          "trakt": 7305882
+        },
+        "title": "Chapter 18: The Mines of Mandalore",
+        "number": 2,
+        "season": 3
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
+    {
+      "id": 922753533957677,
+      "watched_at": "2026-12-13T22:05:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt12187072",
+          "plex": {
+            "guid": "6389763f67b5352620957d3b"
+          },
+          "tmdb": 4082902,
+          "tvdb": 9482758,
+          "trakt": 6858665
+        },
+        "title": "Chapter 17: The Apostate",
+        "number": 1,
+        "season": 3
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt8111088",
+          "plex": {
+            "guid": "5e1621e7b0b6c1003fd4b475",
+            "slug": "the-mandalorian"
+          },
+          "slug": "the-mandalorian",
+          "tmdb": 82856,
+          "tvdb": 361753,
+          "trakt": 137178
+        },
+        "year": 2019,
+        "title": "The Mandalorian",
+        "aired_episodes": 24
+      }
+    },
     {
       "id": 609922208977418,
       "watched_at": "2026-12-13T04:26:00.000Z",
@@ -617,294 +905,6 @@
         "year": 2019,
         "title": "The Mandalorian",
         "aired_episodes": 24
-      }
-    },
-    {
-      "id": 41502212043958,
-      "watched_at": "2026-12-07T23:18:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt0751208",
-          "plex": {
-            "guid": "5d9c0d38ffd9ef001e9bfc4a"
-          },
-          "tmdb": 283868,
-          "tvdb": 240473,
-          "trakt": 292831
-        },
-        "title": "Squeeze",
-        "number": 3,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt0106179",
-          "plex": {
-            "guid": "5d9c0806e264b7001fc3a3a8",
-            "slug": "the-x-files"
-          },
-          "slug": "the-x-files",
-          "tmdb": 4087,
-          "tvdb": 77398,
-          "trakt": 4063
-        },
-        "year": 1993,
-        "title": "The X-Files",
-        "aired_episodes": 218
-      }
-    },
-    {
-      "id": 41502077824606,
-      "watched_at": "2026-12-06T20:14:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt0751099",
-          "plex": {
-            "guid": "5d9c0d38ffd9ef001e9bfc42"
-          },
-          "tmdb": 283766,
-          "tvdb": 240472,
-          "trakt": 292830
-        },
-        "title": "Deep Throat",
-        "number": 2,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt0106179",
-          "plex": {
-            "guid": "5d9c0806e264b7001fc3a3a8",
-            "slug": "the-x-files"
-          },
-          "slug": "the-x-files",
-          "tmdb": 4087,
-          "tvdb": 77398,
-          "trakt": 4063
-        },
-        "year": 1993,
-        "title": "The X-Files",
-        "aired_episodes": 218
-      }
-    },
-    {
-      "id": 41501943605810,
-      "watched_at": "2026-12-06T02:26:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt0170817",
-          "plex": {
-            "guid": "5d9c0d38ffd9ef001e9bfc51"
-          },
-          "tmdb": 283988,
-          "tvdb": 240471,
-          "trakt": 292829
-        },
-        "title": "Pilot",
-        "number": 1,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt0106179",
-          "plex": {
-            "guid": "5d9c0806e264b7001fc3a3a8",
-            "slug": "the-x-files"
-          },
-          "slug": "the-x-files",
-          "tmdb": 4087,
-          "tvdb": 77398,
-          "trakt": 4063
-        },
-        "year": 1993,
-        "title": "The X-Files",
-        "aired_episodes": 218
-      }
-    },
-    {
-      "id": 1829010021230480,
-      "watched_at": "2026-12-05T15:12:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt40729212",
-          "plex": {
-            "guid": "6aa2ad2cbef2d87c6692df4d"
-          },
-          "tmdb": 7784666,
-          "tvdb": 11894495,
-          "trakt": 13610802
-        },
-        "title": "Panic Attack",
-        "number": 6,
-        "season": 2
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt33043892",
-          "plex": {
-            "guid": "66aaeee739a7f8cce575083a",
-            "slug": "dexter-resurrection-1"
-          },
-          "slug": "dexter-resurrection",
-          "tmdb": 259909,
-          "tvdb": 452595,
-          "trakt": 249647
-        },
-        "year": 2025,
-        "title": "Dexter: Resurrection",
-        "aired_episodes": 17
-      }
-    },
-    {
-      "id": 1829009887012752,
-      "watched_at": "2026-12-05T15:12:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt40729211",
-          "plex": {
-            "guid": "6aa2ad2cbef2d87c6692df5a"
-          },
-          "tmdb": 7784664,
-          "tvdb": 11893684,
-          "trakt": 13610801
-        },
-        "title": "Out of the Past",
-        "number": 5,
-        "season": 2
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt33043892",
-          "plex": {
-            "guid": "66aaeee739a7f8cce575083a",
-            "slug": "dexter-resurrection-1"
-          },
-          "slug": "dexter-resurrection",
-          "tmdb": 259909,
-          "tvdb": 452595,
-          "trakt": 249647
-        },
-        "year": 2025,
-        "title": "Dexter: Resurrection",
-        "aired_episodes": 17
-      }
-    },
-    {
-      "id": 1829009887001464,
-      "watched_at": "2026-11-27T19:04:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt40729211",
-          "plex": {
-            "guid": "6aa2ad2cbef2d87c6692df5a"
-          },
-          "tmdb": 7784664,
-          "tvdb": 11893684,
-          "trakt": 13610801
-        },
-        "title": "Out of the Past",
-        "number": 5,
-        "season": 2
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt33043892",
-          "plex": {
-            "guid": "66aaeee739a7f8cce575083a",
-            "slug": "dexter-resurrection-1"
-          },
-          "slug": "dexter-resurrection",
-          "tmdb": 259909,
-          "tvdb": 452595,
-          "trakt": 249647
-        },
-        "year": 2025,
-        "title": "Dexter: Resurrection",
-        "aired_episodes": 17
-      }
-    },
-    {
-      "id": 1829009752775290,
-      "watched_at": "2026-11-21T22:18:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt40729210",
-          "plex": {
-            "guid": "6aa2ad2cbef2d87c6692df67"
-          },
-          "tmdb": 7784662,
-          "tvdb": 11872318,
-          "trakt": 13610800
-        },
-        "title": "Young Blood",
-        "number": 4,
-        "season": 2
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt33043892",
-          "plex": {
-            "guid": "66aaeee739a7f8cce575083a",
-            "slug": "dexter-resurrection-1"
-          },
-          "slug": "dexter-resurrection",
-          "tmdb": 259909,
-          "tvdb": 452595,
-          "trakt": 249647
-        },
-        "year": 2025,
-        "title": "Dexter: Resurrection",
-        "aired_episodes": 17
-      }
-    },
-    {
-      "id": 1829009618552502,
-      "watched_at": "2026-11-18T09:58:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt40729209",
-          "plex": {
-            "guid": "6aa2ad2cbef2d87c6692df74"
-          },
-          "tmdb": 7784661,
-          "tvdb": 11872317,
-          "trakt": 13610799
-        },
-        "title": "Live Free and Die",
-        "number": 3,
-        "season": 2
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt33043892",
-          "plex": {
-            "guid": "66aaeee739a7f8cce575083a",
-            "slug": "dexter-resurrection-1"
-          },
-          "slug": "dexter-resurrection",
-          "tmdb": 259909,
-          "tvdb": 452595,
-          "trakt": 249647
-        },
-        "year": 2025,
-        "title": "Dexter: Resurrection",
-        "aired_episodes": 17
       }
     }
   ]

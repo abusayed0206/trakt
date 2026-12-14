@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-13T20:17:28.573682+00:00",
+    "fetched_at": "2026-12-14T23:17:25.607591+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/watched/shows.json",
@@ -8,9 +8,9 @@
   },
   "data": [
     {
-      "plays": 16,
-      "last_watched_at": "2026-12-13T04:26:00.000Z",
-      "last_updated_at": "2026-12-13T04:26:00.000Z",
+      "plays": 24,
+      "last_watched_at": "2026-12-14T00:15:00.000Z",
+      "last_updated_at": "2026-12-14T00:15:00.000Z",
       "reset_at": null,
       "show": {
         "title": "The Mandalorian",
@@ -117,6 +117,51 @@
               "number": 8,
               "plays": 1,
               "last_watched_at": "2026-12-13T04:26:00.000Z"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "episodes": [
+            {
+              "number": 1,
+              "plays": 1,
+              "last_watched_at": "2026-12-13T22:05:00.000Z"
+            },
+            {
+              "number": 2,
+              "plays": 1,
+              "last_watched_at": "2026-12-13T22:15:00.000Z"
+            },
+            {
+              "number": 3,
+              "plays": 1,
+              "last_watched_at": "2026-12-13T22:28:00.000Z"
+            },
+            {
+              "number": 4,
+              "plays": 1,
+              "last_watched_at": "2026-12-13T22:39:00.000Z"
+            },
+            {
+              "number": 5,
+              "plays": 1,
+              "last_watched_at": "2026-12-13T22:49:00.000Z"
+            },
+            {
+              "number": 6,
+              "plays": 1,
+              "last_watched_at": "2026-12-13T23:42:00.000Z"
+            },
+            {
+              "number": 7,
+              "plays": 1,
+              "last_watched_at": "2026-12-14T00:07:00.000Z"
+            },
+            {
+              "number": 8,
+              "plays": 1,
+              "last_watched_at": "2026-12-14T00:15:00.000Z"
             }
           ]
         }
@@ -2826,7 +2871,7 @@
           "tvdb": 305167,
           "trakt": 104413
         },
-        "aired_episodes": 19,
+        "aired_episodes": 20,
         "runtime": 70
       },
       "seasons": [
