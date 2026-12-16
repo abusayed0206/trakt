@@ -1,6 +1,12 @@
 {
   "movies": [
     {
+      "tmdb_id": 411088,
+      "title": "The Invisible Guest",
+      "poster_url": "https://cfcdn.sayed.app/watch/movies/posters/411088_poster.jpg",
+      "last_watched_at": "2026-12-15T00:59:00.000Z"
+    },
+    {
       "tmdb_id": 1635,
       "title": "The Island",
       "poster_url": "https://cfcdn.sayed.app/watch/movies/posters/1635_poster.jpg",
@@ -53,36 +59,30 @@
       "title": "Code Name Banshee",
       "poster_url": "https://cfcdn.sayed.app/watch/movies/posters/916719_poster.jpg",
       "last_watched_at": "2026-11-19T04:58:00.000Z"
-    },
-    {
-      "tmdb_id": 6479,
-      "title": "I Am Legend",
-      "poster_url": "https://cfcdn.sayed.app/watch/movies/posters/6479_poster.jpg",
-      "last_watched_at": "2026-11-18T23:39:00.000Z"
     }
   ],
   "shows": [
     {
       "tmdb_id": 82856,
       "title": "The Mandalorian",
-      "season": 3,
+      "season": 1,
       "available_seasons": [
         1,
         2,
         3
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/82856/3/season_3_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/82856/1/season_1_poster.jpg",
       "last_watched_at": "2026-12-14T00:15:00.000Z"
     },
     {
       "tmdb_id": 259909,
       "title": "Dexter: Resurrection",
-      "season": 2,
+      "season": 1,
       "available_seasons": [
         1,
         2
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/259909/2/season_2_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/259909/1/season_1_poster.jpg",
       "last_watched_at": "2026-12-12T20:23:00.000Z"
     },
     {
@@ -108,20 +108,20 @@
     {
       "tmdb_id": 1412,
       "title": "Arrow",
-      "season": 4,
+      "season": 1,
       "available_seasons": [
         1,
         2,
         3,
         4
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/1412/4/season_4_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/1412/1/season_1_poster.jpg",
       "last_watched_at": "2026-11-11T00:09:00.000Z"
     },
     {
       "tmdb_id": 4057,
       "title": "Criminal Minds",
-      "season": 5,
+      "season": 4,
       "available_seasons": [
         1,
         2,
@@ -130,18 +130,18 @@
         5,
         6
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/4057/5/season_5_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/4057/4/season_4_poster.jpg",
       "last_watched_at": "2026-11-06T11:00:00.000Z"
     },
     {
       "tmdb_id": 120911,
       "title": "The Terminal List",
-      "season": 2,
+      "season": 1,
       "available_seasons": [
         1,
         2
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/120911/2/season_2_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/120911/1/season_1_poster.jpg",
       "last_watched_at": "2026-11-05T01:05:00.000Z"
     },
     {
@@ -167,14 +167,14 @@
     {
       "tmdb_id": 108978,
       "title": "Reacher",
-      "season": 4,
+      "season": 3,
       "available_seasons": [
         1,
         2,
         3,
         4
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/108978/4/season_4_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/108978/3/season_3_poster.jpg",
       "last_watched_at": "2026-09-16T07:56:00.000Z"
     }
   ]
