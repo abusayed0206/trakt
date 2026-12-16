@@ -1,12 +1,32 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-10T21:17:56.515964+00:00",
+    "fetched_at": "2026-12-16T01:30:28.003032+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/history/movies.json",
     "count": 25
   },
   "data": [
+    {
+      "id": 1000006060170,
+      "watched_at": "2026-12-15T00:59:00.000Z",
+      "action": "watch",
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt4857264",
+          "plex": {
+            "guid": "5d776c6596b655001fe2f49a",
+            "slug": "the-invisible-guest"
+          },
+          "slug": "the-invisible-guest-2017",
+          "tmdb": 411088,
+          "trakt": 256775
+        },
+        "year": 2017,
+        "title": "The Invisible Guest"
+      }
+    },
     {
       "id": 1000003073518,
       "watched_at": "2026-11-29T22:48:00.000Z",
@@ -485,26 +505,6 @@
         },
         "year": 1994,
         "title": "True Lies"
-      }
-    },
-    {
-      "id": 12376405439,
-      "watched_at": "2026-06-22T05:03:00.000Z",
-      "action": "watch",
-      "type": "movie",
-      "movie": {
-        "ids": {
-          "imdb": "tt33412884",
-          "plex": {
-            "guid": "66efb552bd23364d879b51eb",
-            "slug": "patriot-2026"
-          },
-          "slug": "patriot-2026",
-          "tmdb": 1300501,
-          "trakt": 1060232
-        },
-        "year": 2026,
-        "title": "Patriot"
       }
     }
   ]
