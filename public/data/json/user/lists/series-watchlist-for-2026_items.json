@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-12T21:00:53.366283+00:00",
+    "fetched_at": "2026-12-17T11:54:26.365828+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/lists/series-watchlist-for-2026_items.json",
-    "count": 87
+    "count": 86
   },
   "data": [
     {
@@ -148,30 +148,6 @@
       "rank": 6,
       "id": 1118270166,
       "listed_at": "2024-11-11T17:12:57.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
-          "imdb": "tt8111088",
-          "plex": {
-            "guid": "5e1621e7b0b6c1003fd4b475",
-            "slug": "the-mandalorian"
-          },
-          "slug": "the-mandalorian",
-          "tmdb": 82856,
-          "tvdb": 361753,
-          "trakt": 137178
-        },
-        "year": 2019,
-        "title": "The Mandalorian",
-        "aired_episodes": 24
-      },
-      "rank": 93,
-      "id": 1484757481,
-      "listed_at": "2026-06-24T09:13:51.000Z",
       "notes": null,
       "my_rating": null
     },

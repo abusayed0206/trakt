@@ -1,12 +1,32 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-16T01:30:28.003032+00:00",
+    "fetched_at": "2026-12-17T11:54:24.708801+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/history/movies.json",
     "count": 25
   },
   "data": [
+    {
+      "id": 1000006464380,
+      "watched_at": "2026-12-17T02:19:00.000Z",
+      "action": "watch",
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt2212008",
+          "plex": {
+            "guid": "5d776a8196b655001fdf06e2",
+            "slug": "the-bag-man"
+          },
+          "slug": "the-bag-man-2014",
+          "tmdb": 242076,
+          "trakt": 147484
+        },
+        "year": 2014,
+        "title": "The Bag Man"
+      }
+    },
     {
       "id": 1000006060170,
       "watched_at": "2026-12-15T00:59:00.000Z",
@@ -485,26 +505,6 @@
         },
         "year": 2026,
         "title": "Tuner"
-      }
-    },
-    {
-      "id": 13062230456,
-      "watched_at": "2026-07-05T15:14:00.000Z",
-      "action": "scrobble",
-      "type": "movie",
-      "movie": {
-        "ids": {
-          "imdb": "tt0111503",
-          "plex": {
-            "guid": "5d776869103a2d001f570ff3",
-            "slug": "true-lies"
-          },
-          "slug": "true-lies-1994",
-          "tmdb": 36955,
-          "trakt": 23560
-        },
-        "year": 1994,
-        "title": "True Lies"
       }
     }
   ]
