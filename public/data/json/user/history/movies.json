@@ -1,12 +1,32 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-17T11:54:24.708801+00:00",
+    "fetched_at": "2026-12-19T10:58:38.321557+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/history/movies.json",
     "count": 25
   },
   "data": [
+    {
+      "id": 1000006857099,
+      "watched_at": "2026-12-19T01:42:00.000Z",
+      "action": "watch",
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt7456310",
+          "plex": {
+            "guid": "5d776d74ad5437001f7d64c6",
+            "slug": "anna-2019"
+          },
+          "slug": "anna-2019",
+          "tmdb": 484641,
+          "trakt": 331691
+        },
+        "year": 2019,
+        "title": "Anna"
+      }
+    },
     {
       "id": 1000006464380,
       "watched_at": "2026-12-17T02:19:00.000Z",
@@ -43,7 +63,7 @@
           "tmdb": 411088,
           "trakt": 256775
         },
-        "year": 2017,
+        "year": 2016,
         "title": "The Invisible Guest"
       }
     },
@@ -485,26 +505,6 @@
         },
         "year": 2001,
         "title": "Mulholland Drive"
-      }
-    },
-    {
-      "id": 14286299310,
-      "watched_at": "2026-08-16T21:57:00.000Z",
-      "action": "watch",
-      "type": "movie",
-      "movie": {
-        "ids": {
-          "imdb": "tt33296751",
-          "plex": {
-            "guid": "66d3f92a96f3a722ecbd8f01",
-            "slug": "tuner-2025"
-          },
-          "slug": "tuner-2026",
-          "tmdb": 1340206,
-          "trakt": 1096313
-        },
-        "year": 2026,
-        "title": "Tuner"
       }
     }
   ]
