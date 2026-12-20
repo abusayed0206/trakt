@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-19T10:58:44.066947+00:00",
+    "fetched_at": "2026-12-20T11:06:10.673350+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/stats/overview.json",
@@ -26,9 +26,9 @@
       "comments": 0
     },
     "episodes": {
-      "plays": 661,
-      "watched": 624,
-      "minutes": 32304,
+      "plays": 655,
+      "watched": 618,
+      "minutes": 32024,
       "collected": 0,
       "ratings": 1,
       "comments": 7
@@ -55,7 +55,7 @@
     },
     "lists": 4,
     "list_comments": 0,
-    "total_minutes": 35017,
-    "total_plays": 686
+    "total_minutes": 34737,
+    "total_plays": 680
   }
 }
