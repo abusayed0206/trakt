@@ -1,12 +1,300 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-20T11:06:05.116374+00:00",
+    "fetched_at": "2026-12-21T13:29:41.806719+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/history/shows.json",
     "count": 25
   },
   "data": [
+    {
+      "id": 1727610272578892,
+      "watched_at": "2026-12-20T21:00:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt32125932",
+          "plex": {
+            "guid": "67bfefcc1db45ce651e6257a"
+          },
+          "tmdb": 6009146,
+          "tvdb": 10987402,
+          "trakt": 12855315
+        },
+        "title": "The Beast in Me",
+        "number": 10,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt31510819",
+          "plex": {
+            "guid": "65e04d051f43644ac5a79a99",
+            "slug": "mobland"
+          },
+          "slug": "mobland",
+          "tmdb": 247718,
+          "tvdb": 446831,
+          "trakt": 228595
+        },
+        "year": 2025,
+        "title": "MobLand",
+        "aired_episodes": 20
+      }
+    },
+    {
+      "id": 1727610138361141,
+      "watched_at": "2026-12-20T20:37:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt32125933",
+          "plex": {
+            "guid": "67bfefcc1db45ce651e62570"
+          },
+          "tmdb": 6009145,
+          "tvdb": 10987401,
+          "trakt": 12855314
+        },
+        "title": "Beggars Banquet",
+        "number": 9,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt31510819",
+          "plex": {
+            "guid": "65e04d051f43644ac5a79a99",
+            "slug": "mobland"
+          },
+          "slug": "mobland",
+          "tmdb": 247718,
+          "tvdb": 446831,
+          "trakt": 228595
+        },
+        "year": 2025,
+        "title": "MobLand",
+        "aired_episodes": 20
+      }
+    },
+    {
+      "id": 1727610004143387,
+      "watched_at": "2026-12-20T20:11:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt32125926",
+          "plex": {
+            "guid": "67bfefcc1db45ce651e6256a"
+          },
+          "tmdb": 6009144,
+          "tvdb": 10987400,
+          "trakt": 12855313
+        },
+        "title": "Helter Skelter",
+        "number": 8,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt31510819",
+          "plex": {
+            "guid": "65e04d051f43644ac5a79a99",
+            "slug": "mobland"
+          },
+          "slug": "mobland",
+          "tmdb": 247718,
+          "tvdb": 446831,
+          "trakt": 228595
+        },
+        "year": 2025,
+        "title": "MobLand",
+        "aired_episodes": 20
+      }
+    },
+    {
+      "id": 1727609869925639,
+      "watched_at": "2026-12-20T19:51:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt32125927",
+          "plex": {
+            "guid": "67bfefcc1db45ce651e62567"
+          },
+          "tmdb": 6009143,
+          "tvdb": 10987399,
+          "trakt": 12855312
+        },
+        "title": "The Crossroads",
+        "number": 7,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt31510819",
+          "plex": {
+            "guid": "65e04d051f43644ac5a79a99",
+            "slug": "mobland"
+          },
+          "slug": "mobland",
+          "tmdb": 247718,
+          "tvdb": 446831,
+          "trakt": 228595
+        },
+        "year": 2025,
+        "title": "MobLand",
+        "aired_episodes": 20
+      }
+    },
+    {
+      "id": 1727609735707892,
+      "watched_at": "2026-12-20T19:32:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt32125925",
+          "plex": {
+            "guid": "67bfefcc1db45ce651e62551"
+          },
+          "tmdb": 6009142,
+          "tvdb": 10987398,
+          "trakt": 12855311
+        },
+        "title": "Antwerp Blues",
+        "number": 6,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt31510819",
+          "plex": {
+            "guid": "65e04d051f43644ac5a79a99",
+            "slug": "mobland"
+          },
+          "slug": "mobland",
+          "tmdb": 247718,
+          "tvdb": 446831,
+          "trakt": 228595
+        },
+        "year": 2025,
+        "title": "MobLand",
+        "aired_episodes": 20
+      }
+    },
+    {
+      "id": 1727609601490141,
+      "watched_at": "2026-12-20T19:09:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt32125919",
+          "plex": {
+            "guid": "67bfefcc1db45ce651e62550"
+          },
+          "tmdb": 6009141,
+          "tvdb": 10987397,
+          "trakt": 12855310
+        },
+        "title": "Funeral for a Friend",
+        "number": 5,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt31510819",
+          "plex": {
+            "guid": "65e04d051f43644ac5a79a99",
+            "slug": "mobland"
+          },
+          "slug": "mobland",
+          "tmdb": 247718,
+          "tvdb": 446831,
+          "trakt": 228595
+        },
+        "year": 2025,
+        "title": "MobLand",
+        "aired_episodes": 20
+      }
+    },
+    {
+      "id": 1727609467272388,
+      "watched_at": "2026-12-20T18:44:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt32125921",
+          "plex": {
+            "guid": "67bfefcc1db45ce651e6254f"
+          },
+          "tmdb": 6009140,
+          "tvdb": 10987396,
+          "trakt": 12855309
+        },
+        "title": "Rat Trap",
+        "number": 4,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt31510819",
+          "plex": {
+            "guid": "65e04d051f43644ac5a79a99",
+            "slug": "mobland"
+          },
+          "slug": "mobland",
+          "tmdb": 247718,
+          "tvdb": 446831,
+          "trakt": 228595
+        },
+        "year": 2025,
+        "title": "MobLand",
+        "aired_episodes": 20
+      }
+    },
+    {
+      "id": 1727609333054373,
+      "watched_at": "2026-12-20T13:57:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt32125922",
+          "plex": {
+            "guid": "67bfefcc1db45ce651e6254e"
+          },
+          "tmdb": 6009139,
+          "tvdb": 10987395,
+          "trakt": 12855308
+        },
+        "title": "Plan B",
+        "number": 3,
+        "season": 1
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt31510819",
+          "plex": {
+            "guid": "65e04d051f43644ac5a79a99",
+            "slug": "mobland"
+          },
+          "slug": "mobland",
+          "tmdb": 247718,
+          "tvdb": 446831,
+          "trakt": 228595
+        },
+        "year": 2025,
+        "title": "MobLand",
+        "aired_episodes": 20
+      }
+    },
     {
       "id": 1727609198836027,
       "watched_at": "2026-12-20T03:39:00.000Z",
@@ -601,294 +889,6 @@
         "title": "Chapter 11: The Heiress",
         "number": 3,
         "season": 2
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt8111088",
-          "plex": {
-            "guid": "5e1621e7b0b6c1003fd4b475",
-            "slug": "the-mandalorian"
-          },
-          "slug": "the-mandalorian",
-          "tmdb": 82856,
-          "tvdb": 361753,
-          "trakt": 137178
-        },
-        "year": 2019,
-        "title": "The Mandalorian",
-        "aired_episodes": 24
-      }
-    },
-    {
-      "id": 609921269453012,
-      "watched_at": "2026-12-12T23:16:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt12981670",
-          "plex": {
-            "guid": "5fbdd957ee4162002de172ee"
-          },
-          "tmdb": 2464374,
-          "tvdb": 7993539,
-          "trakt": 4527883
-        },
-        "title": "Chapter 10: The Passenger",
-        "number": 2,
-        "season": 2
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt8111088",
-          "plex": {
-            "guid": "5e1621e7b0b6c1003fd4b475",
-            "slug": "the-mandalorian"
-          },
-          "slug": "the-mandalorian",
-          "tmdb": 82856,
-          "tvdb": 361753,
-          "trakt": 137178
-        },
-        "year": 2019,
-        "title": "The Mandalorian",
-        "aired_episodes": 24
-      }
-    },
-    {
-      "id": 526489113809097,
-      "watched_at": "2026-12-12T23:05:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt11150494",
-          "plex": {
-            "guid": "5f51e9a507392f0043584337"
-          },
-          "tmdb": 2403865,
-          "tvdb": 7913989,
-          "trakt": 3906265
-        },
-        "title": "Chapter 9: The Marshal",
-        "number": 1,
-        "season": 2
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt8111088",
-          "plex": {
-            "guid": "5e1621e7b0b6c1003fd4b475",
-            "slug": "the-mandalorian"
-          },
-          "slug": "the-mandalorian",
-          "tmdb": 82856,
-          "tvdb": 361753,
-          "trakt": 137178
-        },
-        "year": 2019,
-        "title": "The Mandalorian",
-        "aired_episodes": 24
-      }
-    },
-    {
-      "id": 1829010155458599,
-      "watched_at": "2026-12-12T20:23:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt41616869",
-          "plex": {
-            "guid": "6aa2ad2bbef2d87c6692df40"
-          },
-          "tmdb": 7784667,
-          "tvdb": 11894496,
-          "trakt": 13610803
-        },
-        "title": "Game On",
-        "number": 7,
-        "season": 2
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt33043892",
-          "plex": {
-            "guid": "66aaeee739a7f8cce575083a",
-            "slug": "dexter-resurrection-1"
-          },
-          "slug": "dexter-resurrection",
-          "tmdb": 259909,
-          "tvdb": 452595,
-          "trakt": 249647
-        },
-        "year": 2025,
-        "title": "Dexter: Resurrection",
-        "aired_episodes": 18
-      }
-    },
-    {
-      "id": 508310127855034,
-      "watched_at": "2026-12-10T23:54:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt9121546",
-          "plex": {
-            "guid": "5e1621e8b0b6c1003fd4b494"
-          },
-          "tmdb": 2023593,
-          "tvdb": 7410449,
-          "trakt": 3770821
-        },
-        "title": "Chapter 8: Redemption",
-        "number": 8,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt8111088",
-          "plex": {
-            "guid": "5e1621e7b0b6c1003fd4b475",
-            "slug": "the-mandalorian"
-          },
-          "slug": "the-mandalorian",
-          "tmdb": 82856,
-          "tvdb": 361753,
-          "trakt": 137178
-        },
-        "year": 2019,
-        "title": "The Mandalorian",
-        "aired_episodes": 24
-      }
-    },
-    {
-      "id": 508309993637272,
-      "watched_at": "2026-12-10T23:20:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt9121544",
-          "plex": {
-            "guid": "5e1621e8b0b6c1003fd4b498"
-          },
-          "tmdb": 1987337,
-          "tvdb": 7410445,
-          "trakt": 3770820
-        },
-        "title": "Chapter 7: The Reckoning",
-        "number": 7,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt8111088",
-          "plex": {
-            "guid": "5e1621e7b0b6c1003fd4b475",
-            "slug": "the-mandalorian"
-          },
-          "slug": "the-mandalorian",
-          "tmdb": 82856,
-          "tvdb": 361753,
-          "trakt": 137178
-        },
-        "year": 2019,
-        "title": "The Mandalorian",
-        "aired_episodes": 24
-      }
-    },
-    {
-      "id": 508309859419521,
-      "watched_at": "2026-12-10T22:57:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt9121542",
-          "plex": {
-            "guid": "5e1621e8b0b6c1003fd4b490"
-          },
-          "tmdb": 1987336,
-          "tvdb": 7410442,
-          "trakt": 3770819
-        },
-        "title": "Chapter 6: The Prisoner",
-        "number": 6,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt8111088",
-          "plex": {
-            "guid": "5e1621e7b0b6c1003fd4b475",
-            "slug": "the-mandalorian"
-          },
-          "slug": "the-mandalorian",
-          "tmdb": 82856,
-          "tvdb": 361753,
-          "trakt": 137178
-        },
-        "year": 2019,
-        "title": "The Mandalorian",
-        "aired_episodes": 24
-      }
-    },
-    {
-      "id": 508309725200336,
-      "watched_at": "2026-12-09T22:40:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt9121538",
-          "plex": {
-            "guid": "5e1621e8b0b6c1003fd4b480"
-          },
-          "tmdb": 1987335,
-          "tvdb": 7410440,
-          "trakt": 3770818
-        },
-        "title": "Chapter 5: The Gunslinger",
-        "number": 5,
-        "season": 1
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt8111088",
-          "plex": {
-            "guid": "5e1621e7b0b6c1003fd4b475",
-            "slug": "the-mandalorian"
-          },
-          "slug": "the-mandalorian",
-          "tmdb": 82856,
-          "tvdb": 361753,
-          "trakt": 137178
-        },
-        "year": 2019,
-        "title": "The Mandalorian",
-        "aired_episodes": 24
-      }
-    },
-    {
-      "id": 508309590982344,
-      "watched_at": "2026-12-09T18:16:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt9121536",
-          "plex": {
-            "guid": "5e1621e8b0b6c1003fd4b47c"
-          },
-          "tmdb": 1980404,
-          "tvdb": 7410439,
-          "trakt": 3770817
-        },
-        "title": "Chapter 4: Sanctuary",
-        "number": 4,
-        "season": 1
       },
       "show": {
         "ids": {
