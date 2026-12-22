@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-20T11:06:05.901404+00:00",
+    "fetched_at": "2026-12-22T12:57:13.736025+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/lists/series-watchlist-for-2026_items.json",
@@ -1715,30 +1715,6 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt0108757",
-          "plex": {
-            "guid": "5d9c086e3c3f87001f34fcfa",
-            "slug": "er"
-          },
-          "slug": "er",
-          "tmdb": 4588,
-          "tvdb": 70761,
-          "trakt": 4564
-        },
-        "year": 1994,
-        "title": "ER",
-        "aired_episodes": 331
-      },
-      "rank": 48,
-      "id": 1273919887,
-      "listed_at": "2025-07-08T19:13:08.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
           "imdb": "tt5164196",
           "plex": {
             "guid": "5d9c0804ba2e21001f18d35d",
@@ -1756,6 +1732,30 @@
       "rank": 70,
       "id": 1286151517,
       "listed_at": "2025-07-23T21:00:31.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt0108757",
+          "plex": {
+            "guid": "5d9c086e3c3f87001f34fcfa",
+            "slug": "er"
+          },
+          "slug": "er",
+          "tmdb": 4588,
+          "tvdb": 70761,
+          "trakt": 4564
+        },
+        "year": 1994,
+        "title": "ER",
+        "aired_episodes": 331
+      },
+      "rank": 48,
+      "id": 1273919887,
+      "listed_at": "2025-07-08T19:13:08.000Z",
       "notes": null,
       "my_rating": null
     },
