@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-19T10:58:39.403224+00:00",
+    "fetched_at": "2026-12-23T12:39:11.971727+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/lists/anticipated-movies_items.json",
@@ -30,6 +30,28 @@
       "my_rating": null
     },
     {
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt31378509",
+          "plex": {
+            "guid": "65d514b7e0e20b8c84ece2f6",
+            "slug": "dune-messiah-2026"
+          },
+          "slug": "dune-part-three-2026",
+          "tmdb": 1170608,
+          "trakt": 943606
+        },
+        "year": 2026,
+        "title": "Dune: Part Three"
+      },
+      "rank": 19,
+      "id": 1285064667,
+      "listed_at": "2025-07-22T20:05:17.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
       "type": "show",
       "show": {
         "ids": {
@@ -50,28 +72,6 @@
       "rank": 2,
       "id": 1174075727,
       "listed_at": "2025-02-16T04:11:19.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "movie",
-      "movie": {
-        "ids": {
-          "imdb": "tt31378509",
-          "plex": {
-            "guid": "65d514b7e0e20b8c84ece2f6",
-            "slug": "dune-messiah-2026"
-          },
-          "slug": "dune-part-three-2026",
-          "tmdb": 1170608,
-          "trakt": 943606
-        },
-        "year": 2026,
-        "title": "Dune: Part Three"
-      },
-      "rank": 19,
-      "id": 1285064667,
-      "listed_at": "2025-07-22T20:05:17.000Z",
       "notes": null,
       "my_rating": null
     },

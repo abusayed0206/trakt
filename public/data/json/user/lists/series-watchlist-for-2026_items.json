@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-22T12:57:13.736025+00:00",
+    "fetched_at": "2026-12-23T12:39:11.611916+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/lists/series-watchlist-for-2026_items.json",
@@ -635,30 +635,6 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt1442449",
-          "plex": {
-            "guid": "5d9c0833ba2e21001f18ea2b",
-            "slug": "spartacus"
-          },
-          "slug": "spartacus",
-          "tmdb": 46296,
-          "tvdb": 129261,
-          "trakt": 46038
-        },
-        "year": 2010,
-        "title": "Spartacus",
-        "aired_episodes": 33
-      },
-      "rank": 81,
-      "id": 1372615448,
-      "listed_at": "2025-11-24T21:13:59.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
           "imdb": "tt7587890",
           "plex": {
             "guid": "5d9c08ffe264b7001fc4d397",
@@ -676,6 +652,30 @@
       "rank": 29,
       "id": 1153031255,
       "listed_at": "2025-01-08T18:17:39.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt1442449",
+          "plex": {
+            "guid": "5d9c0833ba2e21001f18ea2b",
+            "slug": "spartacus"
+          },
+          "slug": "spartacus",
+          "tmdb": 46296,
+          "tvdb": 129261,
+          "trakt": 46038
+        },
+        "year": 2010,
+        "title": "Spartacus",
+        "aired_episodes": 33
+      },
+      "rank": 81,
+      "id": 1372615448,
+      "listed_at": "2025-11-24T21:13:59.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -1715,30 +1715,6 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt5164196",
-          "plex": {
-            "guid": "5d9c0804ba2e21001f18d35d",
-            "slug": "lethal-weapon"
-          },
-          "slug": "lethal-weapon",
-          "tmdb": 67116,
-          "tvdb": 311790,
-          "trakt": 107717
-        },
-        "year": 2016,
-        "title": "Lethal Weapon",
-        "aired_episodes": 55
-      },
-      "rank": 70,
-      "id": 1286151517,
-      "listed_at": "2025-07-23T21:00:31.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
           "imdb": "tt0108757",
           "plex": {
             "guid": "5d9c086e3c3f87001f34fcfa",
@@ -1756,6 +1732,30 @@
       "rank": 48,
       "id": 1273919887,
       "listed_at": "2025-07-08T19:13:08.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt5164196",
+          "plex": {
+            "guid": "5d9c0804ba2e21001f18d35d",
+            "slug": "lethal-weapon"
+          },
+          "slug": "lethal-weapon",
+          "tmdb": 67116,
+          "tvdb": 311790,
+          "trakt": 107717
+        },
+        "year": 2016,
+        "title": "Lethal Weapon",
+        "aired_episodes": 55
+      },
+      "rank": 70,
+      "id": 1286151517,
+      "listed_at": "2025-07-23T21:00:31.000Z",
       "notes": null,
       "my_rating": null
     },
