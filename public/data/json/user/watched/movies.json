@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-19T10:58:38.519717+00:00",
+    "fetched_at": "2026-12-25T12:35:03.250146+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/watched/movies.json",
@@ -54,7 +54,7 @@
       "last_watched_at": "2026-12-15T00:59:00.000Z",
       "movie": {
         "title": "The Invisible Guest",
-        "year": 2016,
+        "year": 2017,
         "ids": {
           "imdb": "tt4857264",
           "plex": {
