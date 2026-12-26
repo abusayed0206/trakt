@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-22T12:57:13.079007+00:00",
+    "fetched_at": "2026-12-26T11:54:32.621252+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/watched/shows.json",
@@ -161,7 +161,7 @@
           "tvdb": 452595,
           "trakt": 249647
         },
-        "aired_episodes": 18,
+        "aired_episodes": 19,
         "runtime": 50
       },
       "seasons": [
