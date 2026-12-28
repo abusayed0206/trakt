@@ -1,12 +1,48 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-26T11:54:32.403818+00:00",
+    "fetched_at": "2026-12-28T14:47:27.669237+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/history/shows.json",
     "count": 25
   },
   "data": [
+    {
+      "id": 1829010423915910,
+      "watched_at": "2026-12-28T00:38:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt41616872",
+          "plex": {
+            "guid": "6aa2ad2bbef2d87c6692df26"
+          },
+          "tmdb": 7784671,
+          "tvdb": 11894498,
+          "trakt": 13610805
+        },
+        "title": "Credit Where Credit Is Due",
+        "number": 9,
+        "season": 2
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt33043892",
+          "plex": {
+            "guid": "66aaeee739a7f8cce575083a",
+            "slug": "dexter-resurrection-1"
+          },
+          "slug": "dexter-resurrection",
+          "tmdb": 259909,
+          "tvdb": 452595,
+          "trakt": 249647
+        },
+        "year": 2025,
+        "title": "Dexter: Resurrection",
+        "aired_episodes": 19
+      }
+    },
     {
       "id": 1921200688956460,
       "watched_at": "2026-12-22T02:20:00.000Z",
@@ -852,42 +888,6 @@
         },
         "title": "Chapter 22: Guns for Hire",
         "number": 6,
-        "season": 3
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt8111088",
-          "plex": {
-            "guid": "5e1621e7b0b6c1003fd4b475",
-            "slug": "the-mandalorian"
-          },
-          "slug": "the-mandalorian",
-          "tmdb": 82856,
-          "tvdb": 361753,
-          "trakt": 137178
-        },
-        "year": 2019,
-        "title": "The Mandalorian",
-        "aired_episodes": 24
-      }
-    },
-    {
-      "id": 982781607499353,
-      "watched_at": "2026-12-13T22:49:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt13801574",
-          "plex": {
-            "guid": "63ee7a3ea821b4f6faea2970"
-          },
-          "tmdb": 4237594,
-          "tvdb": 9636216,
-          "trakt": 7305909
-        },
-        "title": "Chapter 21: The Pirate",
-        "number": 5,
         "season": 3
       },
       "show": {

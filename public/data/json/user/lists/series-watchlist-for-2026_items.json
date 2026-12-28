@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-26T11:54:33.129717+00:00",
+    "fetched_at": "2026-12-28T14:47:29.502321+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/lists/series-watchlist-for-2026_items.json",
@@ -419,30 +419,6 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt2364582",
-          "plex": {
-            "guid": "5d9c086c46115600200aa2f6",
-            "slug": "marvels-agents-of-s-h-i-e-l-d"
-          },
-          "slug": "marvel-s-agents-of-s-h-i-e-l-d",
-          "tmdb": 1403,
-          "tvdb": 263365,
-          "trakt": 1394
-        },
-        "year": 2013,
-        "title": "Marvel's Agents of S.H.I.E.L.D.",
-        "aired_episodes": 136
-      },
-      "rank": 26,
-      "id": 1153031249,
-      "listed_at": "2025-01-08T18:17:10.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
           "imdb": "tt5875444",
           "plex": {
             "guid": "5e1622a54f2292003e912fcf",
@@ -460,6 +436,30 @@
       "rank": 85,
       "id": 1479836841,
       "listed_at": "2026-06-14T18:26:36.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt2364582",
+          "plex": {
+            "guid": "5d9c086c46115600200aa2f6",
+            "slug": "marvels-agents-of-s-h-i-e-l-d"
+          },
+          "slug": "marvel-s-agents-of-s-h-i-e-l-d",
+          "tmdb": 1403,
+          "tvdb": 263365,
+          "trakt": 1394
+        },
+        "year": 2013,
+        "title": "Marvel's Agents of S.H.I.E.L.D.",
+        "aired_episodes": 136
+      },
+      "rank": 26,
+      "id": 1153031249,
+      "listed_at": "2025-01-08T18:17:10.000Z",
       "notes": null,
       "my_rating": null
     },
