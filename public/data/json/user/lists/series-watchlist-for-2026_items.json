@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-28T14:47:29.502321+00:00",
+    "fetched_at": "2026-12-29T13:54:54.897877+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/lists/series-watchlist-for-2026_items.json",
@@ -707,30 +707,6 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt2699128",
-          "plex": {
-            "guid": "5d9c0825e264b7001fc3d22e",
-            "slug": "the-leftovers"
-          },
-          "slug": "the-leftovers",
-          "tmdb": 54344,
-          "tvdb": 269689,
-          "trakt": 54001
-        },
-        "year": 2014,
-        "title": "The Leftovers",
-        "aired_episodes": 28
-      },
-      "rank": 87,
-      "id": 1484747959,
-      "listed_at": "2026-06-24T08:46:05.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
           "imdb": "tt19231492",
           "plex": {
             "guid": "5fd2a1b82de5fd002dd4c7b1",
@@ -748,6 +724,30 @@
       "rank": 39,
       "id": 1153031296,
       "listed_at": "2025-01-08T18:22:20.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt2699128",
+          "plex": {
+            "guid": "5d9c0825e264b7001fc3d22e",
+            "slug": "the-leftovers"
+          },
+          "slug": "the-leftovers",
+          "tmdb": 54344,
+          "tvdb": 269689,
+          "trakt": 54001
+        },
+        "year": 2014,
+        "title": "The Leftovers",
+        "aired_episodes": 28
+      },
+      "rank": 87,
+      "id": 1484747959,
+      "listed_at": "2026-06-24T08:46:05.000Z",
       "notes": null,
       "my_rating": null
     },

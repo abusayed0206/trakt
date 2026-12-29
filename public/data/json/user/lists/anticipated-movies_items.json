@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-23T12:39:11.971727+00:00",
+    "fetched_at": "2026-12-29T13:54:55.151123+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/lists/anticipated-movies_items.json",
@@ -123,28 +123,6 @@
       "type": "movie",
       "movie": {
         "ids": {
-          "imdb": "tt19850008",
-          "plex": {
-            "guid": "627b6fad4ff557b9d6566f44",
-            "slug": "the-batman-part-ii"
-          },
-          "slug": "the-batman-part-ii-2028",
-          "tmdb": 806704,
-          "trakt": 640991
-        },
-        "year": 2028,
-        "title": "The Batman: Part II"
-      },
-      "rank": 9,
-      "id": 1174076320,
-      "listed_at": "2025-02-16T04:15:03.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "movie",
-      "movie": {
-        "ids": {
           "imdb": "tt35935357",
           "plex": {
             "guid": "67c223c2bb20b8761a84df75",
@@ -160,6 +138,28 @@
       "rank": 16,
       "id": 1210621808,
       "listed_at": "2025-04-14T10:15:39.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt19850008",
+          "plex": {
+            "guid": "627b6fad4ff557b9d6566f44",
+            "slug": "the-batman-part-ii"
+          },
+          "slug": "the-batman-part-ii-2028",
+          "tmdb": 806704,
+          "trakt": 640991
+        },
+        "year": 2028,
+        "title": "The Batman: Part II"
+      },
+      "rank": 9,
+      "id": 1174076320,
+      "listed_at": "2025-02-16T04:15:03.000Z",
       "notes": null,
       "my_rating": null
     },
