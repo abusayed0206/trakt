@@ -1,12 +1,32 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-25T12:35:02.832620+00:00",
+    "fetched_at": "2026-12-31T13:26:53.065612+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/history/movies.json",
     "count": 25
   },
   "data": [
+    {
+      "id": 1000009936879,
+      "watched_at": "2026-12-30T20:50:00.000Z",
+      "action": "watch",
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt0093409",
+          "plex": {
+            "guid": "5d7768286f4521001ea99627",
+            "slug": "lethal-weapon"
+          },
+          "slug": "lethal-weapon-1987",
+          "tmdb": 941,
+          "trakt": 782
+        },
+        "year": 1987,
+        "title": "Lethal Weapon"
+      }
+    },
     {
       "id": 1000006857099,
       "watched_at": "2026-12-19T01:42:00.000Z",
@@ -485,26 +505,6 @@
         },
         "year": 2019,
         "title": "Polar"
-      }
-    },
-    {
-      "id": 14295832041,
-      "watched_at": "2026-08-18T18:14:00.000Z",
-      "action": "watch",
-      "type": "movie",
-      "movie": {
-        "ids": {
-          "imdb": "tt0166924",
-          "plex": {
-            "guid": "5d776828961905001eb919e0",
-            "slug": "mulholland-drive-2001"
-          },
-          "slug": "mulholland-drive-2001",
-          "tmdb": 1018,
-          "trakt": 827
-        },
-        "year": 2001,
-        "title": "Mulholland Drive"
       }
     }
   ]

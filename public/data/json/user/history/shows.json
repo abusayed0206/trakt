@@ -1,12 +1,48 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-28T14:47:27.669237+00:00",
+    "fetched_at": "2026-12-31T13:26:53.369661+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/history/shows.json",
     "count": 25
   },
   "data": [
+    {
+      "id": 1829010558137646,
+      "watched_at": "2026-12-30T19:26:00.000Z",
+      "action": "watch",
+      "type": "episode",
+      "episode": {
+        "ids": {
+          "imdb": "tt41616873",
+          "plex": {
+            "guid": "6aa2ad2bbef2d87c6692df19"
+          },
+          "tmdb": 7784673,
+          "tvdb": 11894499,
+          "trakt": 13610806
+        },
+        "title": "Now You See Me",
+        "number": 10,
+        "season": 2
+      },
+      "show": {
+        "ids": {
+          "imdb": "tt33043892",
+          "plex": {
+            "guid": "66aaeee739a7f8cce575083a",
+            "slug": "dexter-resurrection-1"
+          },
+          "slug": "dexter-resurrection",
+          "tmdb": 259909,
+          "tvdb": 452595,
+          "trakt": 249647
+        },
+        "year": 2025,
+        "title": "Dexter: Resurrection",
+        "aired_episodes": 19
+      }
+    },
     {
       "id": 1829010423915910,
       "watched_at": "2026-12-28T00:38:00.000Z",
@@ -852,42 +888,6 @@
         },
         "title": "Chapter 23: The Spies",
         "number": 7,
-        "season": 3
-      },
-      "show": {
-        "ids": {
-          "imdb": "tt8111088",
-          "plex": {
-            "guid": "5e1621e7b0b6c1003fd4b475",
-            "slug": "the-mandalorian"
-          },
-          "slug": "the-mandalorian",
-          "tmdb": 82856,
-          "tvdb": 361753,
-          "trakt": 137178
-        },
-        "year": 2019,
-        "title": "The Mandalorian",
-        "aired_episodes": 24
-      }
-    },
-    {
-      "id": 982783083894414,
-      "watched_at": "2026-12-13T23:42:00.000Z",
-      "action": "watch",
-      "type": "episode",
-      "episode": {
-        "ids": {
-          "imdb": "tt13801578",
-          "plex": {
-            "guid": "63ee7a3ea821b4f6faea296f"
-          },
-          "tmdb": 4237596,
-          "tvdb": 9636217,
-          "trakt": 7305920
-        },
-        "title": "Chapter 22: Guns for Hire",
-        "number": 6,
         "season": 3
       },
       "show": {
