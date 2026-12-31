@@ -1,6 +1,12 @@
 {
   "movies": [
     {
+      "tmdb_id": 941,
+      "title": "Lethal Weapon",
+      "poster_url": "https://cfcdn.sayed.app/watch/movies/posters/941_poster.jpg",
+      "last_watched_at": "2026-12-30T20:50:00.000Z"
+    },
+    {
       "tmdb_id": 484641,
       "title": "Anna",
       "poster_url": "https://cfcdn.sayed.app/watch/movies/posters/484641_poster.jpg",
@@ -53,47 +59,41 @@
       "title": "Monster Hunter",
       "poster_url": "https://cfcdn.sayed.app/watch/movies/posters/458576_poster.jpg",
       "last_watched_at": "2026-11-21T21:25:00.000Z"
-    },
-    {
-      "tmdb_id": 338762,
-      "title": "Bloodshot",
-      "poster_url": "https://cfcdn.sayed.app/watch/movies/posters/338762_poster.jpg",
-      "last_watched_at": "2026-11-21T01:32:00.000Z"
     }
   ],
   "shows": [
     {
       "tmdb_id": 259909,
       "title": "Dexter: Resurrection",
-      "season": 2,
+      "season": 1,
       "available_seasons": [
         1,
         2
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/259909/2/season_2_poster.jpg",
-      "last_watched_at": "2026-12-28T00:38:00.000Z"
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/259909/1/season_1_poster.jpg",
+      "last_watched_at": "2026-12-30T19:26:00.000Z"
     },
     {
       "tmdb_id": 247718,
       "title": "MobLand",
-      "season": 2,
+      "season": 1,
       "available_seasons": [
         1,
         2
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/247718/2/season_2_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/247718/1/season_1_poster.jpg",
       "last_watched_at": "2026-12-22T02:20:00.000Z"
     },
     {
       "tmdb_id": 82856,
       "title": "The Mandalorian",
-      "season": 3,
+      "season": 1,
       "available_seasons": [
         1,
         2,
         3
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/82856/3/season_3_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/82856/1/season_1_poster.jpg",
       "last_watched_at": "2026-12-14T00:15:00.000Z"
     },
     {
@@ -119,20 +119,20 @@
     {
       "tmdb_id": 1412,
       "title": "Arrow",
-      "season": 1,
+      "season": 4,
       "available_seasons": [
         1,
         2,
         3,
         4
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/1412/1/season_1_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/1412/4/season_4_poster.jpg",
       "last_watched_at": "2026-11-11T00:09:00.000Z"
     },
     {
       "tmdb_id": 4057,
       "title": "Criminal Minds",
-      "season": 2,
+      "season": 5,
       "available_seasons": [
         1,
         2,
@@ -141,7 +141,7 @@
         5,
         6
       ],
-      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/4057/2/season_2_poster.jpg",
+      "poster_url": "https://cfcdn.sayed.app/watch/shows/posters/4057/5/season_5_poster.jpg",
       "last_watched_at": "2026-11-06T11:00:00.000Z"
     },
     {
