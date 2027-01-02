@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-31T13:27:08.322010+00:00",
+    "fetched_at": "2027-01-02T12:36:54.576290+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/stats/overview.json",
@@ -18,7 +18,7 @@
     "shows": {
       "watched": 25,
       "collected": 0,
-      "ratings": 4,
+      "ratings": 3,
       "comments": 1
     },
     "seasons": {
@@ -39,7 +39,7 @@
       "following": 12
     },
     "ratings": {
-      "total": 22,
+      "total": 21,
       "distribution": {
         "1": 1,
         "2": 0,
@@ -47,7 +47,7 @@
         "4": 1,
         "5": 2,
         "6": 1,
-        "7": 2,
+        "7": 1,
         "8": 6,
         "9": 3,
         "10": 6

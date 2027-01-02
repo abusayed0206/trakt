@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-29T13:54:55.151123+00:00",
+    "fetched_at": "2027-01-02T12:36:45.322644+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/lists/anticipated-movies_items.json",
@@ -79,50 +79,6 @@
       "type": "movie",
       "movie": {
         "ids": {
-          "imdb": "tt3095356",
-          "plex": {
-            "guid": "5d776a4cad5437001f778f51",
-            "slug": "avatar-4"
-          },
-          "slug": "avatar-4-2029",
-          "tmdb": 216527,
-          "trakt": 133603
-        },
-        "year": 2029,
-        "title": "Avatar 4"
-      },
-      "rank": 5,
-      "id": 1174076306,
-      "listed_at": "2025-02-16T04:14:44.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "movie",
-      "movie": {
-        "ids": {
-          "imdb": "tt5637536",
-          "plex": {
-            "guid": "5d776c3596b655001fe2989e",
-            "slug": "avatar-5"
-          },
-          "slug": "avatar-5-2031",
-          "tmdb": 393209,
-          "trakt": 235669
-        },
-        "year": 2031,
-        "title": "Avatar 5"
-      },
-      "rank": 7,
-      "id": 1174076315,
-      "listed_at": "2025-02-16T04:14:54.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "movie",
-      "movie": {
-        "ids": {
           "imdb": "tt35935357",
           "plex": {
             "guid": "67c223c2bb20b8761a84df75",
@@ -145,6 +101,28 @@
       "type": "movie",
       "movie": {
         "ids": {
+          "imdb": "tt3095356",
+          "plex": {
+            "guid": "5d776a4cad5437001f778f51",
+            "slug": "avatar-4"
+          },
+          "slug": "avatar-4-2029",
+          "tmdb": 216527,
+          "trakt": 133603
+        },
+        "year": 2029,
+        "title": "Avatar 4"
+      },
+      "rank": 5,
+      "id": 1174076306,
+      "listed_at": "2025-02-16T04:14:44.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "movie",
+      "movie": {
+        "ids": {
           "imdb": "tt19850008",
           "plex": {
             "guid": "627b6fad4ff557b9d6566f44",
@@ -160,6 +138,28 @@
       "rank": 9,
       "id": 1174076320,
       "listed_at": "2025-02-16T04:15:03.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "movie",
+      "movie": {
+        "ids": {
+          "imdb": "tt5637536",
+          "plex": {
+            "guid": "5d776c3596b655001fe2989e",
+            "slug": "avatar-5"
+          },
+          "slug": "avatar-5-2031",
+          "tmdb": 393209,
+          "trakt": 235669
+        },
+        "year": 2031,
+        "title": "Avatar 5"
+      },
+      "rank": 7,
+      "id": 1174076315,
+      "listed_at": "2025-02-16T04:14:54.000Z",
       "notes": null,
       "my_rating": null
     },

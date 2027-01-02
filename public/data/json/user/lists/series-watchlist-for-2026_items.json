@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "fetched_at": "2026-12-31T13:26:55.682109+00:00",
+    "fetched_at": "2027-01-02T12:36:45.100121+00:00",
     "source": "trakt_api_user_data",
     "username": "lrs",
     "endpoint": "user/lists/series-watchlist-for-2026_items.json",
@@ -35,30 +35,6 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt0898266",
-          "plex": {
-            "guid": "5d9c086c02391c001f5891b3",
-            "slug": "the-big-bang-theory"
-          },
-          "slug": "the-big-bang-theory",
-          "tmdb": 1418,
-          "tvdb": 80379,
-          "trakt": 1409
-        },
-        "year": 2007,
-        "title": "The Big Bang Theory",
-        "aired_episodes": 279
-      },
-      "rank": 56,
-      "id": 1285066985,
-      "listed_at": "2025-07-22T20:10:01.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
           "imdb": "tt0108778",
           "plex": {
             "guid": "5d9c086d2192ba001f3101c6",
@@ -76,6 +52,30 @@
       "rank": 32,
       "id": 1153031269,
       "listed_at": "2025-01-08T18:19:06.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt0898266",
+          "plex": {
+            "guid": "5d9c086c02391c001f5891b3",
+            "slug": "the-big-bang-theory"
+          },
+          "slug": "the-big-bang-theory",
+          "tmdb": 1418,
+          "tvdb": 80379,
+          "trakt": 1409
+        },
+        "year": 2007,
+        "title": "The Big Bang Theory",
+        "aired_episodes": 279
+      },
+      "rank": 56,
+      "id": 1285066985,
+      "listed_at": "2025-07-22T20:10:01.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -131,30 +131,6 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt2467372",
-          "plex": {
-            "guid": "5d9c086e08fddd001f29a991",
-            "slug": "brooklyn-nine-nine"
-          },
-          "slug": "brooklyn-nine-nine",
-          "tmdb": 48891,
-          "tvdb": 269586,
-          "trakt": 48587
-        },
-        "year": 2013,
-        "title": "Brooklyn Nine-Nine",
-        "aired_episodes": 152
-      },
-      "rank": 6,
-      "id": 1118270166,
-      "listed_at": "2024-11-11T17:12:57.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
           "imdb": "tt5180504",
           "plex": {
             "guid": "5d9c08e6ba6eb9001fbac2b1",
@@ -172,6 +148,30 @@
       "rank": 35,
       "id": 1153031279,
       "listed_at": "2025-01-08T18:20:42.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt2467372",
+          "plex": {
+            "guid": "5d9c086e08fddd001f29a991",
+            "slug": "brooklyn-nine-nine"
+          },
+          "slug": "brooklyn-nine-nine",
+          "tmdb": 48891,
+          "tvdb": 269586,
+          "trakt": 48587
+        },
+        "year": 2013,
+        "title": "Brooklyn Nine-Nine",
+        "aired_episodes": 152
+      },
+      "rank": 6,
+      "id": 1118270166,
+      "listed_at": "2024-11-11T17:12:57.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -203,30 +203,6 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt2193021",
-          "plex": {
-            "guid": "5d9c086c02391c001f5891cf",
-            "slug": "arrow"
-          },
-          "slug": "arrow",
-          "tmdb": 1412,
-          "tvdb": 257655,
-          "trakt": 1403
-        },
-        "year": 2012,
-        "title": "Arrow",
-        "aired_episodes": 170
-      },
-      "rank": 57,
-      "id": 1286148826,
-      "listed_at": "2025-07-23T20:56:07.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
           "imdb": "tt27497448",
           "plex": {
             "guid": "643cbf9ec1962a0897b7f6dd",
@@ -251,71 +227,23 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt0141842",
+          "imdb": "tt2193021",
           "plex": {
-            "guid": "5d9c086c46115600200aa302",
-            "slug": "the-sopranos"
+            "guid": "5d9c086c02391c001f5891cf",
+            "slug": "arrow"
           },
-          "slug": "the-sopranos",
-          "tmdb": 1398,
-          "tvdb": 75299,
-          "trakt": 1389
+          "slug": "arrow",
+          "tmdb": 1412,
+          "tvdb": 257655,
+          "trakt": 1403
         },
-        "year": 1999,
-        "title": "The Sopranos",
-        "aired_episodes": 86
+        "year": 2012,
+        "title": "Arrow",
+        "aired_episodes": 170
       },
-      "rank": 37,
-      "id": 1153031282,
-      "listed_at": "2025-01-08T18:21:13.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
-          "imdb": "tt9253284",
-          "plex": {
-            "guid": "5d9c09123c3f87001f35b9ca",
-            "slug": "star-wars-andor"
-          },
-          "slug": "star-wars-andor",
-          "tmdb": 83867,
-          "tvdb": 393189,
-          "trakt": 170649
-        },
-        "year": 2022,
-        "title": "Star Wars: Andor",
-        "aired_episodes": 24
-      },
-      "rank": 92,
-      "id": 1484757256,
-      "listed_at": "2026-06-24T09:13:29.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
-          "imdb": "tt0185906",
-          "plex": {
-            "guid": "5d9c086fffd9ef001e994da4",
-            "slug": "band-of-brothers"
-          },
-          "slug": "band-of-brothers",
-          "tmdb": 4613,
-          "tvdb": 74205,
-          "trakt": 4589
-        },
-        "year": 2001,
-        "title": "Band of Brothers",
-        "aired_episodes": 10
-      },
-      "rank": 43,
-      "id": 1153031436,
-      "listed_at": "2025-01-08T18:22:54.000Z",
+      "rank": 57,
+      "id": 1286148826,
+      "listed_at": "2025-07-23T20:56:07.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -347,23 +275,47 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt2802850",
+          "imdb": "tt9253284",
           "plex": {
-            "guid": "5d9c0838ffd9ef001e98fd77",
-            "slug": "fargo"
+            "guid": "5d9c09123c3f87001f35b9ca",
+            "slug": "star-wars-andor"
           },
-          "slug": "fargo",
-          "tmdb": 60622,
-          "tvdb": 269613,
-          "trakt": 60203
+          "slug": "star-wars-andor",
+          "tmdb": 83867,
+          "tvdb": 393189,
+          "trakt": 170649
         },
-        "year": 2014,
-        "title": "Fargo",
-        "aired_episodes": 51
+        "year": 2022,
+        "title": "Star Wars: Andor",
+        "aired_episodes": 24
       },
-      "rank": 52,
-      "id": 1237230371,
-      "listed_at": "2025-05-26T15:50:16.000Z",
+      "rank": 92,
+      "id": 1484757256,
+      "listed_at": "2026-06-24T09:13:29.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt0141842",
+          "plex": {
+            "guid": "5d9c086c46115600200aa302",
+            "slug": "the-sopranos"
+          },
+          "slug": "the-sopranos",
+          "tmdb": 1398,
+          "tvdb": 75299,
+          "trakt": 1389
+        },
+        "year": 1999,
+        "title": "The Sopranos",
+        "aired_episodes": 86
+      },
+      "rank": 37,
+      "id": 1153031282,
+      "listed_at": "2025-01-08T18:21:13.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -395,23 +347,23 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt7660850",
+          "imdb": "tt0185906",
           "plex": {
-            "guid": "5d9c08ed46115600200ade5e",
-            "slug": "succession"
+            "guid": "5d9c086fffd9ef001e994da4",
+            "slug": "band-of-brothers"
           },
-          "slug": "succession",
-          "tmdb": 76331,
-          "tvdb": 338186,
-          "trakt": 125479
+          "slug": "band-of-brothers",
+          "tmdb": 4613,
+          "tvdb": 74205,
+          "trakt": 4589
         },
-        "year": 2018,
-        "title": "Succession",
-        "aired_episodes": 39
+        "year": 2001,
+        "title": "Band of Brothers",
+        "aired_episodes": 10
       },
-      "rank": 51,
-      "id": 1275439151,
-      "listed_at": "2025-07-10T08:59:30.000Z",
+      "rank": 43,
+      "id": 1153031436,
+      "listed_at": "2025-01-08T18:22:54.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -443,6 +395,54 @@
       "type": "show",
       "show": {
         "ids": {
+          "imdb": "tt7660850",
+          "plex": {
+            "guid": "5d9c08ed46115600200ade5e",
+            "slug": "succession"
+          },
+          "slug": "succession",
+          "tmdb": 76331,
+          "tvdb": 338186,
+          "trakt": 125479
+        },
+        "year": 2018,
+        "title": "Succession",
+        "aired_episodes": 39
+      },
+      "rank": 51,
+      "id": 1275439151,
+      "listed_at": "2025-07-10T08:59:30.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt2802850",
+          "plex": {
+            "guid": "5d9c0838ffd9ef001e98fd77",
+            "slug": "fargo"
+          },
+          "slug": "fargo",
+          "tmdb": 60622,
+          "tvdb": 269613,
+          "trakt": 60203
+        },
+        "year": 2014,
+        "title": "Fargo",
+        "aired_episodes": 51
+      },
+      "rank": 52,
+      "id": 1237230371,
+      "listed_at": "2025-05-26T15:50:16.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
           "imdb": "tt2364582",
           "plex": {
             "guid": "5d9c086c46115600200aa2f6",
@@ -460,6 +460,30 @@
       "rank": 26,
       "id": 1153031249,
       "listed_at": "2025-01-08T18:17:10.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt11737520",
+          "plex": {
+            "guid": "5f7c9b1c9b958e00415de6bb",
+            "slug": "one-piece-2023"
+          },
+          "slug": "one-piece-2023",
+          "tmdb": 111110,
+          "tvdb": 392276,
+          "trakt": 184618
+        },
+        "year": 2023,
+        "title": "ONE PIECE",
+        "aired_episodes": 16
+      },
+      "rank": 38,
+      "id": 1153031292,
+      "listed_at": "2025-01-08T18:22:11.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -515,30 +539,6 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt11737520",
-          "plex": {
-            "guid": "5f7c9b1c9b958e00415de6bb",
-            "slug": "one-piece-2023"
-          },
-          "slug": "one-piece-2023",
-          "tmdb": 111110,
-          "tvdb": 392276,
-          "trakt": 184618
-        },
-        "year": 2023,
-        "title": "ONE PIECE",
-        "aired_episodes": 16
-      },
-      "rank": 38,
-      "id": 1153031292,
-      "listed_at": "2025-01-08T18:22:11.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
           "imdb": "tt0436992",
           "plex": {
             "guid": "5d9c082bd4f2a9001f7fe962",
@@ -580,6 +580,30 @@
       "rank": 78,
       "id": 1287727091,
       "listed_at": "2025-07-25T11:10:24.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt7587890",
+          "plex": {
+            "guid": "5d9c08ffe264b7001fc4d397",
+            "slug": "the-rookie"
+          },
+          "slug": "the-rookie-2018",
+          "tmdb": 79744,
+          "tvdb": 350665,
+          "trakt": 134421
+        },
+        "year": 2018,
+        "title": "The Rookie",
+        "aired_episodes": 144
+      },
+      "rank": 29,
+      "id": 1153031255,
+      "listed_at": "2025-01-08T18:17:39.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -635,23 +659,23 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt7587890",
+          "imdb": "tt19231492",
           "plex": {
-            "guid": "5d9c08ffe264b7001fc4d397",
-            "slug": "the-rookie"
+            "guid": "5fd2a1b82de5fd002dd4c7b1",
+            "slug": "dark-matter-2024"
           },
-          "slug": "the-rookie-2018",
-          "tmdb": 79744,
-          "tvdb": 350665,
-          "trakt": 134421
+          "slug": "dark-matter-2024",
+          "tmdb": 196322,
+          "tvdb": 393159,
+          "trakt": 170597
         },
-        "year": 2018,
-        "title": "The Rookie",
-        "aired_episodes": 144
+        "year": 2024,
+        "title": "Dark Matter",
+        "aired_episodes": 19
       },
-      "rank": 29,
-      "id": 1153031255,
-      "listed_at": "2025-01-08T18:17:39.000Z",
+      "rank": 39,
+      "id": 1153031296,
+      "listed_at": "2025-01-08T18:22:20.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -683,54 +707,6 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt0285331",
-          "plex": {
-            "guid": "5d9c08713c3f87001f3505b6",
-            "slug": "24"
-          },
-          "slug": "24-2001",
-          "tmdb": 1973,
-          "tvdb": 76290,
-          "trakt": 1960
-        },
-        "year": 2001,
-        "title": "24",
-        "aired_episodes": 204
-      },
-      "rank": 10,
-      "id": 1127241238,
-      "listed_at": "2024-11-25T08:46:20.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
-          "imdb": "tt19231492",
-          "plex": {
-            "guid": "5fd2a1b82de5fd002dd4c7b1",
-            "slug": "dark-matter-2024"
-          },
-          "slug": "dark-matter-2024",
-          "tmdb": 196322,
-          "tvdb": 393159,
-          "trakt": 170597
-        },
-        "year": 2024,
-        "title": "Dark Matter",
-        "aired_episodes": 19
-      },
-      "rank": 39,
-      "id": 1153031296,
-      "listed_at": "2025-01-08T18:22:20.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
           "imdb": "tt2699128",
           "plex": {
             "guid": "5d9c0825e264b7001fc3d22e",
@@ -748,30 +724,6 @@
       "rank": 87,
       "id": 1484747959,
       "listed_at": "2026-06-24T08:46:05.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
-          "imdb": "tt2191671",
-          "plex": {
-            "guid": "5d9c086c02391c001f5891bf",
-            "slug": "elementary"
-          },
-          "slug": "elementary",
-          "tmdb": 1415,
-          "tvdb": 255316,
-          "trakt": 1406
-        },
-        "year": 2012,
-        "title": "Elementary",
-        "aired_episodes": 154
-      },
-      "rank": 49,
-      "id": 1170422123,
-      "listed_at": "2025-02-07T11:01:15.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -827,71 +779,23 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt2149175",
+          "imdb": "tt0285331",
           "plex": {
-            "guid": "5d9c0869e98e47001eb0ee17",
-            "slug": "the-americans-2013"
+            "guid": "5d9c08713c3f87001f3505b6",
+            "slug": "24"
           },
-          "slug": "the-americans-2013",
-          "tmdb": 46533,
-          "tvdb": 261690,
-          "trakt": 46263
+          "slug": "24-2001",
+          "tmdb": 1973,
+          "tvdb": 76290,
+          "trakt": 1960
         },
-        "year": 2013,
-        "title": "The Americans",
-        "aired_episodes": 75
+        "year": 2001,
+        "title": "24",
+        "aired_episodes": 204
       },
-      "rank": 50,
-      "id": 1275428908,
-      "listed_at": "2025-07-10T08:39:37.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
-          "imdb": "tt0452046",
-          "plex": {
-            "guid": "5d9c080446115600200a6bbb",
-            "slug": "criminal-minds"
-          },
-          "slug": "criminal-minds",
-          "tmdb": 4057,
-          "tvdb": 75710,
-          "trakt": 4033
-        },
-        "year": 2005,
-        "title": "Criminal Minds",
-        "aired_episodes": 364
-      },
-      "rank": 8,
-      "id": 1127241236,
+      "rank": 10,
+      "id": 1127241238,
       "listed_at": "2024-11-25T08:46:20.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
-          "imdb": "tt1219024",
-          "plex": {
-            "guid": "5d9c086c3c3f87001f34f644",
-            "slug": "castle-2009"
-          },
-          "slug": "castle",
-          "tmdb": 1419,
-          "tvdb": 83462,
-          "trakt": 1410
-        },
-        "year": 2009,
-        "title": "Castle",
-        "aired_episodes": 173
-      },
-      "rank": 33,
-      "id": 1153031271,
-      "listed_at": "2025-01-08T18:19:46.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -923,23 +827,71 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt2375692",
+          "imdb": "tt2149175",
           "plex": {
-            "guid": "5d9c08562df347001e3affeb",
-            "slug": "black-sails"
+            "guid": "5d9c0869e98e47001eb0ee17",
+            "slug": "the-americans-2013"
           },
-          "slug": "black-sails",
-          "tmdb": 47665,
-          "tvdb": 262407,
-          "trakt": 47374
+          "slug": "the-americans-2013",
+          "tmdb": 46533,
+          "tvdb": 261690,
+          "trakt": 46263
         },
-        "year": 2014,
-        "title": "Black Sails",
-        "aired_episodes": 38
+        "year": 2013,
+        "title": "The Americans",
+        "aired_episodes": 75
       },
-      "rank": 53,
-      "id": 1283744103,
-      "listed_at": "2025-07-21T12:16:06.000Z",
+      "rank": 50,
+      "id": 1275428908,
+      "listed_at": "2025-07-10T08:39:37.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt2191671",
+          "plex": {
+            "guid": "5d9c086c02391c001f5891bf",
+            "slug": "elementary"
+          },
+          "slug": "elementary",
+          "tmdb": 1415,
+          "tvdb": 255316,
+          "trakt": 1406
+        },
+        "year": 2012,
+        "title": "Elementary",
+        "aired_episodes": 154
+      },
+      "rank": 49,
+      "id": 1170422123,
+      "listed_at": "2025-02-07T11:01:15.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt1219024",
+          "plex": {
+            "guid": "5d9c086c3c3f87001f34f644",
+            "slug": "castle-2009"
+          },
+          "slug": "castle",
+          "tmdb": 1419,
+          "tvdb": 83462,
+          "trakt": 1410
+        },
+        "year": 2009,
+        "title": "Castle",
+        "aired_episodes": 173
+      },
+      "rank": 33,
+      "id": 1153031271,
+      "listed_at": "2025-01-08T18:19:46.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -971,23 +923,47 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt0979432",
+          "imdb": "tt0452046",
           "plex": {
-            "guid": "5d9c086dcb3ffa001f1b4ca3",
-            "slug": "boardwalk-empire"
+            "guid": "5d9c080446115600200a6bbb",
+            "slug": "criminal-minds"
           },
-          "slug": "boardwalk-empire",
-          "tmdb": 1621,
-          "tvdb": 84947,
-          "trakt": 1610
+          "slug": "criminal-minds",
+          "tmdb": 4057,
+          "tvdb": 75710,
+          "trakt": 4033
         },
-        "year": 2010,
-        "title": "Boardwalk Empire",
-        "aired_episodes": 56
+        "year": 2005,
+        "title": "Criminal Minds",
+        "aired_episodes": 364
       },
-      "rank": 31,
-      "id": 1153031261,
-      "listed_at": "2025-01-08T18:18:20.000Z",
+      "rank": 8,
+      "id": 1127241236,
+      "listed_at": "2024-11-25T08:46:20.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt2375692",
+          "plex": {
+            "guid": "5d9c08562df347001e3affeb",
+            "slug": "black-sails"
+          },
+          "slug": "black-sails",
+          "tmdb": 47665,
+          "tvdb": 262407,
+          "trakt": 47374
+        },
+        "year": 2014,
+        "title": "Black Sails",
+        "aired_episodes": 38
+      },
+      "rank": 53,
+      "id": 1283744103,
+      "listed_at": "2025-07-21T12:16:06.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -1019,30 +995,6 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt5114356",
-          "plex": {
-            "guid": "5d9c08057d06d9001ffcef28",
-            "slug": "legion"
-          },
-          "slug": "legion",
-          "tmdb": 67195,
-          "tvdb": 320724,
-          "trakt": 113656
-        },
-        "year": 2017,
-        "title": "Legion",
-        "aired_episodes": 27
-      },
-      "rank": 50,
-      "id": 1176247212,
-      "listed_at": "2025-02-21T07:31:25.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
           "imdb": "tt4301160",
           "plex": {
             "guid": "61e18a2de138f522072f4bc0",
@@ -1067,23 +1019,47 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt0364845",
+          "imdb": "tt5114356",
           "plex": {
-            "guid": "5d9c086fffd9ef001e994da0",
-            "slug": "ncis"
+            "guid": "5d9c08057d06d9001ffcef28",
+            "slug": "legion"
           },
-          "slug": "ncis",
-          "tmdb": 4614,
-          "tvdb": 72108,
-          "trakt": 4590
+          "slug": "legion",
+          "tmdb": 67195,
+          "tvdb": 320724,
+          "trakt": 113656
         },
-        "year": 2003,
-        "title": "NCIS",
-        "aired_episodes": 515
+        "year": 2017,
+        "title": "Legion",
+        "aired_episodes": 27
       },
-      "rank": 30,
-      "id": 1153031256,
-      "listed_at": "2025-01-08T18:17:47.000Z",
+      "rank": 50,
+      "id": 1176247212,
+      "listed_at": "2025-02-21T07:31:25.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt0979432",
+          "plex": {
+            "guid": "5d9c086dcb3ffa001f1b4ca3",
+            "slug": "boardwalk-empire"
+          },
+          "slug": "boardwalk-empire",
+          "tmdb": 1621,
+          "tvdb": 84947,
+          "trakt": 1610
+        },
+        "year": 2010,
+        "title": "Boardwalk Empire",
+        "aired_episodes": 56
+      },
+      "rank": 31,
+      "id": 1153031261,
+      "listed_at": "2025-01-08T18:18:20.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -1108,6 +1084,30 @@
       "rank": 90,
       "id": 1484756891,
       "listed_at": "2026-06-24T09:12:45.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt2294189",
+          "plex": {
+            "guid": "5d9c086e1cae62001f74c7cb",
+            "slug": "the-fall"
+          },
+          "slug": "the-fall",
+          "tmdb": 49010,
+          "tvdb": 258107,
+          "trakt": 48703
+        },
+        "year": 2013,
+        "title": "The Fall",
+        "aired_episodes": 17
+      },
+      "rank": 51,
+      "id": 1153419635,
+      "listed_at": "2025-01-09T10:27:58.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -1163,23 +1163,23 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt2294189",
+          "imdb": "tt0364845",
           "plex": {
-            "guid": "5d9c086e1cae62001f74c7cb",
-            "slug": "the-fall"
+            "guid": "5d9c086fffd9ef001e994da0",
+            "slug": "ncis"
           },
-          "slug": "the-fall",
-          "tmdb": 49010,
-          "tvdb": 258107,
-          "trakt": 48703
+          "slug": "ncis",
+          "tmdb": 4614,
+          "tvdb": 72108,
+          "trakt": 4590
         },
-        "year": 2013,
-        "title": "The Fall",
-        "aired_episodes": 17
+        "year": 2003,
+        "title": "NCIS",
+        "aired_episodes": 515
       },
-      "rank": 51,
-      "id": 1153419635,
-      "listed_at": "2025-01-09T10:27:58.000Z",
+      "rank": 30,
+      "id": 1153031256,
+      "listed_at": "2025-01-08T18:17:47.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -1187,71 +1187,23 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt2070791",
+          "imdb": "tt11311302",
           "plex": {
-            "guid": "5d9c086c02391c001f5891cb",
-            "slug": "revolution"
+            "guid": "5e26ebca8596ec003d4aac42",
+            "slug": "vikings-valhalla"
           },
-          "slug": "revolution",
-          "tmdb": 1410,
-          "tvdb": 258823,
-          "trakt": 1401
+          "slug": "vikings-valhalla",
+          "tmdb": 116135,
+          "tvdb": 372700,
+          "trakt": 155511
         },
-        "year": 2012,
-        "title": "Revolution",
-        "aired_episodes": 42
+        "year": 2022,
+        "title": "Vikings: Valhalla",
+        "aired_episodes": 24
       },
-      "rank": 76,
-      "id": 1286151857,
-      "listed_at": "2025-07-23T21:01:09.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
-          "imdb": "tt0348914",
-          "plex": {
-            "guid": "5d9c086c46115600200aa2f2",
-            "slug": "deadwood"
-          },
-          "slug": "deadwood",
-          "tmdb": 1406,
-          "tvdb": 72023,
-          "trakt": 1397
-        },
-        "year": 2004,
-        "title": "Deadwood",
-        "aired_episodes": 36
-      },
-      "rank": 91,
-      "id": 1484756948,
-      "listed_at": "2026-06-24T09:13:07.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
-          "imdb": "tt0203259",
-          "plex": {
-            "guid": "5d9c0875e98e47001eb10c6a",
-            "slug": "law-and-order-special-victims-unit"
-          },
-          "slug": "law-order-special-victims-unit",
-          "tmdb": 2734,
-          "tvdb": 75692,
-          "trakt": 2716
-        },
-        "year": 1999,
-        "title": "Law & Order: Special Victims Unit",
-        "aired_episodes": 601
-      },
-      "rank": 18,
-      "id": 1133528027,
-      "listed_at": "2024-12-04T17:14:17.000Z",
+      "rank": 11,
+      "id": 1127241239,
+      "listed_at": "2024-11-25T08:46:20.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -1283,23 +1235,95 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt11311302",
+          "imdb": "tt0348914",
           "plex": {
-            "guid": "5e26ebca8596ec003d4aac42",
-            "slug": "vikings-valhalla"
+            "guid": "5d9c086c46115600200aa2f2",
+            "slug": "deadwood"
           },
-          "slug": "vikings-valhalla",
-          "tmdb": 116135,
-          "tvdb": 372700,
-          "trakt": 155511
+          "slug": "deadwood",
+          "tmdb": 1406,
+          "tvdb": 72023,
+          "trakt": 1397
         },
-        "year": 2022,
-        "title": "Vikings: Valhalla",
-        "aired_episodes": 24
+        "year": 2004,
+        "title": "Deadwood",
+        "aired_episodes": 36
       },
-      "rank": 11,
-      "id": 1127241239,
-      "listed_at": "2024-11-25T08:46:20.000Z",
+      "rank": 91,
+      "id": 1484756948,
+      "listed_at": "2026-06-24T09:13:07.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt2070791",
+          "plex": {
+            "guid": "5d9c086c02391c001f5891cb",
+            "slug": "revolution"
+          },
+          "slug": "revolution",
+          "tmdb": 1410,
+          "tvdb": 258823,
+          "trakt": 1401
+        },
+        "year": 2012,
+        "title": "Revolution",
+        "aired_episodes": 42
+      },
+      "rank": 76,
+      "id": 1286151857,
+      "listed_at": "2025-07-23T21:01:09.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt13875494",
+          "plex": {
+            "guid": "6339b5e5bc01498ae59c016c",
+            "slug": "tracker-2024"
+          },
+          "slug": "tracker-2024",
+          "tmdb": 211288,
+          "tvdb": 428433,
+          "trakt": 198575
+        },
+        "year": 2024,
+        "title": "Tracker",
+        "aired_episodes": 64
+      },
+      "rank": 13,
+      "id": 1129591871,
+      "listed_at": "2024-11-28T07:51:50.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt0203259",
+          "plex": {
+            "guid": "5d9c0875e98e47001eb10c6a",
+            "slug": "law-and-order-special-victims-unit"
+          },
+          "slug": "law-order-special-victims-unit",
+          "tmdb": 2734,
+          "tvdb": 75692,
+          "trakt": 2716
+        },
+        "year": 1999,
+        "title": "Law & Order: Special Victims Unit",
+        "aired_episodes": 601
+      },
+      "rank": 18,
+      "id": 1133528027,
+      "listed_at": "2024-12-04T17:14:17.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -1355,54 +1379,6 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt0810788",
-          "plex": {
-            "guid": "5d9c087802391c001f58ba45",
-            "slug": "burn-notice"
-          },
-          "slug": "burn-notice",
-          "tmdb": 2919,
-          "tvdb": 80270,
-          "trakt": 2900
-        },
-        "year": 2007,
-        "title": "Burn Notice",
-        "aired_episodes": 111
-      },
-      "rank": 61,
-      "id": 1286150874,
-      "listed_at": "2025-07-23T20:59:39.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
-          "imdb": "tt13875494",
-          "plex": {
-            "guid": "6339b5e5bc01498ae59c016c",
-            "slug": "tracker-2024"
-          },
-          "slug": "tracker-2024",
-          "tmdb": 211288,
-          "tvdb": 428433,
-          "trakt": 198575
-        },
-        "year": 2024,
-        "title": "Tracker",
-        "aired_episodes": 64
-      },
-      "rank": 13,
-      "id": 1129591871,
-      "listed_at": "2024-11-28T07:51:50.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
           "imdb": "tt2805096",
           "plex": {
             "guid": "5d9c08482df347001e3aed3c",
@@ -1427,23 +1403,23 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt4428122",
+          "imdb": "tt0810788",
           "plex": {
-            "guid": "5d9c0869ffd9ef001e993df2",
-            "slug": "quantico"
+            "guid": "5d9c087802391c001f58ba45",
+            "slug": "burn-notice"
           },
-          "slug": "quantico",
-          "tmdb": 62816,
-          "tvdb": 295515,
-          "trakt": 98885
+          "slug": "burn-notice",
+          "tmdb": 2919,
+          "tvdb": 80270,
+          "trakt": 2900
         },
-        "year": 2015,
-        "title": "Quantico",
-        "aired_episodes": 57
+        "year": 2007,
+        "title": "Burn Notice",
+        "aired_episodes": 111
       },
-      "rank": 74,
-      "id": 1286151728,
-      "listed_at": "2025-07-23T21:00:58.000Z",
+      "rank": 61,
+      "id": 1286150874,
+      "listed_at": "2025-07-23T20:59:39.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -1475,119 +1451,23 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt0247082",
+          "imdb": "tt4428122",
           "plex": {
-            "guid": "5d9c086c7d06d9001ffd27a2",
-            "slug": "csi-crime-scene-investigation"
+            "guid": "5d9c0869ffd9ef001e993df2",
+            "slug": "quantico"
           },
-          "slug": "csi-crime-scene-investigation",
-          "tmdb": 1431,
-          "tvdb": 72546,
-          "trakt": 1422
+          "slug": "quantico",
+          "tmdb": 62816,
+          "tvdb": 295515,
+          "trakt": 98885
         },
-        "year": 2000,
-        "title": "CSI: Crime Scene Investigation",
-        "aired_episodes": 335
+        "year": 2015,
+        "title": "Quantico",
+        "aired_episodes": 57
       },
-      "rank": 19,
-      "id": 1133528028,
-      "listed_at": "2024-12-04T17:14:17.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
-          "imdb": "tt0118421",
-          "plex": {
-            "guid": "5d9c0871ffd9ef001e9955bc",
-            "slug": "oz"
-          },
-          "slug": "oz",
-          "tmdb": 3322,
-          "tvdb": 70682,
-          "trakt": 3300
-        },
-        "year": 1997,
-        "title": "Oz",
-        "aired_episodes": 56
-      },
-      "rank": 20,
-      "id": 1133528029,
-      "listed_at": "2024-12-04T17:14:17.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
-          "imdb": "tt1103987",
-          "plex": {
-            "guid": "5d9c07f1ba6eb9001fb9789b",
-            "slug": "leverage"
-          },
-          "slug": "leverage",
-          "tmdb": 7482,
-          "tvdb": 82339,
-          "trakt": 7438
-        },
-        "year": 2008,
-        "title": "Leverage",
-        "aired_episodes": 77
-      },
-      "rank": 72,
-      "id": 1286151594,
-      "listed_at": "2025-07-23T21:00:44.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
-          "imdb": "tt1441135",
-          "plex": {
-            "guid": "5d9c0836ba6eb9001fb9eb12",
-            "slug": "flashforward"
-          },
-          "slug": "flashforward",
-          "tmdb": 19092,
-          "tvdb": 84024,
-          "trakt": 19003
-        },
-        "year": 2009,
-        "title": "FlashForward",
-        "aired_episodes": 22
-      },
-      "rank": 64,
-      "id": 1286151019,
-      "listed_at": "2025-07-23T20:59:54.000Z",
-      "notes": null,
-      "my_rating": null
-    },
-    {
-      "type": "show",
-      "show": {
-        "ids": {
-          "imdb": "tt2189221",
-          "plex": {
-            "guid": "5d9c082c08fddd001f2944ca",
-            "slug": "defiance"
-          },
-          "slug": "defiance",
-          "tmdb": 51704,
-          "tvdb": 255326,
-          "trakt": 51377
-        },
-        "year": 2013,
-        "title": "Defiance",
-        "aired_episodes": 38
-      },
-      "rank": 63,
-      "id": 1286150899,
-      "listed_at": "2025-07-23T20:59:49.000Z",
+      "rank": 74,
+      "id": 1286151728,
+      "listed_at": "2025-07-23T21:00:58.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -1619,6 +1499,54 @@
       "type": "show",
       "show": {
         "ids": {
+          "imdb": "tt1103987",
+          "plex": {
+            "guid": "5d9c07f1ba6eb9001fb9789b",
+            "slug": "leverage"
+          },
+          "slug": "leverage",
+          "tmdb": 7482,
+          "tvdb": 82339,
+          "trakt": 7438
+        },
+        "year": 2008,
+        "title": "Leverage",
+        "aired_episodes": 77
+      },
+      "rank": 72,
+      "id": 1286151594,
+      "listed_at": "2025-07-23T21:00:44.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt0118421",
+          "plex": {
+            "guid": "5d9c0871ffd9ef001e9955bc",
+            "slug": "oz"
+          },
+          "slug": "oz",
+          "tmdb": 3322,
+          "tvdb": 70682,
+          "trakt": 3300
+        },
+        "year": 1997,
+        "title": "Oz",
+        "aired_episodes": 56
+      },
+      "rank": 20,
+      "id": 1133528029,
+      "listed_at": "2024-12-04T17:14:17.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
           "imdb": "tt3520702",
           "plex": {
             "guid": "5d9c0850e264b7001fc41047",
@@ -1636,6 +1564,54 @@
       "rank": 60,
       "id": 1286150872,
       "listed_at": "2025-07-23T20:59:36.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt2189221",
+          "plex": {
+            "guid": "5d9c082c08fddd001f2944ca",
+            "slug": "defiance"
+          },
+          "slug": "defiance",
+          "tmdb": 51704,
+          "tvdb": 255326,
+          "trakt": 51377
+        },
+        "year": 2013,
+        "title": "Defiance",
+        "aired_episodes": 38
+      },
+      "rank": 63,
+      "id": 1286150899,
+      "listed_at": "2025-07-23T20:59:49.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
+          "imdb": "tt1441135",
+          "plex": {
+            "guid": "5d9c0836ba6eb9001fb9eb12",
+            "slug": "flashforward"
+          },
+          "slug": "flashforward",
+          "tmdb": 19092,
+          "tvdb": 84024,
+          "trakt": 19003
+        },
+        "year": 2009,
+        "title": "FlashForward",
+        "aired_episodes": 22
+      },
+      "rank": 64,
+      "id": 1286151019,
+      "listed_at": "2025-07-23T20:59:54.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -1667,6 +1643,30 @@
       "type": "show",
       "show": {
         "ids": {
+          "imdb": "tt0247082",
+          "plex": {
+            "guid": "5d9c086c7d06d9001ffd27a2",
+            "slug": "csi-crime-scene-investigation"
+          },
+          "slug": "csi-crime-scene-investigation",
+          "tmdb": 1431,
+          "tvdb": 72546,
+          "trakt": 1422
+        },
+        "year": 2000,
+        "title": "CSI: Crime Scene Investigation",
+        "aired_episodes": 335
+      },
+      "rank": 19,
+      "id": 1133528028,
+      "listed_at": "2024-12-04T17:14:17.000Z",
+      "notes": null,
+      "my_rating": null
+    },
+    {
+      "type": "show",
+      "show": {
+        "ids": {
           "imdb": "tt10323338",
           "plex": {
             "guid": "5d9c09242192ba001f31c845",
@@ -1691,23 +1691,23 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt1378167",
+          "imdb": "tt5164196",
           "plex": {
-            "guid": "5d9c07ec08fddd001f28e266",
-            "slug": "ncis-los-angeles"
+            "guid": "5d9c0804ba2e21001f18d35d",
+            "slug": "lethal-weapon"
           },
-          "slug": "ncis-los-angeles",
-          "tmdb": 17610,
-          "tvdb": 95441,
-          "trakt": 17532
+          "slug": "lethal-weapon",
+          "tmdb": 67116,
+          "tvdb": 311790,
+          "trakt": 107717
         },
-        "year": 2009,
-        "title": "NCIS: Los Angeles",
-        "aired_episodes": 323
+        "year": 2016,
+        "title": "Lethal Weapon",
+        "aired_episodes": 55
       },
-      "rank": 73,
-      "id": 1286151708,
-      "listed_at": "2025-07-23T21:00:54.000Z",
+      "rank": 70,
+      "id": 1286151517,
+      "listed_at": "2025-07-23T21:00:31.000Z",
       "notes": null,
       "my_rating": null
     },
@@ -1739,23 +1739,23 @@
       "type": "show",
       "show": {
         "ids": {
-          "imdb": "tt5164196",
+          "imdb": "tt1378167",
           "plex": {
-            "guid": "5d9c0804ba2e21001f18d35d",
-            "slug": "lethal-weapon"
+            "guid": "5d9c07ec08fddd001f28e266",
+            "slug": "ncis-los-angeles"
           },
-          "slug": "lethal-weapon",
-          "tmdb": 67116,
-          "tvdb": 311790,
-          "trakt": 107717
+          "slug": "ncis-los-angeles",
+          "tmdb": 17610,
+          "tvdb": 95441,
+          "trakt": 17532
         },
-        "year": 2016,
-        "title": "Lethal Weapon",
-        "aired_episodes": 55
+        "year": 2009,
+        "title": "NCIS: Los Angeles",
+        "aired_episodes": 323
       },
-      "rank": 70,
-      "id": 1286151517,
-      "listed_at": "2025-07-23T21:00:31.000Z",
+      "rank": 73,
+      "id": 1286151708,
+      "listed_at": "2025-07-23T21:00:54.000Z",
       "notes": null,
       "my_rating": null
     },
